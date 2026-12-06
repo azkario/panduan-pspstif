@@ -1,0 +1,241 @@
+---
+title: "Kurikulum PSPSTIF 2026"
+subtitle: "Program Sarjana Program Studi Teknologi Informasi — FT UGM"
+lang: id
+toc: true
+toc-depth: 3
+number-sections: false
+---
+
+[Unduh dokumen kurikulum PSPSTIF 2026 lengkap (PDF)](dokumen/kurikulum-pspstif-2026.pdf){.btn .btn-primary}
+
+## Gambaran umum
+
+Kurikulum 2026 menekankan penguasaan matematika dan sains dasar, kompetensi teknologi informasi, serta desain rekayasa melalui proyek junior, proyek senior, dan capstone design project. Proyek individual memberikan ruang untuk penelitian atau pengembangan rekayasa lanjutan.
+
+| Komponen | SKS |
+|---|---:|
+| Mata kuliah wajib | 124 |
+| Mata kuliah pilihan | 20 |
+| **Total** | **144** |
+
+### Komposisi bidang pembelajaran
+
+| Kategori | SKS |
+|---|---:|
+| Basic Science | 23 |
+| Engineering Topic | 98 |
+| General Education | 23 |
+| **Total** | **144** |
+
+## Struktur mata kuliah per semester
+
+Susunan berikut mengacu pada Bagian 2.4.2 buku kurikulum (halaman 46–49). Kode yang belum definitif dipertahankan sebagaimana sumber; tanda — menunjukkan kode belum dicantumkan.
+
+### Semester 1
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| FTKxxxxxx | Aljabar | 3 |
+| FTKxxxxxx | Fisika Dasar | 3 |
+| FTKxxxxxx | Kalkulus | 3 |
+| TIF261101 | Manajemen Informasi | 2 |
+| TKU261101 | Matematika Diskrit | 3 |
+| TKU261102 | Pemrograman Dasar | 3 |
+| TKU261103 | Probabilitas dan Variabel Acak | 2 |
+| | **Total** | **19** |
+
+### Semester 2
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| FIUxxxxxx | Agama | 2 |
+| TKU261201 | Algoritme dan Struktur Data | 3 |
+| TIF261201 | Arsitektur Komputer | 3 |
+| TKU261202 | Kalkulus Variabel Jamak | 3 |
+| TKU261102P | Praktikum Pemrograman Dasar | 1 |
+| TKU261203 | Statistika | 2 |
+| FIUxxxxxx | Konsep Keteknikan untuk Peradaban | 3 |
+| TIF261202 | Teknologi Basis Data | 3 |
+| | **Total** | **20** |
+
+### Semester 3
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TKU262101 | Isyarat dan Sistem | 3 |
+| TIF262101 | Jaringan Komputer | 3 |
+| TIF262102 | Kecerdasan Artifisial | 3 |
+| TKU262102 | Metode Numeris | 3 |
+| TIF262103 | Pemrograman Berorientasi Obyek | 3 |
+| TKU262103 | Persamaan Diferensial | 3 |
+| TKU262104P | Praktikum Sains Dasar | 1 |
+| TIF262104 | Sistem Operasi | 2 |
+| | **Total** | **21** |
+
+### Semester 4
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TIF262201 | Komputasi Awan | 2 |
+| FIUxxxxxx | Literasi Kesehatan | 2 |
+| TIF262202 | Pengembangan Aplikasi Web | 3 |
+| TIF262203 | Proyek Junior Teknologi Informasi | 2 |
+| TIF262204 | Rekayasa Data | 3 |
+| TIF262205 | Rekayasa Perangkat Lunak | 3 |
+| TIF262206 | Sistem Terdistribusi | 3 |
+| TIF262207 | Teknik Pemodelan dan Simulasi | 2 |
+| | **Total** | **20** |
+
+### Semester 5
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| FIUxxxxxx | Bahasa Indonesia | 2 |
+| TIF263101 | Desain Sistem | 3 |
+| TIF263102 | Keamanan Siber | 3 |
+| TKU263101 | Kerja Praktik / Magang Industri | 2 |
+| FIUxxxxxx | Kewarganegaraan | 2 |
+| FIUxxxxxx | Pancasila | 2 |
+| TIF263103 | Proyek Senior Teknologi Informasi | 3 |
+| TIF263104 | Teknik Visualisasi Grafis | 3 |
+| | **Total** | **20** |
+
+### Semester 6
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| — | Mata Kuliah Pilihan (Pendalaman Prodi) | 20 |
+| | **Total** | **20** |
+
+### Semester 7
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| FIUxxxxxx | Humaniora Digital | 2 |
+| TIF264101 | Interaksi Manusia dan Komputer | 3 |
+| UNUxxxx | Kewirausahaan Teknologi | 2 |
+| FIUxxxxxx | Komunikasi Masyarakat | 2 |
+| FIUxxxxxx | Kuliah Kerja Nyata | 4 |
+| FIUxxxxxx | Penerapan Teknologi Tepat Guna | 2 |
+| TKUxxxx | Proyek Individual | 3 |
+| TIF264102 | Proyek Perancangan Teknologi Informasi 1 | 2 |
+| | **Total** | **20** |
+
+### Semester 8
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TIF264201 | Proyek Perancangan Teknologi Informasi 2 | 2 |
+| UNUxxxxx | Studium Generale | 2 |
+| | **Total** | **4** |
+
+### Rekapitulasi SKS
+
+| Semester | SKS | Kumulatif |
+|---|---:|---:|
+| 1 | 19 | 19 |
+| 2 | 20 | 39 |
+| 3 | 21 | 60 |
+| 4 | 20 | 80 |
+| 5 | 20 | 100 |
+| 6 | 20 | 120 |
+| 7 | 20 | 140 |
+| 8 | 4 | 144 |
+| **Total** | **144** | |
+
+## Mata kuliah pilihan dan jalur karier
+
+Terdapat tiga jalur pendalaman prodi, serta alternatif Industrial Experience dan Exchange Experience (Bagian 2.4.1, halaman 44–46).
+
+### Software Engineer
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TIF265111 | Integrasi Aplikasi dan Informasi | 3 |
+| TIF265112 | Kualitas Perangkat Lunak | 3 |
+| TIF265113 | Pengembangan Aplikasi Permainan | 3 |
+| TIF265114 | Pengembangan Aplikasi Piranti Bergerak | 3 |
+| TIF265115 | Pengujian Perangkat Lunak | 3 |
+| — | TIK dan Masyarakat | 3 |
+| — | Transformasi Digital | 2 |
+| | **Total** | **20** |
+
+### Network and Security Engineer
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TIF265121 | Forensik Digital | 3 |
+| TIF265122 | Keamanan dan Integritas Data | 3 |
+| TIF265123 | Peretasan Beretika | 3 |
+| TIF265124 | Sistem Berbasis Internet of Things | 3 |
+| TIF265125 | Teknologi Blockchain | 3 |
+| — | TIK dan Masyarakat | 3 |
+| — | Transformasi Digital | 2 |
+| | **Total** | **20** |
+
+### Data Engineer
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TIF265131 | Big Data dan Analitik | 3 |
+| TIF265132 | Pembelajaran Dalam | 3 |
+| TIF265133 | Pemrosesan Bahasa Alami | 3 |
+| TIF265134 | Pengolahan Citra dan Visi Komputer | 3 |
+| TIF265135 | Sistem Pendukung Keputusan | 3 |
+| — | TIK dan Masyarakat | 3 |
+| — | Transformasi Digital | 2 |
+| | **Total** | **20** |
+
+### Industrial Experience
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| — | Industrial Critical Thinking: Observation | 3 |
+| — | Industrial Critical Thinking: Analysis | 3 |
+| — | Industrial Critical Thinking: Inference | 3 |
+| — | Industrial Critical Thinking: Communication | 3 |
+| — | Industrial Critical Thinking: Problem Solving | 3 |
+| — | Industrial Creative Thinking | 3 |
+| — | Transformasi Digital | 2 |
+| | **Total** | **20** |
+
+### Exchange Experience
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| — | Exchange Experience-Ax | 1 |
+| — | Exchange Experience-Bx | 2 |
+| — | Exchange Experience-Cx | 3 |
+
+Kurikulum membuka kesempatan magang industri dan pertukaran luar negeri dengan pengakuan hingga 20 SKS masing-masing. Pengakuan kredit tidak otomatis; ketentuan operasional dan pemetaan mata kuliah perlu mengikuti persetujuan program studi.
+
+## Proyek perancangan dan proyek individual
+
+Capstone Design Project dilaksanakan pada semester 7 dan 8 secara berurutan, dalam kelompok 3–5 mahasiswa. Proyek berfokus pada permasalahan rekayasa kompleks di industri atau masyarakat, dengan mempertimbangkan berbagai kendala dan standar profesional.
+
+Proyek Individual berbobot 3 SKS dan dijadwalkan pada semester 7.
+
+## Prasyarat mata kuliah
+
+[Placeholder: diagram alur prasyarat sesuai Gambar 2-5, halaman 50, menunggu verifikasi.]
+
+## Persyaratan yudisium
+
+Mengacu pada Bagian 2.4.4, halaman 51, mahasiswa harus memenuhi ketentuan berikut untuk memperoleh gelar Sarjana Teknik (S.T.):
+
+1. Menyelesaikan tugas akhir.
+2. Memperoleh nilai minimum C untuk Pancasila, Agama, dan Kewarganegaraan.
+3. Menyelesaikan mata kuliah wajib dan pilihan minimal 144 SKS, IPK minimum 2,00, nilai D maksimum 36 SKS (25%), dan tanpa nilai E. Ketentuan nilai minimum mata kuliah universitas dan fakultas mengikuti pedoman masing-masing.
+4. Memenuhi seluruh Capaian Pembelajaran Lulusan (CPL).
+5. Lulus ujian komprehensif.
+6. Memenuhi skor TOEFL atau TOEFL-like berbasis kertas minimal 450. TOEFL-like harus diselenggarakan di lingkungan UGM.
+
+## Referensi
+
+Buku Kurikulum 2026 Program Sarjana Program Studi Teknologi Informasi, DTETI, Fakultas Teknik, Universitas Gadjah Mada, Bab 2, khususnya Bagian 2.4 (halaman 40–51).
+
+::: {.callout-note}
+## Catatan verifikasi
+Kode sementara mengikuti dokumen sumber. Tabel semester mengikuti Bagian 2.4.2 sebagai acuan karena terdapat perbedaan dengan narasi Bagian 2.4 (antara lain letak Sistem Terdistribusi dan bobot Konsep Keteknikan untuk Peradaban). Ketentuan khusus IUP dan aturan konversi kredit perlu dikonfirmasi sebelum publikasi resmi.
+:::

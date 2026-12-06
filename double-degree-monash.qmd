@@ -1,0 +1,53 @@
+---
+title: "Double Degree DTETI UGM–Monash University"
+subtitle: "Bachelor of Computer Science (C2001) · Spesialisasi Data Science"
+---
+
+Mahasiswa Program Studi Sarjana Teknologi Informasi (PSPSTIF) DTETI menempuh satu rencana studi terpadu di UGM dan Monash University, kampus Clayton, Australia. Setelah memenuhi persyaratan kedua universitas, lulusan memperoleh **Sarjana Teknik (S.T.) dari UGM** dan **Bachelor of Computer Science dari Monash University**. [Laman resmi Double Degree DTETI](https://jteti.ugm.ac.id/information-engineering-double-degree/)
+
+## Alur studi
+
+| Semester | Kampus | Fokus |
+|---|---|---|
+| 1–3 | UGM, Yogyakarta | Menyelesaikan mata kuliah dasar dan prasyarat transfer. |
+| 4–7 | Monash University, Clayton | Menempuh unit Bachelor of Computer Science dengan spesialisasi Data Science. |
+| 8 | UGM, Yogyakarta | Kembali untuk menyelesaikan tugas akhir dan kewajiban kelulusan UGM. |
+
+Target studi adalah **empat tahun** dengan pola **1,5 + 2 + 0,5 tahun**. Masa studi minimum di Monash setelah menerima kredit adalah dua tahun. Urutan aktual mengikuti kalender akademik, ketersediaan unit, dan prasyarat. (Schedule 2, hlm. 1 dan 3. [Laman resmi DTETI](https://jteti.ugm.ac.id/information-engineering-double-degree/))
+
+## Syarat masuk Monash
+
+- IPK keseluruhan dari mata kuliah yang ditempuh di UGM minimal **2,6**.
+- Penuhi persyaratan bahasa Inggris dan persyaratan minimum penerimaan Monash University Australia.
+- Intake transfer tersedia pada **Semester 1 dan Semester 2 Monash**. Cek jadwal intake dan prasyarat unit bersama pengelola program sebelum menentukan semester keberangkatan.
+
+Rujukan penerimaan tercantum pada Schedule 2, hlm. 1 dan 3. [Persyaratan Bachelor of Computer Science Monash](https://www.monash.edu/study/courses/find-a-course/computer-science-c2001)
+
+## Kredit dari UGM ke Monash
+
+Monash dapat mengakui hingga **48 credit points**, dengan pengakuan untuk unit tertentu dan unit pilihan. Schedule 2, hlm. 2, menetapkan mata kuliah UGM yang harus lulus untuk memperoleh pengakuan ini.
+
+- **Mata kuliah wajib.** TKU211131, TKU211131P, TIF212142, TIF212144, TKU211102, TKU211231, TIF212143, TKU211202, TKU211211, dan TKU211103.
+- **Satu mata kuliah dari daftar pilihan.** TKU211101, TKU211104, TIF214142, TKU211121, TKU211122, FIU211201, TKU211201, TKU211203, TKU212101, TKU212111, atau TKU212141.
+
+Pengakuan mencakup **FIT1045, FIT1047, FIT1058, FIT1008, FIT2099, FIT1006**, satu unit pilihan level 1, dan satu unit pilihan level 2. Jika kode pada kurikulum angkatanmu berbeda, konfirmasikan padanannya dengan PSPSTIF.
+
+## Studi Data Science di Monash
+
+Rencana studi mencakup fondasi ilmu komputer, pengelolaan dan analisis data, pembelajaran mesin, serta proyek Data Science. Susun pilihan unit dan urutannya dengan mempertimbangkan kredit masuk, prasyarat, dan tahun mulai studi di Monash. Beban studi penuh umumnya **24 credit points per semester**, atau **96 credit points selama empat semester**. [Peta studi Monash untuk angkatan 2026](https://www.monash.edu/it/current-students/courses/maps/2026) · [Laman resmi DTETI](https://jteti.ugm.ac.id/information-engineering-double-degree/)
+
+## Konversi studi Monash ke SKS UGM
+
+Dalam rancangan DTETI, empat semester studi penuh di Monash dapat dipetakan hingga **80 SKS PSPSTIF**. Pengakuan tersebut bergantung pada pemetaan capaian pembelajaran dan persetujuan PSPSTIF. Gelar S.T. mensyaratkan minimal **144 SKS** secara keseluruhan.
+
+1. Sebelum berangkat, susun *Learning Agreement* dengan Dosen Pembimbing Akademik dan pengelola PSPSTIF/IUP. Cantumkan unit Monash yang akan diambil dan usulan pengakuan SKS di UGM.
+2. Setelah menyelesaikan studi di Monash, ajukan transkrip resmi dan dokumen pendukung untuk finalisasi konversi. SKS untuk mata kuliah yang telah diakui di UGM hanya dihitung sekali.
+
+[Mekanisme konversi SKS DTETI](https://jteti.ugm.ac.id/information-engineering-double-degree/)
+
+## Sumber
+
+- Monash University dan Universitas Gadjah Mada, *Credit Transfer Arrangement Schedule: Monash University and Universitas Gadjah Mada, 1.5+2+0.5 model*, Schedule 2, hlm. 1–3. Dokumen ini merujuk pada perjanjian transfer kredit tingkat universitas tertanggal 1 Oktober 2026.
+- [DTETI FT UGM — Program Double Degree PSPSTIF UGM–Monash University](https://jteti.ugm.ac.id/information-engineering-double-degree/)
+- [Monash University — Bachelor of Computer Science (C2001)](https://www.monash.edu/study/courses/find-a-course/computer-science-c2001)
+- [Monash University — Peta studi mahasiswa yang mulai pada 2026](https://www.monash.edu/it/current-students/courses/maps/2026)

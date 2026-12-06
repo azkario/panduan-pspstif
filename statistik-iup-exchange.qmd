@@ -1,0 +1,51 @@
+---
+title: "Statistik Mahasiswa IUP dan Mobilitas Internasional"
+subtitle: "Snapshot data monitoring 2024–2026"
+format:
+  html:
+    include-after-body: statistik-iup-interaktif.html
+---
+
+Data diperiksa pada **6 Desember 2026** dari file `Monitoring_Exchange_IUP_2024_2026-2.xlsx`, lembar *Monitoring Exchange*. Angka adalah snapshot file, bukan data yang diperbarui otomatis. Cakupan meliputi Teknologi Informasi dan Teknik Biomedis, angkatan 2024–2026.
+
+## Status mahasiswa IUP
+
+Grafik mencakup mahasiswa berstatus **AKTIF atau REGISTRASI**. Status akademik ini tidak memastikan mahasiswa sedang menjalani kegiatan internasional. Dari 134 mahasiswa, 113 belum memiliki tanggal mulai valid.
+
+<div class="cohort-legend"><span><i style="background:#1b66a5"></i> Teknologi Informasi</span><span><i style="background:#23a19e"></i> Teknik Biomedis</span></div>
+<div class="cohort-graph" aria-label="Mahasiswa aktif atau registrasi menurut angkatan dan program studi">
+<div class="cohort-group"><div class="cohort-bars"><div class="cohort-bar ti" style="height:68.42105263157895%" title="Teknologi Informasi: 26"><span>26</span></div><div class="cohort-bar tb" style="height:15.789473684210526%" title="Teknik Biomedis: 6"><span>6</span></div></div><strong>2024</strong><small>Total 32</small></div>
+<div class="cohort-group"><div class="cohort-bars"><div class="cohort-bar ti" style="height:71.05263157894737%" title="Teknologi Informasi: 27"><span>27</span></div><div class="cohort-bar tb" style="height:42.10526315789473%" title="Teknik Biomedis: 16"><span>16</span></div></div><strong>2025</strong><small>Total 43</small></div>
+<div class="cohort-group"><div class="cohort-bars"><div class="cohort-bar ti" style="height:100.0%" title="Teknologi Informasi: 38"><span>38</span></div><div class="cohort-bar tb" style="height:55.26315789473685%" title="Teknik Biomedis: 21"><span>21</span></div></div><strong>2026</strong><small>Total 59</small></div>
+</div>
+
+## Mahasiswa dengan tanggal mulai kegiatan
+
+Terdapat **21 mahasiswa** dengan tanggal mulai valid: 18 dari Teknologi Informasi dan 3 dari Teknik Biomedis. Seluruhnya angkatan 2024. Sebanyak 12 memiliki tanggal mulai pada 2026 dan 9 pada Januari–April 2027. Karena sebagian kegiatan 2026 mungkin sudah selesai, serta kegiatan 2027 belum dimulai pada tanggal snapshot, jumlah ini tidak boleh dibaca sebagai jumlah yang sedang berkegiatan pada 6 Desember 2026.
+
+::: {.iup-explorer}
+### Jelajahi universitas tujuan
+
+<div class="iup-controls">
+  <label for="iup-program">Program studi
+    <select id="iup-program"><option value="all">Semua program studi</option><option value="TEKNOLOGI INFORMASI">Teknologi Informasi</option><option value="TEKNIK BIOMEDIS">Teknik Biomedis</option></select>
+  </label>
+  <label for="iup-activity">Jenis kegiatan
+    <select id="iup-activity"><option value="all">Semua kegiatan</option><option value="course-based">Course-based</option><option value="research based">Research-based</option><option value="double degree">Double degree</option></select>
+  </label>
+  <label for="iup-country">Negara tujuan
+    <select id="iup-country"><option value="all">Semua negara</option><option>Australia</option><option>Belanda</option><option>Jepang</option><option>Malaysia</option><option>Tiongkok</option></select>
+  </label>
+</div>
+<p id="iup-summary" class="iup-summary" aria-live="polite">Menampilkan seluruh 21 mahasiswa di 10 universitas.</p>
+<p class="iup-hint">Arahkan kursor, sentuh, atau pilih batang untuk melihat jumlah mahasiswa.</p>
+<div id="iup-bars" class="iup-bars" aria-label="Jumlah mahasiswa per universitas tujuan sesuai filter"></div>
+<noscript>Aktifkan JavaScript untuk melihat grafik dan menggunakan filter.</noscript>
+:::
+
+## Catatan kualitas data
+
+- Tujuh sel pada kolom *Mulai Kegiatan* berisi teks, yaitu `NOMINATED` (3), `Interested` (3), atau `Rejected` (1). Sel tersebut tidak dihitung sebagai tanggal mulai.
+- Satu baris dihitung sebagai satu mahasiswa; tidak ditemukan NIM ganda dalam 145 baris yang memiliki NIM.
+- Untuk menghitung mahasiswa yang sedang berkegiatan pada suatu tanggal, diperlukan konfirmasi status kegiatan dan tanggal selesai aktual atau aturan yang disepakati untuk memperkirakannya dari durasi.
+- Data sumber: [workbook monitoring di SharePoint](https://ugm365-my.sharepoint.com/:x:/g/personal/azkario_365_ugm_ac_id/IQB1at5tl-xJRqFdRpZSomR8ARUX3cKoV6Xs00sVCRpQAn8?e=CJHCpJ). Akses mengikuti izin pada sumber. File salinan yang dianalisis: `Monitoring_Exchange_IUP_2024_2026-2.xlsx`.

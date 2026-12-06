@@ -1,0 +1,9 @@
+# Quarto cache and generated site
+.quarto/
+_site/
+
+# macOS metadata
+.DS_Store
+
+/.quarto/
+**/*.quarto_ipynb

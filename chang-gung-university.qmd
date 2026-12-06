@@ -1,0 +1,157 @@
+---
+title: "Chang Gung University (CGU)"
+subtitle: "Panduan Exchange dan Jalur 3+2 bagi Mahasiswa PSPSTIF UGM"
+description: "Informasi studi di Chang Gung University, Taiwan, dan perencanaan konversi mata kuliah berdasarkan Kurikulum PSPSTIF 2026."
+lang: id
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    code-fold: true
+    anchor-sections: true
+---
+
+::: {.callout-important title="Status informasi — diperbarui 24 November 2026"}
+Halaman ini adalah **panduan perencanaan akademik**, bukan surat penerimaan, jaminan penyelenggaraan program, atau keputusan final konversi SKS.
+
+Pemetaan kerja PSPSTIF–CGU yang telah diverifikasi ARP per 24 November 2026 mencakup **94 kandidat**: **22 Accept**, **9 Reject**, dan **63 Pending**. *Accept* berarti padanan dinilai layak sebagai dasar pengajuan; pelaksanaan konversi tetap memerlukan persetujuan Program Studi berdasarkan mata kuliah yang benar-benar diambil dan lulus. Mata kuliah CGU dapat berubah setiap semester.
+:::
+
+## Sekilas tentang CGU
+
+**Chang Gung University (CGU)** berlokasi di **Guishan District, Taoyuan City, Taiwan**. CGU memiliki program akademik di bidang teknik, komputasi, dan berbagai disiplin lain. Mahasiswa PSPSTIF UGM dapat mempertimbangkan dua skema yang **berbeda**:
+
+1. **Semester exchange**: mengikuti perkuliahan di CGU selama satu semester atau periode akademik yang disetujui, lalu mengajukan pengakuan hasil studi di UGM.
+2. **Jalur 3+2 Bachelor–Master**: rencana jalur pendidikan yang menghubungkan penyelesaian sarjana UGM dengan studi magister di CGU. Skema ini memiliki proses seleksi dan penerimaan tersendiri; **tidak otomatis diperoleh hanya dengan mengikuti exchange**.
+
+Situs resmi: [Chang Gung University](https://www.cgu.edu.tw/) · [Office of International Affairs](https://www.cgu.edu.tw/oia/) · [Panduan inbound semester exchange](https://www.cgu.edu.tw/oia/Contents?nodeId=10703).
+
+## 1. Semester exchange di CGU
+
+### Ketentuan dan kelayakan
+
+Berdasarkan panduan *inbound exchange* CGU yang tersedia pada November 2026:
+
+- Mahasiswa harus **dinominasikan oleh universitas asal**; pendaftaran langsung tanpa nominasi tidak menggantikan proses seleksi UGM.
+- **IPK minimum 2,5/4,0** menurut persyaratan CGU.
+- Untuk mata kuliah berbahasa Inggris, CGU menyebutkan kemampuan bahasa Inggris yang **disarankan setara TOEIC 600**; mahasiswa dari program berbahasa Inggris di universitas asal mendapat pengecualian terhadap rekomendasi ini sesuai informasi CGU. Persyaratan seleksi IUP/UGM mungkin berbeda.
+- Mahasiswa tingkat tiga atau empat dapat mempertimbangkan mata kuliah tingkat magister, termasuk mata kuliah lintas departemen, **tergantung ketersediaan dan izin akademik**.
+- Daftar mata kuliah berbahasa Inggris pada situs CGU bersifat indikatif, bukan jaminan bahwa mata kuliah tersebut dibuka pada semester tujuan.
+
+Sumber: [CGU Semester Exchange](https://www.cgu.edu.tw/oia/Contents?nodeId=10703).
+
+### Kalender dan tenggat indikatif
+
+| Tahap | Fall semester | Spring semester |
+|---|---|---|
+| Nominasi ke CGU | 31 Maret | 30 September |
+| Aplikasi mahasiswa | 30 April | 31 Oktober |
+| Perkiraan keputusan penerimaan | Pertengahan Juni | Pertengahan Desember |
+| Awal kuliah | Awal September | Pertengahan Februari |
+| Akhir semester | Pertengahan Januari | Pertengahan Juni |
+
+: Tenggat yang dipublikasikan CGU sebagai panduan umum; tenggat **internal UGM dapat lebih awal** dan jadwal tahun keberangkatan harus diperiksa kembali. [Sumber resmi](https://www.cgu.edu.tw/oia/Contents?nodeId=10703).
+
+::: {.callout-tip title="Saran semester untuk PSPSTIF"}
+**Semester 6 atau 7** umumnya lebih mudah direncanakan untuk international exposure, terutama bila mahasiswa telah menyelesaikan mata kuliah prasyarat dan dapat memilih mata kuliah CGU yang belum pernah ditempuh di UGM. Rencanakan distribusi SKS sejak semester 4–5; jangan berasumsi semua mata kuliah CGU dapat dikonversi.
+:::
+
+### Dokumen aplikasi dan pembiayaan
+
+Menurut panduan CGU, persiapan aplikasi mencakup formulir, pasfoto, paspor, transkrip akademik berbahasa Inggris, nominasi UGM, *study plan* satu halaman, serta dokumen keuangan yang menunjukkan sedikitnya **NT$50.000 per semester** (pengecualian tertentu untuk kegiatan riset atau magang). Ini adalah **bukti kemampuan keuangan**, bukan otomatis jumlah biaya kuliah.
+
+CGU menyebut estimasi biaya hidup **NT$7.000–10.000 per bulan**; biaya kuliah mengikuti perjanjian antaruniversitas. Asuransi kesehatan dan kecelakaan yang memenuhi persyaratan CGU wajib disiapkan. CGU menyatakan menyediakan penempatan asrama bagi mahasiswa exchange, dengan prosedur pengajuan tersendiri.
+
+Detail yang berlaku pada tahun keberangkatan perlu dicek di [halaman resmi CGU](https://www.cgu.edu.tw/oia/Contents?nodeId=10703).
+
+## 2. Jalur 3+2 Bachelor–Master
+
+Dalam rancangan kerja sama akademik UGM–CGU yang pernah ditinjau, skema **3+2** dirancang sebagai berikut:
+
+| Tahap | Lokasi | Fokus utama |
+|---|---|---|
+| Tahun 1–3 | UGM | Menyelesaikan tiga tahun studi sarjana bidang teknik dan memenuhi prasyarat |
+| Tahun 4 | CGU | Melanjutkan kegiatan akademik yang dapat mendukung penyelesaian sarjana UGM; berpotensi mengikuti mata kuliah tingkat magister dan riset dengan pembimbing |
+| Tahun 5 | CGU | Studi magister setelah **diterima secara terpisah** ke program magister CGU dan memenuhi seluruh persyaratannya |
+
+Dalam draft pengaturan tersebut, UGM dapat menominasikan **hingga 10 kandidat per tahun**, tetapi **CGU memiliki kewenangan akhir untuk menerima atau menolak calon**. Ketentuan rancangan juga membahas peluang mengambil hingga **lima mata kuliah tingkat pascasarjana per semester** pada tahun keempat. Semua rincian ini harus diperiksa terhadap **naskah perjanjian yang telah berlaku**, bukan diperlakukan sebagai kuota atau hak pasti mahasiswa.
+
+::: {.callout-warning title="Jalur 3+2 tidak sama dengan semester exchange"}
+Mahasiswa yang mengikuti exchange satu atau dua semester **tidak otomatis menjadi peserta jalur 3+2**, tidak otomatis diterima di jenjang magister CGU, dan tidak otomatis memperoleh dua gelar. Status pembukaan program, syarat masuk, biaya, beasiswa, dan ekuivalensi kredit untuk angkatan tujuan harus diumumkan secara resmi oleh UGM dan CGU.
+:::
+
+Referensi: [Berita Fakultas Teknik UGM tentang penjajakan program 3+2](https://ft.ugm.ac.id/ft-ugm-dan-chang-gung-university-taiwan-jajaki-program-32-dan-kolaborasi-strategis-bidang-teknik/).
+
+## 3. Pemetaan mata kuliah CGU–PSPSTIF
+
+Pemetaan mengacu pada **Kurikulum PSPSTIF UGM 2026**, termasuk kesetaraan substansi/silabus dan capaian pembelajaran. Daftar berikut menampilkan **contoh padanan yang telah diterima dalam verifikasi akademik**, bukan seluruh 94 kandidat atau daftar mata kuliah yang pasti dibuka CGU.
+
+| Mata kuliah PSPSTIF UGM | Calon padanan CGU | Catatan |
+|---|---|---|
+| Arsitektur Komputer | Computer Architecture | Accept |
+| Jaringan Komputer | Computer Networks | Accept |
+| Sistem Operasi | Operating Systems | Accept; batas gabungan dengan *Exchange Experience-Ax* maks. 3 SKS sesuai catatan pemetaan |
+| Kecerdasan Artifisial | Artificial Intelligence | Accept |
+| Pemrograman Berorientasi Objek | Object-Oriented Software Design | Accept |
+| Rekayasa Perangkat Lunak | Software Engineering | Accept |
+| Sistem Terdistribusi | Parallel Programming Design | Accept |
+| Teknik Visualisasi Grafis | Computer Graphics | Accept |
+| Big Data dan Analitik | Applications of Big Data | Accept |
+| Transformasi Digital dan Studium Generale | AI Applications in Industry 4.0 | Accept; batas konversi gabungan sesuai matriks verifikasi |
+| Kerja Praktik/Magang Industri dan Kewirausahaan Teknologi | Internship | Accept dengan pembatasan SKS gabungan; tidak boleh dihitung dua kali |
+| Proyek Perancangan Teknologi Informasi | Software and Hardware Project (seri mata kuliah) | Perlu mengikuti pembagian proyek dan pengakuan MK pada matriks final |
+
+::: {.callout-note title="Mengenai Proyek Individual dan Internship"}
+Terdapat revisi lanjutan terhadap alternatif *Individual Project* dalam diskusi pemetaan: **3 CGU credits**, pilihan semester **5/6**, dan sifat **elective**, dengan beberapa alternatif mata kuliah. Karena keputusan dan pasangan finalnya perlu dilihat pada file pemetaan revisi terbaru, jangan gunakan contoh proyek di atas sebagai persetujuan otomatis. Konversi internship, proyek, dan mata kuliah yang saling berbagi kegiatan harus memperhatikan **batas maksimum serta larangan double counting**.
+:::
+
+### Mengapa tidak ada konversi otomatis 1:1?
+
+Satuan **CGU credit** dan **UGM SKS** tidak boleh dianggap identik tanpa kesepakatan ekuivalensi beban studi, penilaian CPMK, serta keputusan Program Studi. Mata kuliah yang pernah lulus di UGM juga tidak boleh diakui sekali lagi hanya karena dipelajari di CGU. Status **Pending** bukan persetujuan, sedangkan **Reject** tidak dapat digunakan sebagai dasar konversi tanpa peninjauan ulang resmi.
+
+Untuk keputusan lengkap dan batas maksimum SKS, gunakan file kerja **`PSPSTIF_CGU_Course_Mapping_2026_Filterable_VerifARP_3.xlsx`** (revisi terakhir yang disebut dalam pembahasan pemetaan), setelah tersedia pada repositori/portal resmi. Ringkasan status 22/9/63 di atas merujuk pada baseline verifikasi **VerifARP_2** tanggal 24 November 2026; angka status harus dihitung ulang bila versi 3 dipakai sebagai sumber definitif.
+
+## 4. Menyusun rencana KRS dan konversi
+
+Mahasiswa disarankan mengikuti tahapan berikut:
+
+1. **Audit transkrip dan kurikulum PSPSTIF 2026.** Pisahkan mata kuliah yang sudah lulus, wajib yang belum diambil, pilihan, prasyarat, dan beban studi untuk memenuhi **minimal 144 SKS** kelulusan.
+2. **Periksa penawaran CGU semester tujuan.** Perhatikan apakah mata kuliah dibuka pada *Fall* atau *Spring*, bahasa pengantar, semester/jenjang kuliah, dan benturan jadwal.
+3. **Siapkan usulan pemetaan per mata kuliah.** Cantumkan silabus, CPMK, beban belajar, dan kandidat ekuivalensi UGM; cek matriks verifikasi terbaru.
+4. **Diskusikan dengan DPA dan koordinator/Program Studi.** Ajukan konversi pada proses **Pra-KRS** sebelum keberangkatan, termasuk proses akademik melalui **SIMASTER** sesuai ketentuan yang berlaku.
+5. **Dapatkan persetujuan akademik sebelum berangkat.** Jika daftar mata kuliah CGU berubah setelah tiba, revisi rencana dan mintakan persetujuan ulang; jangan mengganti padanan sendiri.
+6. **Selesaikan studi dengan status lulus/PASS**, lalu ajukan pengakuan berdasarkan transkrip/luaran CGU dan keputusan Program Studi.
+
+Pada panduan international exposure PSPSTIF, kegiatan internasional direncanakan memenuhi ketentuan **minimal 4 SKS/180 jam**, dengan batas beban studi **maksimum 20 SKS per semester** dan penilaian kesetaraan CPMK **lebih dari 67%** sesuai panduan internal yang dibahas. Verifikasi kembali keberlakuan setiap ketentuan tersebut pada kebijakan akademik yang sedang berlaku.
+
+::: {.callout-warning title="Khusus mahasiswa yang menargetkan lulus tepat waktu"}
+Jika mengikuti exchange pada semester **6 dan 7**, buat **simulasi KRS semester 1–8** terlebih dahulu. Pastikan semua mata kuliah wajib, proyek, magang/KP, KKN, skripsi, dan total SKS dapat dipenuhi tanpa bergantung pada mata kuliah CGU yang berstatus Pending.
+:::
+
+## 5. Informasi yang masih perlu dikonfirmasi
+
+| Informasi | Status |
+|---|---|
+| Kuota exchange UGM–CGU untuk periode tujuan | **Menunggu pengumuman resmi** |
+| Jadwal seleksi dan nominasi internal PSPSTIF/FT UGM | **Menunggu pengumuman resmi** |
+| Mata kuliah yang benar-benar dibuka di CGU | **Cek katalog semester tujuan** |
+| Status implementasi dan detail final perjanjian 3+2 | **Konfirmasi ke pengelola program** |
+| Pembebasan tuition fee/beasiswa spesifik mahasiswa UGM | **Konfirmasi perjanjian dan panggilan aplikasi** |
+| Matriks konversi lengkap dan persetujuan SKS individual | **Persetujuan Program Studi diperlukan** |
+
+## 6. Tautan penting
+
+- [Chang Gung University — Office of International Affairs](https://www.cgu.edu.tw/oia/)
+- [CGU — Semester Exchange, dokumen, kalender, dan persyaratan](https://www.cgu.edu.tw/oia/Contents?nodeId=10703)
+- [CGU — Course Catalog](https://catalog.cgu.edu.tw/)
+- [CGU — Academic Programs](https://www.cgu.edu.tw/oia/Contents?nodeId=18787)
+- [FT UGM — Penjajakan program 3+2 dengan CGU](https://ft.ugm.ac.id/ft-ugm-dan-chang-gung-university-taiwan-jajaki-program-32-dan-kolaborasi-strategis-bidang-teknik/)
+
+**Kontak resmi inbound CGU:** <inbound@mail.cgu.edu.tw>.
+
+Untuk pertanyaan **pemetaan KRS, nominasi UGM, dan konversi SKS**, hubungi pengelola akademik/international exposure PSPSTIF melalui kanal resmi departemen.
+
+---
+
+*Catatan pengelola:* Dokumen ini merangkum rancangan MoA 3+2, pembahasan internal pemetaan PSPSTIF–CGU per 24 November 2026, serta informasi publik pada laman CGU. Sebelum publikasi final, tautkan berkas pemetaan yang telah disahkan dan periksa jadwal serta ketentuan terbaru CGU.

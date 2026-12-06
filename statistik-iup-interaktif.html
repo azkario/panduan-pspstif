@@ -1,0 +1,22 @@
+<script>
+(() => {
+ const data = [{"university": "Jinan University, China", "program": "TEKNIK BIOMEDIS", "activity": "research based", "count": 1}, {"university": "Jinan University, China", "program": "TEKNOLOGI INFORMASI", "activity": "research based", "count": 1}, {"university": "Leiden University, Netherlands", "program": "TEKNOLOGI INFORMASI", "activity": "course-based", "count": 3}, {"university": "Monash University", "program": "TEKNOLOGI INFORMASI", "activity": "double degree", "count": 2}, {"university": "Ritsumeikan Asia Pacific University (Japan)", "program": "TEKNOLOGI INFORMASI", "activity": "course-based", "count": 2}, {"university": "Saxion University, Netherlands", "program": "TEKNOLOGI INFORMASI", "activity": "course-based", "count": 3}, {"university": "Shibaura Institute of Technology, Japan", "program": "TEKNIK BIOMEDIS", "activity": "course-based", "count": 1}, {"university": "Shibaura Institute of Technology, Japan", "program": "TEKNOLOGI INFORMASI", "activity": "course-based", "count": 1}, {"university": "Tohoku University, Japan", "program": "TEKNOLOGI INFORMASI", "activity": "research based", "count": 1}, {"university": "Twente University, Netherlands", "program": "TEKNIK BIOMEDIS", "activity": "course-based", "count": 1}, {"university": "Twente University, Netherlands", "program": "TEKNOLOGI INFORMASI", "activity": "course-based", "count": 1}, {"university": "UTP Malaysia", "program": "TEKNOLOGI INFORMASI", "activity": "course-based", "count": 3}, {"university": "University of Tsukuba, Japan", "program": "TEKNOLOGI INFORMASI", "activity": "course-based", "count": 1}];
+ const program = document.getElementById("iup-program"), activity = document.getElementById("iup-activity"), country = document.getElementById("iup-country"), bars = document.getElementById("iup-bars"), summary = document.getElementById("iup-summary");
+ const negara = n => n.includes("Netherlands") ? "Belanda" : n.includes("Japan") ? "Jepang" : n.includes("China") ? "Tiongkok" : n.includes("Malaysia") ? "Malaysia" : n.includes("Monash") ? "Australia" : "";
+ if (!program || !activity || !bars || !summary) return;
+ function update() {
+   const groups = new Map();
+   data.filter(d => (program.value === "all" || d.program === program.value) && (activity.value === "all" || d.activity === activity.value) && (country.value === "all" || negara(d.university) === country.value)).forEach(d => groups.set(d.university, (groups.get(d.university) || 0) + d.count));
+   const items = [...groups].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0]));
+   const total = items.reduce((n,item) => n + item[1], 0), max = items[0]?.[1] || 1;
+   summary.textContent = `Menampilkan ${total} mahasiswa di ${items.length} universitas.`;
+   bars.replaceChildren();
+   if (!items.length) { bars.textContent = "Tidak ada mahasiswa untuk kombinasi filter ini."; return; }
+   items.forEach(([name,count]) => {
+     const row=document.createElement("div"), label=document.createElement("span"), track=document.createElement("div"), bar=document.createElement("button"), value=document.createElement("span");
+     row.className="iup-bar-row"; label.className="iup-bar-label"; label.textContent=name; track.className="iup-bar-track"; bar.className="iup-bar"; bar.type="button"; bar.style.width=(100*count/max)+"%"; bar.setAttribute("aria-label",`${name}: ${count} mahasiswa`); bar.title=`${name}: ${count} mahasiswa`; value.className="iup-tooltip"; value.textContent=`${count} mahasiswa`; bar.append(value); track.append(bar); row.append(label,track); bars.append(row);
+   });
+ }
+ program.addEventListener("change",update); activity.addEventListener("change",update); country.addEventListener("change",update); update();
+})();
+</script>

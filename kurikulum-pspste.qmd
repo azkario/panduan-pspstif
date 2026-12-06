@@ -1,0 +1,37 @@
+---
+title: "Kurikulum PSPSTE 2026"
+subtitle: "Program Sarjana Program Studi Teknik Elektro — FT UGM"
+lang: id
+---
+
+## Gambaran umum
+
+Kurikulum 2026 Teknik Elektro menekankan landasan matematika dan sains, keterampilan dasar teknik, topik rekayasa keelektroan, serta pengembangan keilmuan melalui mata kuliah pilihan dan proyek. Dokumen menetapkan beban studi **144 SKS** (Bagian 5, hlm. 46).
+
+[Unduh dokumen kurikulum PSPSTE 2026 lengkap (PDF)](dokumen/kurikulum-pspste-2026.pdf){.btn .btn-primary}
+
+## Struktur pembelajaran
+
+| Kelompok mata kuliah | SKS |
+|---|---:|
+| Sains dasar | 31 |
+| Topik rekayasa | 67 |
+| Pilihan | 21 |
+| Pendidikan umum | 25 |
+| **Total** | **144** |
+
+Sumber: Tabel 9, hlm. 46. Kurikulum menyusun landasan dan topik inti terutama pada semester awal, kemudian memberi ruang pendalaman melalui pilihan pada tahap berikutnya.
+
+## Pilihan dan proyek
+
+Mata kuliah pilihan dikembangkan dalam kelompok bidang keahlian energi dan keisyaratan. Dokumen juga menjelaskan kemungkinan menempuh mata kuliah di luar PSPSTE dengan koordinasi program studi. Rincian pilihan dan ketentuannya terdapat dalam Bagian 5 dokumen kurikulum.
+
+Proyek Individual memberikan pengalaman penelitian dan penulisan ilmiah, sedangkan Proyek Perancangan Teknik Elektro (*capstone design*) merupakan proyek kelompok untuk menyelesaikan masalah rekayasa kompleks. Mahasiswa perlu merencanakan mata kuliah, prasyarat, dan kegiatan akademik bersama Dosen Pembimbing Akademik (DPA).
+
+## Persyaratan kelulusan
+
+Bagian 7 (hlm. 60) menyebutkan penyelesaian mata kuliah wajib dan pilihan sekurang-kurangnya 144 SKS, IPK minimal 2,00, nilai D maksimal 36 SKS, dan tanpa nilai E. Nilai Pancasila, Agama, dan Kewarganegaraan minimal C. Dokumen juga memuat persyaratan kemampuan bahasa Inggris dan aturan nilai mata kuliah universitas serta fakultas. Periksa dokumen lengkap dan ketentuan prodi yang berlaku.
+
+## Sumber
+
+[Dokumen Kurikulum Program Sarjana Teknik Elektro 2026](dokumen/kurikulum-pspste-2026.pdf), khususnya Bagian 5 dan 7.

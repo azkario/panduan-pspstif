@@ -1,0 +1,59 @@
+---
+title: "UTP Malaysia"
+subtitle: "Fokus exchange Universiti Teknologi PETRONAS"
+lang: id
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: false
+---
+
+## Ringkasan
+
+Universiti Teknologi PETRONAS (UTP) tercatat sebagai universitas mitra DTETI untuk **course-based exchange** pada pengalaman exchange 2025/2026. MoU UGM–UTP berlaku 2023–2028.
+
+Status pada halaman ini bersifat historis dan **bukan pengumuman bahwa pendaftaran sedang dibuka**. Periksa informasi terbaru melalui DTETI atau Office of International Affairs (OIA) UGM sebelum mendaftar.
+
+## Bidang yang relevan
+
+Bidang berikut relevan bagi mahasiswa Teknologi Informasi berdasarkan spesialisasi dalam logbook:
+
+### Information Technology
+
+- Big Data Analytics
+- Digital Technology
+- FinTech
+- Software Quality
+
+### Computer Science
+
+- Data Analytics
+- Cyber Security
+- Enterprise Systems
+- Software Quality
+
+### Computer Engineering
+
+- Intelligent Vision Systems
+- Next-Generation Communication Systems
+- Intelligent Robotics
+- Renewable Energy
+
+## Kuota dan penerimaan
+
+MoU UGM–UTP 2023–2028 tercatat tidak menetapkan batas kuota mahasiswa. Catatan ini tidak berarti penerimaan tanpa seleksi atau tanpa batas kapasitas.
+
+::: {.callout-important}
+Penawaran mata kuliah, periode studi, biaya, seleksi dan persyaratan penerimaan perlu dikonfirmasi untuk setiap intake.
+:::
+
+## Persiapan akademik
+
+1. Konsultasikan rencana exchange dengan Dosen Pembimbing Akademik (DPA).
+2. Pilih mata kuliah yang mendukung rencana kelulusan dan susun draft konversi.
+3. Periksa pengumuman aplikasi DTETI dan tenggat nominasi internal.
+4. Siapkan silabus, daftar mata kuliah, bukti kesetaraan CPMK, dan dokumen lain yang diminta.
+5. Ajukan persetujuan Pra-KRS dan tunggu keputusan final dari Program Studi.
+
+Untuk aturan umum, lihat [panduan persiapan exchange](exchange.qmd#rencanakan-sebelum-mendaftar).

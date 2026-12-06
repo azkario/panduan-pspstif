@@ -1,0 +1,28 @@
+.navbar { border-bottom: 3px solid #d5ad44; }
+.navbar-brand { font-weight: 700; }
+main.content { max-width: 900px; }
+main h2 { margin-top: 2rem; }
+.table { font-size: 0.95rem; }
+.iup-explorer { background: #f4f7fb; border: 1px solid #d9e4ef; border-radius: 12px; padding: 1.3rem; margin: 1.5rem 0; }
+.iup-explorer h3 { margin-top: 0; }
+.iup-controls { display: flex; flex-wrap: wrap; gap: 1rem; }
+.iup-controls label { display: flex; flex-direction: column; flex: 1 1 200px; font-weight: 600; gap: .3rem; }
+.iup-controls select { width: 100%; padding: .5rem; border: 1px solid #9aabc0; border-radius: 5px; background: white; color: #172b42; }
+.iup-summary { font-weight: 600; margin: 1rem 0; }
+.iup-hint { color: #465e73; font-size: .9rem; }
+.iup-bar-row { display: grid; grid-template-columns: minmax(140px, 2fr) minmax(100px, 3fr); align-items: center; gap: .7rem; margin: .55rem 0; }
+.iup-bar-track { height: 1.5rem; background: #e1eaf3; border-radius: 4px; }
+.iup-bar { display: block; position: relative; height: 100%; background: #17608c; border: 0; border-radius: 4px; cursor: pointer; }
+.iup-bar:hover, .iup-bar:focus { background: #0b4164; outline: 2px solid #d5ad44; outline-offset: 2px; }
+.iup-tooltip { display: none; position: absolute; z-index: 2; left: 50%; bottom: calc(100% + 7px); transform: translateX(-50%); white-space: nowrap; color: white; background: #17354e; border-radius: 4px; padding: .3rem .5rem; font-size: .85rem; font-weight: 600; }
+.iup-bar:hover .iup-tooltip, .iup-bar:focus .iup-tooltip { display: block; }
+@media (max-width: 550px) { .iup-bar-row { grid-template-columns: 1fr; gap: .2rem; margin-bottom: .8rem; } }
+.cohort-legend { display:flex; flex-wrap:wrap; gap:1rem; margin: 1.5rem 0; }
+.cohort-legend i { display:inline-block; width: .85rem; height:.85rem; }
+.cohort-graph { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.cohort-group { display:flex; flex-direction:column; align-items:center; gap:.3rem; }
+.cohort-bars { height:200px; width:100%; display:flex; align-items:end; justify-content:center; gap:.3rem; border-bottom:1px solid #cbd8e5; padding-top:25px; box-sizing:content-box; }
+.cohort-bar { position:relative; width:min(38%,60px); }
+.cohort-bar span { position:absolute; bottom:calc(100% + 4px); left:50%; transform:translateX(-50%); font-weight:700; }
+.cohort-bar.ti { background:#1b66a5; color:#1b66a5; } .cohort-bar.tb { background:#23a19e; color:#168d8a; }
+.cohort-group small { color:#536c8b; }

@@ -1,0 +1,23 @@
+---
+title: "Panduan Mahasiswa Sarjana DTETI"
+---
+
+Panduan ini membantu mahasiswa sarjana Teknik Elektro (PSPSTE), Teknologi Informasi (PSPSTIF), dan Teknik Biomedis (PSPSTB) UGM memahami kurikulum secara umum. Panduan exchange dan magang ditujukan bagi mahasiswa PSPSTIF dan PSPSTB.
+
+## Mulai dari kebutuhanmu
+
+### [Kurikulum](kurikulum-umum.qmd)
+
+Kenali struktur kurikulum, kegiatan akademik, dan rujukan masing-masing program studi.
+
+### [Exchange](exchange.qmd)
+
+Cari peluang pertukaran dan double degree, kenali universitas mitra, dan pahami proses pengakuan kredit.
+
+### [Magang](magang.qmd)
+
+Pelajari jalur mitra DTETI dan mitra usulan mahasiswa, serta perbedaan kerja praktik dan magang terintegrasi.
+
+::: {.callout-note}
+Ketersediaan program dan ketentuan akademik dapat berbeda menurut program studi, angkatan, dan periode. Periksa pengumuman resmi dan konsultasikan rencanamu dengan Dosen Pembimbing Akademik (DPA) atau program studi.
+:::

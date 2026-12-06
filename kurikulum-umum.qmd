@@ -1,0 +1,17 @@
+---
+title: "Mengenal Kurikulum"
+---
+
+Kurikulum membantu mahasiswa merencanakan mata kuliah wajib, pilihan, praktikum, proyek, dan kegiatan di luar kampus. Susunan dan aturan yang berlaku bergantung pada program studi dan angkatan.
+
+## Informasi per program studi
+
+- [Teknik Elektro (PSPSTE): ringkasan dan dokumen Kurikulum 2026](kurikulum-pspste.qmd)
+- [Teknologi Informasi (PSPSTIF): ringkasan Kurikulum 2026](kurikulum.qmd)
+- [Teknik Biomedis (PSPSTB): ringkasan dan dokumen Kurikulum 2026](kurikulum-pspstb.qmd)
+
+Ketiga ringkasan menyebutkan total 144 SKS untuk Kurikulum 2026. Periksa dokumen kurikulum dan ketentuan angkatan masing-masing sebelum menyusun rencana studi.
+
+## Merencanakan kegiatan di luar kampus
+
+Perhatikan mata kuliah wajib, prasyarat, jadwal, dan sisa masa studi. Bicarakan rencana [exchange](exchange.qmd) atau [magang](magang.qmd) dengan DPA dan program studi sebelum mendaftar, terutama bila ingin mengajukan pengakuan SKS. Pengakuan kredit mengikuti penilaian dan persetujuan yang berlaku; tidak otomatis diberikan.

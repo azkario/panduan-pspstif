@@ -1,0 +1,154 @@
+---
+title: "Kurikulum PSPSTB 2026"
+subtitle: "Program Sarjana Program Studi Teknik Biomedis — FT UGM"
+lang: id
+toc: true
+toc-depth: 3
+---
+
+## Gambaran umum
+
+Kurikulum Teknik Biomedis menggabungkan sains dan matematika, ilmu kesehatan, serta rekayasa melalui praktikum, proyek, dan pengalaman industri. Dokumen menetapkan total **144 SKS**, terdiri atas 129 SKS teori dan 15 SKS praktikum dan proyek (Bagian 2.4.1, hlm. 53).
+
+[Unduh dokumen kurikulum PSPSTB 2026 lengkap (PDF)](dokumen/kurikulum-pspstb-2026.pdf){.btn .btn-primary}
+
+::: {.callout-important}
+## Perbedaan dalam dokumen sumber
+Tabel 2.20 mencantumkan total semester 5 sebesar 19 SKS dan semester 8 sebesar 9 SKS. Penjumlahan mata kuliah pada tabel tersebut menghasilkan **20 SKS** dan **8 SKS**. Tabel di bawah mempertahankan mata kuliah dan bobot pada setiap baris, serta menampilkan hasil penjumlahannya. Konfirmasi rencana studi kepada program studi atau Dosen Pembimbing Akademik (DPA). Narasi dan tabel komposisi bidang pada hlm. 53 juga berbeda; gunakan dokumen lengkap dan konfirmasi prodi untuk rincian resmi.
+:::
+
+## Mata kuliah per semester
+
+Mengacu pada Tabel 2.20, hlm. 65–68. Kode dengan huruf X dipertahankan sesuai dokumen.
+
+### Semester 1
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM261101 | Probabilitas dan Variabel Acak | 2 |
+| TKF261102 | Kalkulus | 3 |
+| TKF261103 | Aljabar | 3 |
+| TKF261104 | Kimia Dasar | 3 |
+| TKF261105 | Fisika Dasar | 3 |
+| TBM261106 | Anatomi Manusia | 2 |
+| TBM261107 | Pemrograman Dasar | 2 |
+| TBM261108 | Pengantar Keilmuan Teknik Biomedis | 1 |
+| | **Jumlah baris** | **19** |
+
+### Semester 2
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM261201 | Statistika | 2 |
+| TBM261202 | Analisis Variabel Kompleks | 2 |
+| TBM261203 | Kalkulus Variabel Jamak | 3 |
+| TBM261204 | Fenomena Biotransport | 2 |
+| TBM261205 | Fisika Listrik Magnet Gelombang | 2 |
+| TBM261206 | Fisiologi Manusia | 2 |
+| TBM261207 | Biologi Sel dan Genetika | 3 |
+| TKF261208 | Konsep Keteknikan untuk Peradaban / Sustainable Future Skill | 3 |
+| TBM261209 | Prakt. Pemrograman Dasar | 1 |
+| | **Jumlah baris** | **20** |
+
+### Semester 3
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM262101 | Matematika Diskrit | 3 |
+| TBM262102 | Persamaan Diferensial | 3 |
+| TBM262103 | Teknik Biomagnetika | 3 |
+| TBM262104 | Metode Numeris | 3 |
+| TBM262105 | Elektronika Dasar | 3 |
+| TBM262106 | Analisis Untai Elektrik DC | 2 |
+| UNU262107 | Bahasa Indonesia dan Komunikasi Profesional | 2 |
+| TBM262108 | Prakt. Sains Dasar | 1 |
+| | **Jumlah baris** | **20** |
+
+### Semester 4
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM262201 | Teknik Digital dan Mikroprosesor | 3 |
+| TBM262202 | Isyarat dan Sistem | 3 |
+| TBM262203 | Algoritma Struktur Data | 2 |
+| TBM262204 | Pengukuran dan Instrumentasi Biomedis | 2 |
+| TBM262205 | Elektronika Biomedis | 2 |
+| TBM262206 | Sensor, Aktuator, dan Antarmuka | 2 |
+| TBM262207 | Teknik Biomaterial | 2 |
+| FIU262208 | Pancasila | 2 |
+| TBM262209 | Proyek Junior Teknik Biomedis | 2 |
+| | **Jumlah baris** | **20** |
+
+### Semester 5
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM263101 | Teknik Kendali Biomedis | 2 |
+| TBM263102 | Pengolahan Isyarat dan Citra Biomedis | 2 |
+| TBM263103 | Kecerdasan Artifisial | 3 |
+| TBM263104 | Teknik Pencitraan Biomedis | 2 |
+| TBM263105 | Teknik Biomekanika | 2 |
+| TBM263106 | Regulasi dan Standar Alat Kesehatan | 2 |
+| UNU263107 | Kewarganegaraan | 2 |
+| UNU263108 | Humaniora Digital | 2 |
+| TBM263109 | Proyek Senior Teknik Biomedis | 3 |
+| | **Jumlah baris** | **20** |
+
+### Semester 6
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM26321X | Spesialisasi 1 | 5 |
+| TBM26322X | Spesialisasi 2 | 5 |
+| TBM26323X | Spesialisasi 3 | 5 |
+| TBM263204 | Etika Teknik Biomedis | 1 |
+| TBM263205 | Proyek Individu | 3 |
+| | **Jumlah baris** | **19** |
+
+### Semester 7
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM26411X | Spesialisasi Industri | 4 |
+| TBM264102 | Magang Industri | 2 |
+| FIU264103 | Agama | 2 |
+| UNU264104 | Kuliah Kerja Nyata | 8 |
+| TBM264105 | Proyek Perancangan Teknik Biomedis 1 | 2 |
+| | **Jumlah baris** | **18** |
+
+### Semester 8
+
+| Kode | Mata kuliah | SKS |
+|---|---|---:|
+| TBM264201 | Kewirausahaan Biomedis | 2 |
+| TKF264202 | Literasi Kesehatan / K5L | 2 |
+| TBM264203 | Kuliah Umum (Studium Generale) | 2 |
+| TBM264204 | Proyek Perancangan Teknik Biomedis 2 | 2 |
+| | **Jumlah baris** | **8** |
+
+## Spesialisasi dan pilihan studi
+
+Dokumen mengalokasikan **19 SKS Spesialisasi Mandiri** melalui mata kuliah prodi, mata kuliah lintas prodi, proyek industri, pertukaran mahasiswa, atau kombinasi jalur tersebut. Tabel 2.18 (hlm. 63–64) memuat empat kelompok mata kuliah pilihan:
+
+- Diagnostik Pencitraan Biomedis Cerdas
+- Telemedisin
+- Sistem Biomedis Terintegrasi Manusia
+- Manufaktur Biomedis Tingkat Lanjut
+
+Tabel yang sama juga mencantumkan Proyek Industri dan Pembelajaran Multidisiplin. Kode mata kuliah pilihan pada sumber berulang antar kelompok, sehingga perlu dikonfirmasi kepada program studi sebelum digunakan untuk pendaftaran. Daftar lengkap mata kuliah pilihan tersedia dalam [dokumen sumber](dokumen/kurikulum-pspstb-2026.pdf).
+
+Dokumen juga membahas skema reguler, IUP, multidisiplin, double degree / double major, dan fast track. Mahasiswa IUP diminta mendiskusikan pilihan skema paling lambat semester 4; ketentuan *learning agreement* dan konversi dijelaskan pada Bagian 2.4.1.5. Pengakuan kredit perlu persetujuan program studi.
+
+## Proyek dan pengalaman industri
+
+Proyek Junior dan Senior dijadwalkan pada semester 4 dan 5, Proyek Individu pada semester 6, serta Proyek Perancangan Teknik Biomedis 1 dan 2 pada semester 7 dan 8. Magang Industri tercantum pada semester 7. Lihat diagram alir dalam dokumen sumber untuk hubungan dan prasyarat mata kuliah.
+
+## Persyaratan yudisium
+
+Menurut Bagian 2.4.5 (hlm. 68–69), mahasiswa harus memenuhi seluruh CPL; lulus praktikum, Proyek Individu dan kedua Proyek Perancangan; memperoleh nilai minimum C untuk Pancasila, Agama, dan Kewarganegaraan; serta menyelesaikan minimal 144 SKS dengan IPK minimal 2,00, nilai D maksimal 36 SKS, dan tanpa nilai E. Persyaratan nilai mata kuliah universitas dan fakultas mengikuti pedoman yang berlaku.
+
+Dokumen juga menetapkan salah satu bukti kemampuan bahasa Inggris: AcEPT UGM minimal 175, TOEFL ITP 450, TOEFL iBT 54, IELTS 5.0, TOEIC 450, Duolingo 70, atau TOEFL-like berbasis kertas 450. Untuk TOEFL-like, ujian harus diselenggarakan di lingkungan UGM. Pastikan ketentuan terbaru kepada program studi.
+
+## Sumber
+
+Buku Kurikulum 2026 Program Sarjana Program Studi Teknik Biomedis, DTETI, Fakultas Teknik UGM, khususnya Bab 2. [Baca dokumen lengkap](dokumen/kurikulum-pspstb-2026.pdf).

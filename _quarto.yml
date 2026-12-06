@@ -1,0 +1,68 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - kurikulum-umum.qmd
+    - kurikulum.qmd
+    - kurikulum-pspste.qmd
+    - kurikulum-pspstb.qmd
+    - exchange.qmd
+    - utp-malaysia.qmd
+    - chang-gung-university.qmd
+    - tuat-jepang.qmd
+    - double-degree-monash.qmd
+    - statistik-iup-exchange.qmd
+    - magang.qmd
+    - about.qmd
+  resources:
+    - dokumen/kurikulum-pspstb-2026.pdf
+    - dokumen/kurikulum-pspstif-2026.pdf
+    - dokumen/kurikulum-pspste-2026.pdf
+
+website:
+  title: "Panduan Mahasiswa Sarjana DTETI"
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Beranda
+      - href: kurikulum-umum.qmd
+        text: Kurikulum
+      - href: exchange.qmd
+        text: Exchange
+      - href: magang.qmd
+        text: Magang
+      - href: about.qmd
+        text: Tentang
+  sidebar:
+    style: docked
+    contents:
+      - index.qmd
+      - section: Kurikulum
+        contents:
+          - kurikulum-umum.qmd
+          - text: Teknik Elektro (PSPSTE)
+            href: kurikulum-pspste.qmd
+          - text: Teknologi Informasi (PSPSTIF)
+            href: kurikulum.qmd
+          - text: Teknik Biomedis (PSPSTB)
+            href: kurikulum-pspstb.qmd
+      - section: Exchange
+        href: exchange.qmd
+        contents:
+          - utp-malaysia.qmd
+          - chang-gung-university.qmd
+          - tuat-jepang.qmd
+          - text: Double Degree Monash
+            href: double-degree-monash.qmd
+          - text: Statistik IUP dan Exchange
+            href: statistik-iup-exchange.qmd
+      - magang.qmd
+      - about.qmd
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    lang: id
+    toc: true
+    number-sections: false

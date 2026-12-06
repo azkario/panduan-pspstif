@@ -1,0 +1,52 @@
+---
+title: "TUAT Jepang"
+subtitle: "Fokus rencana semester exchange Tokyo University of Agriculture and Technology"
+lang: id
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: false
+---
+
+## Ringkasan
+
+Tokyo University of Agriculture and Technology (TUAT), Jepang, tercatat dalam program yang sedang dipersiapkan untuk tahun 2027. Rencana mencakup semester exchange dengan komponen kuliah dan penelitian di laboratorium.
+
+Pendaftaran belum dapat dipastikan terbuka. Letter of Intent perlu disiapkan menurut catatan kerja sama September 2026.
+
+## Rencana periode 2027
+
+| Informasi | Catatan fact sheet 26 Oktober 2026 |
+|---|---|
+| Periode | September 2027–Februari 2028 |
+| Tenggat aplikasi | 30 April 2027 (konfirmasi tenggat internal DTETI) |
+| September | Kuliah intensif |
+| Oktober–Desember | Mata kuliah reguler |
+| Oktober–Februari | Proyek penelitian di laboratorium; topik ditentukan bersama supervisor |
+| Akhir Februari | Presentasi hasil penelitian dan penilaian |
+
+::: {.callout-note}
+Kuota outbound UGM belum dapat dipastikan dari logbook. Angka dua mahasiswa pada fact sheet merujuk pada mahasiswa TUAT, sedangkan catatan perjanjian September menyebut empat mahasiswa untuk satu semester tanpa penjelasan arah yang memadai. Tunggu konfirmasi resmi sebelum menggunakan angka tersebut.
+:::
+
+## Bentuk kegiatan
+
+Rencana semester exchange terdiri atas:
+
+- Kuliah intensif pada bulan September.
+- Mata kuliah reguler pada Oktober–Desember.
+- Proyek penelitian di laboratorium pada Oktober–Februari.
+- Presentasi hasil penelitian dan penilaian pada akhir Februari.
+
+Topik penelitian akan ditentukan bersama supervisor TUAT. Mahasiswa perlu menyiapkan proposal dan surat kesediaan supervisor sebelum penelitian dapat disetujui.
+
+## Persiapan
+
+1. Konsultasikan rencana dengan DPA dan Program Studi.
+2. Periksa pengumuman resmi DTETI mengenai nominasi dan tenggat aplikasi.
+3. Siapkan rencana mata kuliah dan/atau proposal penelitian.
+4. Diskusikan kemungkinan konversi sebelum penerimaan dan keberangkatan.
+5. Siapkan dokumen administratif, termasuk visa atau Certificate of Eligibility jika dipersyaratkan.
+
+Untuk aturan konversi course-based dan research-based, lihat [panduan International Exchange & Exposure](exchange.qmd).

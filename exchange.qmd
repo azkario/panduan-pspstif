@@ -1,0 +1,80 @@
+---
+title: "Exchange dan Mobilitas Internasional"
+subtitle: "Panduan awal untuk mahasiswa sarjana PSPSTIF dan PSPSTB"
+---
+
+Exchange memberi kesempatan mengikuti kegiatan akademik di institusi lain. Bentuk, persyaratan, jadwal, biaya, dan peluang pengakuan SKS berbeda menurut program. Periksa ketentuan program studi dan pengumuman periode yang dituju.
+
+## Perbandingan course-based dan research-based exchange
+
+| Aspek | Course-based exchange | Research-based exchange |
+|---|---|---|
+| Kegiatan utama | Mengikuti dan menyelesaikan mata kuliah di universitas mitra. | Mengerjakan proyek riset di laboratorium mitra dengan bimbingan supervisor. |
+| Persiapan akademik | Pilih mata kuliah mitra dan siapkan usulan padanan di DTETI. | Pilih topik dan lab, lalu sepakati rencana riset dengan calon supervisor. |
+| Dokumen untuk pemetaan | Silabus, LO, beban pembelajaran, dan transkrip hasil studi. | Rencana riset, catatan beban kegiatan, dan bukti hasil atau penyelesaian riset. |
+
+Lihat [ketentuan pengakuan kredit](#pengakuan-kredit) untuk aturan konversi SKS dan proses persetujuan dan [daftar calon supervisor](#research-based-exchange) untuk pilihan riset.
+
+## Rencanakan sebelum mendaftar
+
+1. Pilih skema yang sesuai dengan tujuan belajar. Periksa syarat untuk prodi dan angkatanmu, jadwal, bahasa pengantar, biaya, dan pembiayaan pada pengumuman terbaru.
+2. Bahas rencana dengan DPA dan program studi, termasuk mata kuliah wajib, prasyarat, dan dampak pada jadwal kelulusan.
+3. Jika mengajukan [pengakuan kredit](#pengakuan-kredit), tanyakan dokumen, persetujuan, dan kebutuhan *learning agreement* sebelum berangkat.
+4. Ikuti prosedur pendaftaran dan nominasi. Simpan dokumen akademik dan bukti penyelesaian untuk pengajuan setelah kembali.
+
+## Pengakuan kredit {#pengakuan-kredit}
+
+- **Research-based exchange.** Kegiatan riset hanya dapat dikonversi ke **mata kuliah pilihan DTETI** pada program studi asal mahasiswa.
+- **Course-based exchange.** Mata kuliah di universitas mitra dapat dikonversi ke **mata kuliah wajib DTETI** pada program studi asal jika memenuhi dua kriteria. Kesesuaian *learning outcomes* (LO) mata kuliah mitra dengan capaian pembelajaran mata kuliah (CPMK) DTETI harus mencapai ambang yang berlaku. Total jam pembelajaran juga harus memenuhi beban belajar yang setara dengan jumlah SKS mata kuliah DTETI yang diusulkan.
+
+Konfirmasikan ambang kesesuaian LO/CPMK dan ekuivalensi jam pembelajaran dengan program studi sebelum mengajukan konversi.
+
+Rapat akademik menilai usulan pengakuan berdasarkan dokumen pendukung dan kurikulum yang berlaku. [Panduan pertukaran dan transfer kredit DTETI](https://sarjana.jteti.ugm.ac.id/akademik/penjelasan-aktivitas-akademik/pertukaran-pelajar-dan-transfer-kredit/)
+
+Kurikulum PSPSTB 2026 menyebut pertukaran sebagai salah satu opsi Spesialisasi Mandiri, dengan ketentuan perencanaan dan pemetaan untuk skema tertentu. Lihat [ringkasan PSPSTB](kurikulum-pspstb.qmd) dan dokumen sumber. Ketentuan PSPSTIF dapat dilihat pada [ringkasan PSPSTIF](kurikulum.qmd).
+
+## Temukan peluang
+
+- [Exchange & Double Degree DTETI](https://sarjana.jteti.ugm.ac.id/kemahasiswaan/peluang-mahasiswa/exchange-double-degree/) memuat informasi peluang mahasiswa dan tautan pembaruan yang disediakan DTETI.
+- [Daftar exchange OIA UGM](https://oia.ugm.ac.id/exchange-program-2026/) dan [panduan outgoing OIA](https://oia.ugm.ac.id/outgoing/) memuat penawaran serta prosedur mobilitas tingkat universitas.
+- [Statistik mahasiswa IUP dan universitas tujuan](statistik-iup-exchange.qmd) merangkum data monitoring mobilitas DTETI.
+
+*Sumber DTETI dan OIA diperiksa 6 Desember 2026.*
+
+## Panduan universitas mitra
+
+- [Universiti Teknologi PETRONAS (UTP), Malaysia](./utp-malaysia.html)
+- [Chang Gung University (CGU), Taiwan](./chang-gung-university.html)
+- [Tokyo University of Agriculture and Technology (TUAT), Jepang](./tuat-jepang.html)
+- [Monash University, Australia — Double Degree Data Science](double-degree-monash.qmd)
+
+## Pertukaran berbasis riset {#research-based-exchange}
+
+Saran untuk **TIF (Teknologi Informasi)** dan **TB (Teknik Biomedis)** di bawah ini didasarkan pada kecocokan topik riset. Konfirmasikan ketersediaan supervisor, kelayakan prodi, dan jalur nominasi dengan DTETI untuk periode yang dituju.
+
+### Shibaura Institute of Technology (SIT)
+
+**Disarankan untuk TIF dan TB.** *Research Exchange Program* berlangsung **1 bulan–1 tahun** dan menerima pengajuan dari mahasiswa S1 yang sudah berada di tahun ketiga saat program dimulai. Periksa persyaratan bahasa Inggris, jadwal nominasi, dan prosedur penempatan lab. [Program resmi SIT](https://www.shibaura-it.ac.jp/en/study/exchange_programs/research.html)
+
+| Calon supervisor | Bidang riset dan profil | Saran prodi |
+|---|---|---|
+| Dr. Phan Xuan Tan | AI, visi komputer, pengolahan citra, dan rekonstruksi 3D. [Mobile Multimedia Communications Laboratory](https://www.shibaura-it.ac.jp/en/research/laboratory/00005.html) | **TIF** untuk visi komputer. **TB** jika tersedia proyek pencitraan biomedis. |
+| Dr. Tipporn Laohakangvalvit | Komputasi afektif, pengolahan sinyal biologis, AI, dan evaluasi pengalaman pengguna. [Affective Technologies Laboratory](https://www.shibaura-it.ac.jp/en/research/laboratory/00045.html) | **Keduanya.** TIF untuk AI dan interaksi manusia–komputer, TB untuk sinyal biologis. |
+| Dr. Ahmet Cetinkaya | Teori kendali, sistem stokastik, dan pembelajaran mesin statistik. [Stochastic Systems and Control Laboratory](https://www.shibaura-it.ac.jp/en/research/laboratory/00016.html) | **Terutama TIF**, khususnya untuk pemodelan komputasional dan pembelajaran mesin. |
+| Dr. Aaryashree | Sensor, semikonduktor, dan elektronika fleksibel. [Advanced Electronics and Sensor Devices Lab](https://www.shibaura-it.ac.jp/en/research/laboratory/00046.html) | **Terutama TB** untuk sensor dan instrumentasi. **TIF** jika proyek berfokus pada komputasi perangkat sensor. |
+| Dr. Azham Zulkharnain | Mikrobiologi molekuler, enzim, dan bioteknologi lingkungan. [Molecular Microbiology Laboratory](https://www.shibaura-it.ac.jp/en/research/laboratory/00253.html) | **TB**, jika topik dan metode proyek sesuai dengan rencana akademik. |
+
+### Chiba University
+
+**Disarankan untuk TIF dan TB**, dengan pilihan supervisor sesuai topik. Laporan kunjungan mencatat penjajakan pertukaran berbasis riset dengan Prof. Takei serta peluang riset bersama dan pertukaran mahasiswa dengan Prof. Josaphat. Durasi dan mekanisme penerimaan perlu dikonfirmasi.
+
+| Calon supervisor | Bidang riset dan profil | Saran prodi |
+|---|---|---|
+| Prof. Masahiro Takei | Tomografi listrik, pencitraan biomedis, dan pembelajaran mesin untuk rekonstruksi citra. [Profil riset Chiba University](https://iaar.chiba-u.jp/en/research/article_social06.html) | **Keduanya.** TB untuk instrumentasi dan pencitraan, TIF untuk rekonstruksi citra dan pembelajaran mesin. |
+| Prof. Josaphat Tetuko Sri Sumantyo | Penginderaan jauh dan radar apertur sintetis (SAR) untuk observasi lingkungan. [Profil Chiba University](https://dou.tu.chiba-u.ac.jp/staff/area2/josaphat_tetuko_sri_sumantyo.html) | **Terutama TIF** untuk pengolahan citra radar dan analisis data geospasial. |
+
+### Tokai University
+
+**Disarankan untuk TIF dan TB.** **Prof. Kazuhiko Hamamoto** meneliti realitas virtual (VR) untuk teknik medis, termasuk citra medis, antarmuka haptik, dan respons fisiologis di lingkungan virtual. **TIF** sesuai untuk pengembangan VR dan interaksi manusia–komputer. **TB** sesuai untuk simulasi medis dan pengolahan citra atau sinyal biomedis. Laporan kunjungan mencatat peluang pertukaran berbasis riset. Konfirmasikan periode, topik, dan biaya akomodasi sebelum mengajukan nominasi. [Profil resmi Tokai University](https://www.u-tokai.ac.jp/facultyguide/faculty/2350/)
+
+*Sumber penjajakan mitra dan nama calon supervisor: [laporan kunjungan UGM ke Jepang, April 2026, slide 33 dan 36–44](https://ugm365-my.sharepoint.com/:p:/g/personal/azkario_365_ugm_ac_id/IQDi2hdO5WZ5QKqeQhdHPE_vAXHv_d0Xuyjq-QocYk-s1dM?e=AZfeWw).*
