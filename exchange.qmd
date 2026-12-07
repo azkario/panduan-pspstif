@@ -48,6 +48,50 @@ Kurikulum PSPSTB 2026 menyebut pertukaran sebagai salah satu opsi Spesialisasi M
 - [Tokyo University of Agriculture and Technology (TUAT), Jepang](./tuat-jepang.html)
 - [Monash University, Australia — Double Degree Data Science](double-degree-monash.qmd)
 
+## Daftar universitas pada opsi exchange course-based
+
+Daftar berikut merangkum universitas yang tercantum pada lembar **Course-based** dalam [2026_University Options.xlsx](http://ugm.id/iupdeie) (akun UGM 365 diperlukan). Nama yang berulang pada beberapa opsi dicantumkan satu kali.
+
+Daftar ini merupakan informasi peluang, bukan jaminan bahwa setiap universitas membuka program atau mata kuliah untuk setiap periode. Konfirmasikan ketersediaan, persyaratan, kesesuaian akademik, dan pengakuan kredit sebelum mendaftar.
+
+### Asia Timur
+
+- **China:** Xiamen University; Tsinghua University.
+- **Jepang:** Saitama University; Aoyama Gakuin University; The University of Tokyo (UTokyo); Ritsumeikan Asia Pacific University; Meiji University; Yamaguchi University (山口大学); Kyushu University; Toyo University; Yokohama National University; Tokyo Institute of Technology; Nagoya University; Sophia University; Waseda University; Kanazawa University; Shibaura Institute of Technology; Tokyo University of Agriculture and Technology; Chiba University; The University of Electro-Communications (UEC); Tohoku University; Mie University; Chubu University; Nara Women's University; Ibaraki University; Shizuoka University.
+- **Korea Selatan:** Kyungpook National University; KOREATECH / Korea University of Technology and Education; Sejong University; Jeonbuk National University; Kangwon National University; Chonnam National University.
+- **Taiwan:** National Formosa University (NFU); National Taiwan University; Chang Gung University.
+
+### Asia Tenggara
+
+- **Thailand:** King Mongkut’s Institute of Technology Ladkrabang (KMITL); King Mongkut’s University of Technology Thonburi (KMUTT); Chiang Mai University (CMU).
+- **Vietnam:** Posts and Telecommunications Institute of Technology (PTIT).
+- **Malaysia:** Universiti Malaya; Universiti Tunku Abdul Rahman (UTAR); INTI International University; Universiti Kuala Lumpur.
+- **Singapura:** Singapore Management University.
+- **Filipina:** Ateneo de Manila University.
+
+### Eropa
+
+- **Denmark:** Aarhus University.
+- **Belanda:** Leiden University; University of Twente; University of Groningen; Saxion University of Applied Sciences; Radboud University; Utrecht University; Vrije Universiteit Amsterdam.
+- **Austria:** University of Innsbruck; TU Graz.
+- **Italia:** Politecnico di Milano.
+- **Irlandia:** University of Limerick.
+- **Jerman:** RWTH Aachen.
+- **Turki:** Kirikkale University (KKU).
+- **Swedia:** Lund University.
+- **Swiss:** University of Zurich.
+- **Britania Raya:** University of Leeds.
+
+### Oseania
+
+- **Australia:** University of Sydney; Western Sydney University (WSU); University of Melbourne; Australian National University — Future Research Talent.
+- **Australia / Malaysia:** Monash University.
+
+### Amerika Utara
+
+- **Kanada:** University of British Columbia; University of Toronto — Mitacs Globalink Research Award.
+- **Amerika Serikat:** University of Colorado Boulder; The University of Texas at Dallas.
+
 ## Pertukaran berbasis riset {#research-based-exchange}
 
 Saran untuk **TIF (Teknologi Informasi)** dan **TB (Teknik Biomedis)** di bawah ini didasarkan pada kecocokan topik riset. Konfirmasikan ketersediaan supervisor, kelayakan prodi, dan jalur nominasi dengan DTETI untuk periode yang dituju.
