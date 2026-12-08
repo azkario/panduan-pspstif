@@ -8,9 +8,9 @@ format:
 
 Data diperiksa pada **6 Desember 2026** dari rekap monitoring *Exchange* DTETI. Angka adalah snapshot, bukan data yang diperbarui otomatis. Cakupan meliputi Teknologi Informasi dan Teknik Biomedis, angkatan 2024–2026.
 
-## Status mahasiswa IUP
+## Status mahasiswa IUP DTETI
 
-Grafik mencakup mahasiswa berstatus **AKTIF atau REGISTRASI**. Status akademik ini tidak memastikan mahasiswa sedang menjalani kegiatan internasional. Dari 134 mahasiswa, 113 belum memiliki tanggal mulai valid.
+Grafik mencakup mahasiswa berstatus AKTIF atau REGISTRASI. 
 
 <div class="cohort-legend"><span><i style="background:#1b66a5"></i> Teknologi Informasi</span><span><i style="background:#23a19e"></i> Teknik Biomedis</span></div>
 <div class="cohort-graph" aria-label="Mahasiswa aktif atau registrasi menurut angkatan dan program studi">
@@ -19,9 +19,8 @@ Grafik mencakup mahasiswa berstatus **AKTIF atau REGISTRASI**. Status akademik i
 <div class="cohort-group"><div class="cohort-bars"><div class="cohort-bar ti" style="height:100.0%" title="Teknologi Informasi: 38"><span>38</span></div><div class="cohort-bar tb" style="height:55.26315789473685%" title="Teknik Biomedis: 21"><span>21</span></div></div><strong>2026</strong><small>Total 59</small></div>
 </div>
 
-## Mahasiswa dengan tanggal mulai kegiatan
-
-Terdapat **21 mahasiswa** dengan tanggal mulai valid: 18 dari Teknologi Informasi dan 3 dari Teknik Biomedis. Seluruhnya angkatan 2024. Sebanyak 12 memiliki tanggal mulai pada 2026 dan 9 pada Januari–April 2027. Karena sebagian kegiatan 2026 mungkin sudah selesai, serta kegiatan 2027 belum dimulai pada tanggal snapshot, jumlah ini tidak boleh dibaca sebagai jumlah yang sedang berkegiatan pada 6 Desember 2026.
+## Mahasiswa IUP yang telah menempuh kegiatan internasional
+Hingga Desember 2026, terdapat **21 mahasiswa** yang telah menempuh kegiatan internasional atau telah diterima di Universitas tujuan. Data ini mencakup mahasiswa IUP semua angkatan.
 
 ::: {.iup-explorer}
 ### Jelajahi universitas tujuan
@@ -43,9 +42,9 @@ Terdapat **21 mahasiswa** dengan tanggal mulai valid: 18 dari Teknologi Informas
 <noscript>Aktifkan JavaScript untuk melihat grafik dan menggunakan filter.</noscript>
 :::
 
-## Catatan kualitas data
+## Catatan
 
-- Tujuh sel pada kolom *Mulai Kegiatan* berisi teks, yaitu `NOMINATED` (3), `Interested` (3), atau `Rejected` (1). Sel tersebut tidak dihitung sebagai tanggal mulai.
-- Satu baris dihitung sebagai satu mahasiswa; tidak ditemukan NIM ganda dalam 145 baris yang memiliki NIM.
-- Untuk menghitung mahasiswa yang sedang berkegiatan pada suatu tanggal, diperlukan konfirmasi status kegiatan dan tanggal selesai aktual atau aturan yang disepakati untuk memperkirakannya dari durasi.
+<!-- - Tujuh sel pada kolom *Mulai Kegiatan* berisi teks, yaitu `NOMINATED` (3), `Interested` (3), atau `Rejected` (1). Sel tersebut tidak dihitung sebagai tanggal mulai. -->
+<!-- - Satu baris dihitung sebagai satu mahasiswa; tidak ditemukan NIM ganda dalam 145 baris yang memiliki NIM. -->
+<!-- - Untuk menghitung mahasiswa yang sedang berkegiatan pada suatu tanggal, diperlukan konfirmasi status kegiatan dan tanggal selesai aktual atau aturan yang disepakati untuk memperkirakannya dari durasi. -->
 - Data sumber: rekap monitoring *Exchange* DTETI. Akses ke data mentah mengikuti izin yang berlaku.
