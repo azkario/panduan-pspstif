@@ -1,0 +1,241 @@
+---
+title: "Simulasi Rencana Studi Double Degree Monash"
+subtitle: "PSPSTIF Kurikulum 2026 dan Bachelor of Computer Science (C2001) Data Science"
+---
+
+[Kembali ke panduan Double Degree Monash](double-degree-monash.qmd)
+
+Simulasi ini memakai pola **semester 1–3 di UGM, 4–7 di Monash Clayton, dan 8 di UGM**, dengan asumsi masuk Clayton pada Semester 1 dan mengikuti peta C2001 Data Science untuk mahasiswa yang mulai pada 2026, termasuk pembaruan unit untuk 2027. Cocokkan kembali jadwal, prasyarat, dan kode unit dengan *Handbook* tahun masuk Monash.
+
+| Gelar | Kredit dalam simulasi | Syarat yang perlu dikonfirmasi |
+|---|---|---|
+| Sarjana Teknik (S.T.), UGM | **79 SKS** dijadwalkan di UGM. Masih perlu memenuhi **65 SKS** untuk mencapai **144 SKS**. | **42 SKS wajib** masuk usulan pengakuan atau pemenuhan melalui MOOC, **3 SKS wajib** masih terbuka, dan **20 SKS pilihan** perlu dipetakan. |
+| Bachelor of Computer Science (BCompSc), Monash | **48 CP** target pengakuan dari UGM + **96 CP** ditempuh di Clayton = **144 CP** | Monash perlu mengesahkan 48 CP dan penempatannya pada struktur C2001 tahun masuk. |
+
+## Perspektif DTETI
+
+### Mata kuliah yang ditempuh di UGM dan potensi kredit Monash
+
+Unit Monash pada kolom Keterangan adalah usulan padanan berdasarkan paket transfer di **Schedule 2, hlm. 2**. Padanan kode Kurikulum PSPSTIF 2026 perlu dikonfirmasi.
+
+| Semester | Mata kuliah PSPSTIF | SKS | Keterangan |
+|---|---|---:|---|
+| 1 | Aljabar | 3 | — |
+| 1 | Fisika Dasar | 3 | — |
+| 1 | Kalkulus | 3 | — |
+| 1 | Manajemen Informasi | 2 | `FIT1006`\* — Business Information Analysis |
+| 1 | Matematika Diskrit | 3 | `FIT1058`\* — Foundations of Computing / `MAT1830` — Discrete Mathematics for Computer Science |
+| 1 | Pemrograman Dasar | 3 | `FIT1045`\* — Introduction to Programming |
+| 1 | Probabilitas dan Variabel Acak | 2 | — |
+| | **Subtotal semester 1** | **19** | |
+| 2 | Agama | 2 | — |
+| 2 | Algoritme dan Struktur Data | 3 | `FIT1008`\* — Fundamentals of Algorithms / `FIT2115` — Data Structures and Algorithms 1 |
+| 2 | Arsitektur Komputer | 3 | `FIT1047`\* — Introduction to Computer Systems, Networks and Security |
+| 2 | Kalkulus Variabel Jamak | 3 | — |
+| 2 | Praktikum Pemrograman Dasar | 1 | `FIT1045`\* — Introduction to Programming |
+| 2 | Statistika | 2 | — |
+| 2 | Konsep Keteknikan untuk Peradaban | 3 | — |
+| 2 | Teknologi Basis Data | 3 | — |
+| | **Subtotal semester 2** | **20** | |
+| 3 | Isyarat dan Sistem | 3 | — |
+| 3 | Jaringan Komputer | 3 | `FIT1047`\* — Introduction to Computer Systems, Networks and Security |
+| 3 | Kecerdasan Artifisial | 3 | — |
+| 3 | Metode Numeris | 3 | — |
+| 3 | Pemrograman Berorientasi Obyek | 3 | `FIT2099`\* — Object Oriented Design and Implementation |
+| 3 | Persamaan Diferensial | 3 | — |
+| 3 | Praktikum Sains Dasar | 1 | — |
+| 3 | Sistem Operasi | 2 | — |
+| 3 | Pancasila | 2 | Dipindah dari semester 5 dengan persetujuan PSPSTIF. |
+| | **Subtotal semester 3** | **23** | |
+
+\* Monash units recognized, based on Schedule-2_Credit transfer arrangements 26-Nov-2026
+
+Tanda **—** berarti tidak ada padanan Monash yang diajukan dalam simulasi. Paket Schedule 2 mencakup enam unit berkode (`FIT1045`, `FIT1047`, `FIT1058`, `FIT1008`, `FIT2099`, `FIT1006`) serta masing-masing satu slot pilihan level 1 dan level 2. Dalam simulasi ini, Monash perlu menempatkan `FIT2099` dan `FIT1006` pada slot pilihan. Konfirmasikan penempatan keempat slot pilihan serta kode unit yang dicatat dalam keputusan kredit.
+
+**Semester 8 di UGM (17 SKS).** Bahasa Indonesia (2), Kewarganegaraan (2), Kewirausahaan Teknologi (2), Komunikasi Masyarakat (2), KKN (4), Penerapan Teknologi Tepat Guna (2), dan Interaksi Manusia dan Komputer (3). Interaksi Manusia dan Komputer dipindah dari semester 7 dengan persetujuan PSPSTIF. Jika Teknik Visualisasi Grafis ditawarkan dan disetujui untuk semester 8, beban naik menjadi **20 SKS**. [Buku Kurikulum PSPSTIF 2026](dokumen/kurikulum-pspstif-2026.pdf)
+
+## Perspektif Monash
+
+### Peta studi di Clayton
+
+Empat unit per semester, **6 CP per unit**. Kode utama mengikuti peta C2001 Data Science 2026. Unit pengganti ditampilkan di kotak yang sama. Padanan PSPSTIF di setiap kotak adalah usulan untuk *Learning Agreement*.
+
+#### Y2S1 · Semester 4 UGM
+
+:::: {.monash-unit-grid}
+::: {.monash-unit .monash-core}
+**FIT2179**  
+Data Visualisation
+
+*Wajib*
+
+Usulan Rekayasa Data (3 SKS). Perlu bukti transformasi dan aliran data. Teknik Visualisasi Grafis masih memerlukan padanan tersendiri.
+:::
+::: {.monash-unit .monash-core}
+**FIT2004**  
+Algorithms and Data Structures
+
+*Wajib*
+
+Pengganti: `FIT3234`. Calon pilihan untuk capaian algoritme lanjut. Algoritme dan Struktur Data sudah ditempuh di UGM.
+:::
+::: {.monash-unit .monash-core}
+**FIT2094**  
+Databases
+
+*Wajib*
+
+Pengganti mulai 2028: `FIT1062`. Bukti pendukung Rekayasa Data. Teknologi Basis Data sudah ditempuh di UGM.
+:::
+::: {.monash-unit .monash-elective}
+**Pilihan level 1/2/3**  
+Disarankan `FIT1057` · Introduction to Cybersecurity
+
+*Pilihan*
+
+Usulan konversi ke Keamanan Siber (3 SKS), dengan telaah cakupan dan asesmen.
+:::
+::::
+
+#### Y2S2 · Semester 5 UGM
+
+:::: {.monash-unit-grid}
+::: {.monash-unit .monash-core}
+**FIT2086**  
+Modelling for Data Science
+
+*Wajib*
+
+Usulan Teknik Pemodelan dan Simulasi (2 SKS). Perlu bukti eksperimen simulasi dan validasi model.
+:::
+::: {.monash-unit .monash-core}
+**FIT2014**  
+Theory of Computation
+
+*Wajib*
+
+Pengganti mulai 2028: `FIT3235`. Calon pilihan PSPSTIF untuk teori komputasi.
+:::
+::: {.monash-unit .monash-elective}
+**Pilihan level 2**  
+`FIT2002` · IT Project Management
+
+*Pilihan*
+
+Usulan Pengembangan Aplikasi Web (3 SKS) dan Komputasi Awan (2 SKS). Perlu bukti implementasi web dan penerapan layanan cloud.
+:::
+::: {.monash-unit .monash-core}
+**FIT1049**  
+IT Professional Practice
+
+*Wajib*
+
+Usulan Humaniora Digital (2 SKS), Studium Generale (2 SKS), dan Literasi Kesehatan (2 SKS). Literasi Kesehatan dapat dipenuhi melalui MOOC yang disetujui PSPSTIF sebagai alternatif. Monash mencantumkan `FIT1055` sebagai alternatif dan `FIT2119` sebagai pengganti mulai 2028. Telaah ulang padanan jika unitnya berubah.
+:::
+::::
+
+#### Y3S1 · Semester 6 UGM
+
+:::: {.monash-unit-grid}
+::: {.monash-unit .monash-core}
+**FIT3230**  
+Computer Science in Practice: Project 1
+
+*Wajib*
+
+Pengganti `FIT3163`. Usulan Proyek Junior TI (2 SKS), Proyek Perancangan TI 1 (2 SKS), serta Proyek Individual/tugas akhir (3 SKS), dengan asesmen individual untuk tugas akhir.
+:::
+::: {.monash-unit .monash-core}
+**FIT3152**  
+Data Analytics
+
+*Wajib*
+
+Usulan Sistem Terdistribusi (3 SKS). Perlu bukti pemrosesan lintas simpul. Pengganti mulai 2028 adalah `FIT3229`, yang perlu ditelaah kembali untuk konversi.
+:::
+::: {.monash-unit .monash-elective}
+**Pilihan level 3 Data Science**  
+Pilih satu unit dari daftar Monash
+
+*Pilihan spesialisasi*
+
+Contoh: `FIT3181` untuk usulan Pembelajaran Dalam, jika unit tersedia dan disetujui.
+:::
+::: {.monash-unit .monash-elective}
+**Pilihan level 3**  
+`FIT3077` · Software Engineering: Architecture and Design
+
+*Pilihan*
+
+Usulan Desain Sistem (3 SKS) dan Rekayasa Perangkat Lunak (3 SKS). Perlu bukti desain, pengembangan, dan pengujian.
+:::
+::::
+
+#### Y3S2 · Semester 7 UGM
+
+:::: {.monash-unit-grid}
+::: {.monash-unit .monash-core}
+**FIT3231**  
+Computer Science in Practice: Project 2
+
+*Wajib*
+
+Pengganti `FIT3164` mulai S2 2027. Usulan Proyek Senior TI (3 SKS), Proyek Perancangan TI 2 (2 SKS), serta Kerja Praktik/Magang Industri (2 SKS), dengan bukti kegiatan industri.
+:::
+::: {.monash-unit .monash-elective}
+**Pilihan level 3 Data Science**  
+Unit tambahan dari daftar Monash jika tersedia
+
+*Pilihan*
+
+Dapat diajukan sebagai pilihan umum untuk menambah kredit level 3. Padanan PSPSTIF mengikuti unit yang dipilih.
+:::
+::: {.monash-unit .monash-elective}
+**Pilihan**  
+Pilih sesuai sisa syarat kredit
+
+*Pilihan*
+
+Slot ini tersedia untuk pilihan yang memenuhi ketentuan Monash dan dapat diajukan untuk pengakuan pilihan PSPSTIF.
+:::
+::: {.monash-unit .monash-core}
+**FIT1043**  
+Introduction to Data Science
+
+*Wajib*
+
+Ambil penggantinya, `FIT2132` Reasoning with Data, jika mengikuti jadwal 2027. Calon pilihan PSPSTIF.
+:::
+::::
+
+**Penempatan unit.** Simulasi menempatkan `FIT1049` di Y2S2 sesuai daftar dan memakai satu slot pilihan Y3S2 untuk `FIT1043` atau penggantinya, `FIT2132`, sesuai gambar. Pastikan urutan ini memenuhi prasyarat proyek. Jika `FIT2132` harus lulus sebelum Project 1, minta Monash menata ulang slot sebelum enrolmen.
+
+**Pilihan Data Science level 3.** Peta resmi menyebut **pilih satu** dari `FIT3003`, `FIT3154`, `FIT3181`, `FIT3182`, atau `FIT3183`. Dalam simulasi, tempatkan satu unit yang disetujui pada Y3S1 dan gunakan slot Y3S2 sebagai pilihan umum level 3, yang dapat diisi unit Data Science kedua jika diperbolehkan. Dengan dua proyek, `FIT3152`, dua pilihan level 3 Data Science, dan satu pilihan umum level 3, rancangan mencapai **36 CP level 3**. Periksa kembali ketersediaan unit di Clayton dan level unit pengganti. [Peta Data Science 2026 untuk enrolmen ulang 2027](https://www.monash.edu/__data/assets/pdf_file/0019/4150234/2026-C2001-BCompSc-DS-2027-reenrolment.pdf) · [Daftar penggantian unit Monash](https://www.monash.edu/it/current-students/courses/re-enrolment/undergraduate)
+
+Pengakuan PSPSTIF mengikuti hasil telaah capaian pembelajaran dan asesmen. Ajukan setiap MK PSPSTIF satu kali. Unit yang berasal dari *advanced standing* Monash dikeluarkan dari usulan pengakuan kembali.
+
+## Pemeriksaan target kelulusan UGM
+
+| Kelompok MK wajib | SKS | Usulan pemenuhan |
+|---|---:|---|
+| Pengembangan Aplikasi Web, Komputasi Awan, Desain Sistem, Rekayasa Perangkat Lunak | 11 | **Y2S2** `FIT2002` → Pengembangan Aplikasi Web (3) dan Komputasi Awan (2). **Y3S1** `FIT3077` → Desain Sistem (3) dan Rekayasa Perangkat Lunak (3). |
+| Rekayasa Data, Sistem Terdistribusi, Teknik Pemodelan dan Simulasi | 8 | **Y2S1** `FIT2179` → Rekayasa Data (3). **Y3S1** `FIT3152` → Sistem Terdistribusi (3). **Y2S2** `FIT2086` → Teknik Pemodelan dan Simulasi (2). |
+| Proyek Junior TI, Proyek Perancangan TI 1, Proyek Individual/tugas akhir | 7 | **Y3S1** `FIT3230` → Proyek Junior TI (2), Proyek Perancangan TI 1 (2), dan Proyek Individual/tugas akhir (3). |
+| Proyek Senior TI, Proyek Perancangan TI 2, Kerja Praktik/Magang Industri | 7 | **Y3S2** `FIT3231` → Proyek Senior TI (3), Proyek Perancangan TI 2 (2), dan Kerja Praktik/Magang Industri (2). |
+| Humaniora Digital, Studium Generale, Literasi Kesehatan | 6 | **Y2S2** `FIT1049` → Humaniora Digital (2), Studium Generale (2), dan Literasi Kesehatan (2). MOOC yang disetujui PSPSTIF menjadi alternatif untuk Literasi Kesehatan. |
+| Keamanan Siber | 3 | **Y2S1** `FIT1057` → Keamanan Siber (3). |
+| **Total dengan usulan pemenuhan** | **42** | Persetujuan PSPSTIF diperlukan untuk setiap MK. |
+| **Teknik Visualisasi Grafis** | **3** | Masih terbuka. Dapat dijadwalkan di UGM pada semester 8 jika ditawarkan dan disetujui. |
+
+Sistem Operasi (2 SKS) ditempuh di **semester 3** dan Interaksi Manusia dan Komputer (3 SKS) di **semester 8**. Keduanya sudah dihitung dalam 79 SKS yang dijadwalkan di UGM.
+
+Jika Teknik Visualisasi Grafis diambil pada semester 8, totalnya menjadi **82 SKS di UGM + 42 SKS wajib melalui usulan pemenuhan + 20 SKS pilihan = 144 SKS**. Untuk Literasi Kesehatan, gunakan satu jalur pengakuan yang disetujui, melalui `FIT1049` atau MOOC.
+
+Cantumkan bukti dan kriteria asesmen per MK dalam *Learning Agreement*, khususnya untuk unit Monash yang diusulkan memenuhi beberapa MK PSPSTIF. Untuk tugas akhir, tetapkan asesmen dan bukti kontribusi individual. Untuk Kerja Praktik/Magang Industri, tetapkan bukti kegiatan industri. Syarat yudisium PSPSTIF, termasuk tugas akhir dan ujian komprehensif, tetap berlaku. [Buku Kurikulum PSPSTIF 2026](dokumen/kurikulum-pspstif-2026.pdf) · [Mekanisme konversi DTETI](https://jteti.ugm.ac.id/information-engineering-double-degree/)
+
+## Sumber
+
+- Monash University dan Universitas Gadjah Mada, *Credit Transfer Arrangement Schedule: Monash University and Universitas Gadjah Mada, 1.5+2+0.5 model*, Schedule 2, hlm. 1–3.
+- [Buku Kurikulum PSPSTIF 2026](dokumen/kurikulum-pspstif-2026.pdf), bagian 2.4.
+- [Monash — peta studi C2001 Data Science 2026 untuk enrolmen ulang 2027](https://www.monash.edu/__data/assets/pdf_file/0019/4150234/2026-C2001-BCompSc-DS-2027-reenrolment.pdf) dan [daftar penggantian unit](https://www.monash.edu/it/current-students/courses/re-enrolment/undergraduate).
+- [DTETI FT UGM — Program Double Degree PSPSTIF UGM–Monash University](https://jteti.ugm.ac.id/information-engineering-double-degree/).

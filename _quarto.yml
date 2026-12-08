@@ -11,6 +11,7 @@ project:
     - chang-gung-university.qmd
     - tuat-jepang.qmd
     - double-degree-monash.qmd
+    - simulasi-double-degree-monash.qmd
     - statistik-iup-exchange.qmd
     - magang.qmd
     - about.qmd
@@ -55,6 +56,9 @@ website:
           - tuat-jepang.qmd
           - text: Double Degree Monash
             href: double-degree-monash.qmd
+            contents:
+              - text: Simulasi rencana studi
+                href: simulasi-double-degree-monash.qmd
           - text: Statistik IUP dan Exchange
             href: statistik-iup-exchange.qmd
       - magang.qmd

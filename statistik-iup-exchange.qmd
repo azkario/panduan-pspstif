@@ -6,7 +6,7 @@ format:
     include-after-body: statistik-iup-interaktif.html
 ---
 
-Data diperiksa pada **6 Desember 2026** dari file `Monitoring_Exchange_IUP_2024_2026-2.xlsx`, lembar *Monitoring Exchange*. Angka adalah snapshot file, bukan data yang diperbarui otomatis. Cakupan meliputi Teknologi Informasi dan Teknik Biomedis, angkatan 2024–2026.
+Data diperiksa pada **6 Desember 2026** dari rekap monitoring *Exchange* DTETI. Angka adalah snapshot, bukan data yang diperbarui otomatis. Cakupan meliputi Teknologi Informasi dan Teknik Biomedis, angkatan 2024–2026.
 
 ## Status mahasiswa IUP
 
@@ -48,4 +48,4 @@ Terdapat **21 mahasiswa** dengan tanggal mulai valid: 18 dari Teknologi Informas
 - Tujuh sel pada kolom *Mulai Kegiatan* berisi teks, yaitu `NOMINATED` (3), `Interested` (3), atau `Rejected` (1). Sel tersebut tidak dihitung sebagai tanggal mulai.
 - Satu baris dihitung sebagai satu mahasiswa; tidak ditemukan NIM ganda dalam 145 baris yang memiliki NIM.
 - Untuk menghitung mahasiswa yang sedang berkegiatan pada suatu tanggal, diperlukan konfirmasi status kegiatan dan tanggal selesai aktual atau aturan yang disepakati untuk memperkirakannya dari durasi.
-- Data sumber: [workbook monitoring di SharePoint](https://ugm365-my.sharepoint.com/:x:/g/personal/azkario_365_ugm_ac_id/IQB1at5tl-xJRqFdRpZSomR8ARUX3cKoV6Xs00sVCRpQAn8?e=CJHCpJ). Akses mengikuti izin pada sumber. File salinan yang dianalisis: `Monitoring_Exchange_IUP_2024_2026-2.xlsx`.
+- Data sumber: rekap monitoring *Exchange* DTETI. Akses ke data mentah mengikuti izin yang berlaku.

@@ -7,6 +7,8 @@ Mahasiswa Program Studi Sarjana Teknologi Informasi (PSPSTIF) DTETI menempuh sat
 
 ## Alur studi
 
+Lihat [simulasi rencana studi delapan semester](simulasi-double-degree-monash.qmd) untuk daftar mata kuliah dan usulan pengakuan kredit dari kedua arah.
+
 | Semester | Kampus | Fokus |
 |---|---|---|
 | 1–3 | UGM, Yogyakarta | Menyelesaikan mata kuliah dasar dan prasyarat transfer. |

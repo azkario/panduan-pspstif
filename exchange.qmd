@@ -29,30 +29,30 @@ Lihat [ketentuan pengakuan kredit](#pengakuan-kredit) untuk aturan konversi SKS 
 
 Konfirmasikan ambang kesesuaian LO/CPMK dan ekuivalensi jam pembelajaran dengan program studi sebelum mengajukan konversi.
 
-Rapat akademik menilai usulan pengakuan berdasarkan dokumen pendukung dan kurikulum yang berlaku. [Panduan pertukaran dan transfer kredit DTETI](https://sarjana.jteti.ugm.ac.id/akademik/penjelasan-aktivitas-akademik/pertukaran-pelajar-dan-transfer-kredit/)
+Untuk PSPSTIF, jika kegiatan exchange tidak dikonversi ke mata kuliah wajib atau pilihan, kegiatan dapat diakui sebagai **Exchange Experience** hingga maksimal **20 SKS**. Ketentuan PSPSTIF dapat dilihat pada [ringkasan PSPSTIF](kurikulum.qmd).
 
-Kurikulum PSPSTB 2026 menyebut pertukaran sebagai salah satu opsi Spesialisasi Mandiri, dengan ketentuan perencanaan dan pemetaan untuk skema tertentu. Lihat [ringkasan PSPSTB](kurikulum-pspstb.qmd) dan dokumen sumber. Ketentuan PSPSTIF dapat dilihat pada [ringkasan PSPSTIF](kurikulum.qmd).
+Kurikulum PSPSTB 2026 menyebut pertukaran sebagai salah satu opsi Spesialisasi Mandiri, dengan ketentuan perencanaan dan pemetaan untuk skema tertentu. Lihat [ringkasan PSPSTB](kurikulum-pspstb.qmd) dan dokumen sumber.
 
 ## Temukan peluang
 
-- [Exchange & Double Degree DTETI](https://sarjana.jteti.ugm.ac.id/kemahasiswaan/peluang-mahasiswa/exchange-double-degree/) memuat informasi peluang mahasiswa dan tautan pembaruan yang disediakan DTETI.
+- [Universitas mitra DTETI](http://ugm.id/iupdeie) (akun UGM 365 diperlukan). Dokumen ini memuat opsi universitas mitra DTETI serta mitra UGM yang telah memilki MoU tingkat universitas.
+- [Exchange & Double Degree DTETI](https://sarjana.jteti.ugm.ac.id/kemahasiswaan/peluang-mahasiswa/exchange-double-degree/) memuat informasi peluang mahasiswa dan tautan pembaruan pada web DTETI.
 - [Daftar exchange OIA UGM](https://oia.ugm.ac.id/exchange-program-2026/) dan [panduan outgoing OIA](https://oia.ugm.ac.id/outgoing/) memuat penawaran serta prosedur mobilitas tingkat universitas.
 - [Statistik mahasiswa IUP dan universitas tujuan](statistik-iup-exchange.qmd) merangkum data monitoring mobilitas DTETI.
 
 *Sumber DTETI dan OIA diperiksa 6 Desember 2026.*
 
-## Panduan universitas mitra
+## Mitra DTETI
 
+DTETI terus menjalin kerja sama dengan sejumlah mitra di tingkat departemen atau fakultas. Kerja sama tersebut bersifat eksklusif untuk mahasiswa DTETI dan dapat mencakup pertukaran course-based, research-based, atau double degree. Daftar berikut merangkum mitra hingga 2026. Konfirmasikan ketersediaan program, persyaratan, dan prosedur pendaftaran dengan DTETI sebelum mengajukan nominasi.
+
+- [Monash University, Australia — Double Degree Data Science](double-degree-monash.qmd)
 - [Universiti Teknologi PETRONAS (UTP), Malaysia](./utp-malaysia.html)
 - [Chang Gung University (CGU), Taiwan](./chang-gung-university.html)
 - [Tokyo University of Agriculture and Technology (TUAT), Jepang](./tuat-jepang.html)
-- [Monash University, Australia — Double Degree Data Science](double-degree-monash.qmd)
 
 ## Daftar universitas pada opsi exchange course-based
-
-Daftar berikut merangkum universitas yang tercantum pada lembar **Course-based** dalam [2026_University Options.xlsx](http://ugm.id/iupdeie) (akun UGM 365 diperlukan). Nama yang berulang pada beberapa opsi dicantumkan satu kali.
-
-Daftar ini merupakan informasi peluang, bukan jaminan bahwa setiap universitas membuka program atau mata kuliah untuk setiap periode. Konfirmasikan ketersediaan, persyaratan, kesesuaian akademik, dan pengakuan kredit sebelum mendaftar.
+Daftar ini merupakan informasi peluang, bukan jaminan bahwa setiap universitas membuka program atau mata kuliah untuk setiap periode. Konfirmasikan ketersediaan, persyaratan, kesesuaian akademik, dan pengakuan kredit sebelum mendaftar. Informasi lengkap dapat diakses melalui tautan http://ugm.id/iupdeie (akun UGM 365 diperlukan).
 
 ### Asia Timur
 
@@ -96,6 +96,8 @@ Daftar ini merupakan informasi peluang, bukan jaminan bahwa setiap universitas m
 
 Saran untuk **TIF (Teknologi Informasi)** dan **TB (Teknik Biomedis)** di bawah ini didasarkan pada kecocokan topik riset. Konfirmasikan ketersediaan supervisor, kelayakan prodi, dan jalur nominasi dengan DTETI untuk periode yang dituju.
 
+Untuk mengetahui kolaborator DTETI yang bekerja sama dengan peneliti atau supervisor di universitas tujuan, hubungi pengurus program studi.
+
 ### Shibaura Institute of Technology (SIT)
 
 **Disarankan untuk TIF dan TB.** *Research Exchange Program* berlangsung **1 bulan–1 tahun** dan menerima pengajuan dari mahasiswa S1 yang sudah berada di tahun ketiga saat program dimulai. Periksa persyaratan bahasa Inggris, jadwal nominasi, dan prosedur penempatan lab. [Program resmi SIT](https://www.shibaura-it.ac.jp/en/study/exchange_programs/research.html)
@@ -119,6 +121,8 @@ Saran untuk **TIF (Teknologi Informasi)** dan **TB (Teknik Biomedis)** di bawah 
 
 ### Tokai University
 
-**Disarankan untuk TIF dan TB.** **Prof. Kazuhiko Hamamoto** meneliti realitas virtual (VR) untuk teknik medis, termasuk citra medis, antarmuka haptik, dan respons fisiologis di lingkungan virtual. **TIF** sesuai untuk pengembangan VR dan interaksi manusia–komputer. **TB** sesuai untuk simulasi medis dan pengolahan citra atau sinyal biomedis. Laporan kunjungan mencatat peluang pertukaran berbasis riset. Konfirmasikan periode, topik, dan biaya akomodasi sebelum mengajukan nominasi. [Profil resmi Tokai University](https://www.u-tokai.ac.jp/facultyguide/faculty/2350/)
+**Disarankan untuk TIF dan TB.** Laporan kunjungan mencatat peluang pertukaran berbasis riset. Konfirmasikan periode, topik, dan biaya akomodasi sebelum mengajukan nominasi.
 
-*Sumber penjajakan mitra dan nama calon supervisor: [laporan kunjungan UGM ke Jepang, April 2026, slide 33 dan 36–44](https://ugm365-my.sharepoint.com/:p:/g/personal/azkario_365_ugm_ac_id/IQDi2hdO5WZ5QKqeQhdHPE_vAXHv_d0Xuyjq-QocYk-s1dM?e=AZfeWw).*
+| Calon supervisor | Bidang riset dan profil | Saran prodi |
+|---|---|---|
+| Prof. Kazuhiko Hamamoto | Realitas virtual (VR) untuk teknik medis, termasuk citra medis, antarmuka haptik, dan respons fisiologis di lingkungan virtual. [Profil resmi Tokai University](https://www.u-tokai.ac.jp/facultyguide/faculty/2350/) | **TIF** untuk pengembangan VR dan interaksi manusia–komputer. **TB** untuk simulasi medis dan pengolahan citra atau sinyal biomedis. |
