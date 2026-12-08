@@ -1,0 +1,879 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Tentang Panduan",
+    "section": "",
+    "text": "Panduan ini ditujukan bagi mahasiswa sarjana PSPSTE, PSPSTIF, dan PSPSTB DTETI, Fakultas Teknik UGM. Isinya memberikan gambaran kurikulum serta titik awal untuk merencanakan exchange dan magang bagi mahasiswa PSPSTIF dan PSPSTB.\nInformasi merujuk dokumen kurikulum dan laman resmi yang ditautkan pada setiap halaman. Untuk keputusan akademik, gunakan ketentuan program studi dan angkatan yang berlaku serta konfirmasikan kepada DPA atau unit terkait.",
+    "crumbs": [
+      "Beranda",
+      "Tentang Panduan"
+    ]
+  },
+  {
+    "objectID": "statistik-iup-exchange.html",
+    "href": "statistik-iup-exchange.html",
+    "title": "Statistik Mahasiswa IUP dan Mobilitas Internasional",
+    "section": "",
+    "text": "Data diperiksa pada 6 Desember 2026 dari file Monitoring_Exchange_IUP_2024_2026-2.xlsx, lembar Monitoring Exchange. Angka adalah snapshot file, bukan data yang diperbarui otomatis. Cakupan meliputi Teknologi Informasi dan Teknik Biomedis, angkatan 2024–2026.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Statistik IUP dan Exchange"
+    ]
+  },
+  {
+    "objectID": "statistik-iup-exchange.html#status-mahasiswa-iup",
+    "href": "statistik-iup-exchange.html#status-mahasiswa-iup",
+    "title": "Statistik Mahasiswa IUP dan Mobilitas Internasional",
+    "section": "Status mahasiswa IUP",
+    "text": "Status mahasiswa IUP\nGrafik mencakup mahasiswa berstatus AKTIF atau REGISTRASI. Status akademik ini tidak memastikan mahasiswa sedang menjalani kegiatan internasional. Dari 134 mahasiswa, 113 belum memiliki tanggal mulai valid.\n\n Teknologi Informasi Teknik Biomedis\n\n\n\n\n\n26\n\n\n6\n\n\n2024Total 32\n\n\n\n\n27\n\n\n16\n\n\n2025Total 43\n\n\n\n\n38\n\n\n21\n\n\n2026Total 59",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Statistik IUP dan Exchange"
+    ]
+  },
+  {
+    "objectID": "statistik-iup-exchange.html#mahasiswa-dengan-tanggal-mulai-kegiatan",
+    "href": "statistik-iup-exchange.html#mahasiswa-dengan-tanggal-mulai-kegiatan",
+    "title": "Statistik Mahasiswa IUP dan Mobilitas Internasional",
+    "section": "Mahasiswa dengan tanggal mulai kegiatan",
+    "text": "Mahasiswa dengan tanggal mulai kegiatan\nTerdapat 21 mahasiswa dengan tanggal mulai valid: 18 dari Teknologi Informasi dan 3 dari Teknik Biomedis. Seluruhnya angkatan 2024. Sebanyak 12 memiliki tanggal mulai pada 2026 dan 9 pada Januari–April 2027. Karena sebagian kegiatan 2026 mungkin sudah selesai, serta kegiatan 2027 belum dimulai pada tanggal snapshot, jumlah ini tidak boleh dibaca sebagai jumlah yang sedang berkegiatan pada 6 Desember 2026.\n\nJelajahi universitas tujuan\n\nProgram studi Semua program studiTeknologi InformasiTeknik Biomedis  Jenis kegiatan Semua kegiatanCourse-basedResearch-basedDouble degree  Negara tujuan Semua negaraAustraliaBelandaJepangMalaysiaTiongkok \n\n\nMenampilkan seluruh 21 mahasiswa di 10 universitas.\n\n\nArahkan kursor, sentuh, atau pilih batang untuk melihat jumlah mahasiswa.\n\n\n\n\n\nAktifkan JavaScript untuk melihat grafik dan menggunakan filter.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Statistik IUP dan Exchange"
+    ]
+  },
+  {
+    "objectID": "statistik-iup-exchange.html#catatan-kualitas-data",
+    "href": "statistik-iup-exchange.html#catatan-kualitas-data",
+    "title": "Statistik Mahasiswa IUP dan Mobilitas Internasional",
+    "section": "Catatan kualitas data",
+    "text": "Catatan kualitas data\n\nTujuh sel pada kolom Mulai Kegiatan berisi teks, yaitu NOMINATED (3), Interested (3), atau Rejected (1). Sel tersebut tidak dihitung sebagai tanggal mulai.\nSatu baris dihitung sebagai satu mahasiswa; tidak ditemukan NIM ganda dalam 145 baris yang memiliki NIM.\nUntuk menghitung mahasiswa yang sedang berkegiatan pada suatu tanggal, diperlukan konfirmasi status kegiatan dan tanggal selesai aktual atau aturan yang disepakati untuk memperkirakannya dari durasi.\nData sumber: workbook monitoring di SharePoint. Akses mengikuti izin pada sumber. File salinan yang dianalisis: Monitoring_Exchange_IUP_2024_2026-2.xlsx.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Statistik IUP dan Exchange"
+    ]
+  },
+  {
+    "objectID": "double-degree-monash.html",
+    "href": "double-degree-monash.html",
+    "title": "Double Degree DTETI UGM–Monash University",
+    "section": "",
+    "text": "Mahasiswa Program Studi Sarjana Teknologi Informasi (PSPSTIF) DTETI menempuh satu rencana studi terpadu di UGM dan Monash University, kampus Clayton, Australia. Setelah memenuhi persyaratan kedua universitas, lulusan memperoleh Sarjana Teknik (S.T.) dari UGM dan Bachelor of Computer Science dari Monash University. Laman resmi Double Degree DTETI",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash"
+    ]
+  },
+  {
+    "objectID": "double-degree-monash.html#alur-studi",
+    "href": "double-degree-monash.html#alur-studi",
+    "title": "Double Degree DTETI UGM–Monash University",
+    "section": "Alur studi",
+    "text": "Alur studi\nLihat simulasi rencana studi delapan semester untuk daftar mata kuliah dan usulan pengakuan kredit dari kedua arah.\n\n\n\n\n\n\n\n\nSemester\nKampus\nFokus\n\n\n\n\n1–3\nUGM, Yogyakarta\nMenyelesaikan mata kuliah dasar dan prasyarat transfer.\n\n\n4–7\nMonash University, Clayton\nMenempuh unit Bachelor of Computer Science dengan spesialisasi Data Science.\n\n\n8\nUGM, Yogyakarta\nKembali untuk menyelesaikan tugas akhir dan kewajiban kelulusan UGM.\n\n\n\nTarget studi adalah empat tahun dengan pola 1,5 + 2 + 0,5 tahun. Masa studi minimum di Monash setelah menerima kredit adalah dua tahun. Urutan aktual mengikuti kalender akademik, ketersediaan unit, dan prasyarat. (Schedule 2, hlm. 1 dan 3. Laman resmi DTETI)",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash"
+    ]
+  },
+  {
+    "objectID": "double-degree-monash.html#syarat-masuk-monash",
+    "href": "double-degree-monash.html#syarat-masuk-monash",
+    "title": "Double Degree DTETI UGM–Monash University",
+    "section": "Syarat masuk Monash",
+    "text": "Syarat masuk Monash\n\nIPK keseluruhan dari mata kuliah yang ditempuh di UGM minimal 2,6.\nPenuhi persyaratan bahasa Inggris dan persyaratan minimum penerimaan Monash University Australia.\nIntake transfer tersedia pada Semester 1 dan Semester 2 Monash. Cek jadwal intake dan prasyarat unit bersama pengelola program sebelum menentukan semester keberangkatan.\n\nRujukan penerimaan tercantum pada Schedule 2, hlm. 1 dan 3. Persyaratan Bachelor of Computer Science Monash",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash"
+    ]
+  },
+  {
+    "objectID": "double-degree-monash.html#kredit-dari-ugm-ke-monash",
+    "href": "double-degree-monash.html#kredit-dari-ugm-ke-monash",
+    "title": "Double Degree DTETI UGM–Monash University",
+    "section": "Kredit dari UGM ke Monash",
+    "text": "Kredit dari UGM ke Monash\nMonash dapat mengakui hingga 48 credit points, dengan pengakuan untuk unit tertentu dan unit pilihan. Schedule 2, hlm. 2, menetapkan mata kuliah UGM yang harus lulus untuk memperoleh pengakuan ini.\n\nMata kuliah wajib. TKU211131, TKU211131P, TIF212142, TIF212144, TKU211102, TKU211231, TIF212143, TKU211202, TKU211211, dan TKU211103.\nSatu mata kuliah dari daftar pilihan. TKU211101, TKU211104, TIF214142, TKU211121, TKU211122, FIU211201, TKU211201, TKU211203, TKU212101, TKU212111, atau TKU212141.\n\nPengakuan mencakup FIT1045, FIT1047, FIT1058, FIT1008, FIT2099, FIT1006, satu unit pilihan level 1, dan satu unit pilihan level 2. Jika kode pada kurikulum angkatanmu berbeda, konfirmasikan padanannya dengan PSPSTIF.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash"
+    ]
+  },
+  {
+    "objectID": "double-degree-monash.html#studi-data-science-di-monash",
+    "href": "double-degree-monash.html#studi-data-science-di-monash",
+    "title": "Double Degree DTETI UGM–Monash University",
+    "section": "Studi Data Science di Monash",
+    "text": "Studi Data Science di Monash\nRencana studi mencakup fondasi ilmu komputer, pengelolaan dan analisis data, pembelajaran mesin, serta proyek Data Science. Susun pilihan unit dan urutannya dengan mempertimbangkan kredit masuk, prasyarat, dan tahun mulai studi di Monash. Beban studi penuh umumnya 24 credit points per semester, atau 96 credit points selama empat semester. Peta studi Monash untuk angkatan 2026 · Laman resmi DTETI",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash"
+    ]
+  },
+  {
+    "objectID": "double-degree-monash.html#konversi-studi-monash-ke-sks-ugm",
+    "href": "double-degree-monash.html#konversi-studi-monash-ke-sks-ugm",
+    "title": "Double Degree DTETI UGM–Monash University",
+    "section": "Konversi studi Monash ke SKS UGM",
+    "text": "Konversi studi Monash ke SKS UGM\nDalam rancangan DTETI, empat semester studi penuh di Monash dapat dipetakan hingga 80 SKS PSPSTIF. Pengakuan tersebut bergantung pada pemetaan capaian pembelajaran dan persetujuan PSPSTIF. Gelar S.T. mensyaratkan minimal 144 SKS secara keseluruhan.\n\nSebelum berangkat, susun Learning Agreement dengan Dosen Pembimbing Akademik dan pengelola PSPSTIF/IUP. Cantumkan unit Monash yang akan diambil dan usulan pengakuan SKS di UGM.\nSetelah menyelesaikan studi di Monash, ajukan transkrip resmi dan dokumen pendukung untuk finalisasi konversi. SKS untuk mata kuliah yang telah diakui di UGM hanya dihitung sekali.\n\nMekanisme konversi SKS DTETI",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash"
+    ]
+  },
+  {
+    "objectID": "double-degree-monash.html#sumber",
+    "href": "double-degree-monash.html#sumber",
+    "title": "Double Degree DTETI UGM–Monash University",
+    "section": "Sumber",
+    "text": "Sumber\n\nMonash University dan Universitas Gadjah Mada, Credit Transfer Arrangement Schedule: Monash University and Universitas Gadjah Mada, 1.5+2+0.5 model, Schedule 2, hlm. 1–3. Dokumen ini merujuk pada perjanjian transfer kredit tingkat universitas tertanggal 1 Oktober 2026.\nDTETI FT UGM — Program Double Degree PSPSTIF UGM–Monash University\nMonash University — Bachelor of Computer Science (C2001)\nMonash University — Peta studi mahasiswa yang mulai pada 2026",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html",
+    "href": "chang-gung-university.html",
+    "title": "Chang Gung University (CGU)",
+    "section": "",
+    "text": "PentingStatus informasi — diperbarui 24 November 2026\n\n\n\nHalaman ini adalah panduan perencanaan akademik, bukan surat penerimaan, jaminan penyelenggaraan program, atau keputusan final konversi SKS.\nPemetaan kerja PSPSTIF–CGU yang telah diverifikasi ARP per 24 November 2026 mencakup 94 kandidat: 22 Accept, 9 Reject, dan 63 Pending. Accept berarti padanan dinilai layak sebagai dasar pengajuan; pelaksanaan konversi tetap memerlukan persetujuan Program Studi berdasarkan mata kuliah yang benar-benar diambil dan lulus. Mata kuliah CGU dapat berubah setiap semester.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html#sekilas-tentang-cgu",
+    "href": "chang-gung-university.html#sekilas-tentang-cgu",
+    "title": "Chang Gung University (CGU)",
+    "section": "Sekilas tentang CGU",
+    "text": "Sekilas tentang CGU\nChang Gung University (CGU) berlokasi di Guishan District, Taoyuan City, Taiwan. CGU memiliki program akademik di bidang teknik, komputasi, dan berbagai disiplin lain. Mahasiswa PSPSTIF UGM dapat mempertimbangkan dua skema yang berbeda:\n\nSemester exchange: mengikuti perkuliahan di CGU selama satu semester atau periode akademik yang disetujui, lalu mengajukan pengakuan hasil studi di UGM.\nJalur 3+2 Bachelor–Master: rencana jalur pendidikan yang menghubungkan penyelesaian sarjana UGM dengan studi magister di CGU. Skema ini memiliki proses seleksi dan penerimaan tersendiri; tidak otomatis diperoleh hanya dengan mengikuti exchange.\n\nSitus resmi: Chang Gung University · Office of International Affairs · Panduan inbound semester exchange.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html#semester-exchange-di-cgu",
+    "href": "chang-gung-university.html#semester-exchange-di-cgu",
+    "title": "Chang Gung University (CGU)",
+    "section": "1. Semester exchange di CGU",
+    "text": "1. Semester exchange di CGU\n\nKetentuan dan kelayakan\nBerdasarkan panduan inbound exchange CGU yang tersedia pada November 2026:\n\nMahasiswa harus dinominasikan oleh universitas asal; pendaftaran langsung tanpa nominasi tidak menggantikan proses seleksi UGM.\nIPK minimum 2,5/4,0 menurut persyaratan CGU.\nUntuk mata kuliah berbahasa Inggris, CGU menyebutkan kemampuan bahasa Inggris yang disarankan setara TOEIC 600; mahasiswa dari program berbahasa Inggris di universitas asal mendapat pengecualian terhadap rekomendasi ini sesuai informasi CGU. Persyaratan seleksi IUP/UGM mungkin berbeda.\nMahasiswa tingkat tiga atau empat dapat mempertimbangkan mata kuliah tingkat magister, termasuk mata kuliah lintas departemen, tergantung ketersediaan dan izin akademik.\nDaftar mata kuliah berbahasa Inggris pada situs CGU bersifat indikatif, bukan jaminan bahwa mata kuliah tersebut dibuka pada semester tujuan.\n\nSumber: CGU Semester Exchange.\n\n\nKalender dan tenggat indikatif\n\nTenggat yang dipublikasikan CGU sebagai panduan umum; tenggat internal UGM dapat lebih awal dan jadwal tahun keberangkatan harus diperiksa kembali. Sumber resmi.\n\n\nTahap\nFall semester\nSpring semester\n\n\n\n\nNominasi ke CGU\n31 Maret\n30 September\n\n\nAplikasi mahasiswa\n30 April\n31 Oktober\n\n\nPerkiraan keputusan penerimaan\nPertengahan Juni\nPertengahan Desember\n\n\nAwal kuliah\nAwal September\nPertengahan Februari\n\n\nAkhir semester\nPertengahan Januari\nPertengahan Juni\n\n\n\n\n\n\n\n\n\nTipSaran semester untuk PSPSTIF\n\n\n\nSemester 6 atau 7 umumnya lebih mudah direncanakan untuk international exposure, terutama bila mahasiswa telah menyelesaikan mata kuliah prasyarat dan dapat memilih mata kuliah CGU yang belum pernah ditempuh di UGM. Rencanakan distribusi SKS sejak semester 4–5; jangan berasumsi semua mata kuliah CGU dapat dikonversi.\n\n\n\n\nDokumen aplikasi dan pembiayaan\nMenurut panduan CGU, persiapan aplikasi mencakup formulir, pasfoto, paspor, transkrip akademik berbahasa Inggris, nominasi UGM, study plan satu halaman, serta dokumen keuangan yang menunjukkan sedikitnya NT$50.000 per semester (pengecualian tertentu untuk kegiatan riset atau magang). Ini adalah bukti kemampuan keuangan, bukan otomatis jumlah biaya kuliah.\nCGU menyebut estimasi biaya hidup NT$7.000–10.000 per bulan; biaya kuliah mengikuti perjanjian antaruniversitas. Asuransi kesehatan dan kecelakaan yang memenuhi persyaratan CGU wajib disiapkan. CGU menyatakan menyediakan penempatan asrama bagi mahasiswa exchange, dengan prosedur pengajuan tersendiri.\nDetail yang berlaku pada tahun keberangkatan perlu dicek di halaman resmi CGU.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html#jalur-32-bachelormaster",
+    "href": "chang-gung-university.html#jalur-32-bachelormaster",
+    "title": "Chang Gung University (CGU)",
+    "section": "2. Jalur 3+2 Bachelor–Master",
+    "text": "2. Jalur 3+2 Bachelor–Master\nDalam rancangan kerja sama akademik UGM–CGU yang pernah ditinjau, skema 3+2 dirancang sebagai berikut:\n\n\n\n\n\n\n\n\nTahap\nLokasi\nFokus utama\n\n\n\n\nTahun 1–3\nUGM\nMenyelesaikan tiga tahun studi sarjana bidang teknik dan memenuhi prasyarat\n\n\nTahun 4\nCGU\nMelanjutkan kegiatan akademik yang dapat mendukung penyelesaian sarjana UGM; berpotensi mengikuti mata kuliah tingkat magister dan riset dengan pembimbing\n\n\nTahun 5\nCGU\nStudi magister setelah diterima secara terpisah ke program magister CGU dan memenuhi seluruh persyaratannya\n\n\n\nDalam draft pengaturan tersebut, UGM dapat menominasikan hingga 10 kandidat per tahun, tetapi CGU memiliki kewenangan akhir untuk menerima atau menolak calon. Ketentuan rancangan juga membahas peluang mengambil hingga lima mata kuliah tingkat pascasarjana per semester pada tahun keempat. Semua rincian ini harus diperiksa terhadap naskah perjanjian yang telah berlaku, bukan diperlakukan sebagai kuota atau hak pasti mahasiswa.\n\n\n\n\n\n\nPeringatanJalur 3+2 tidak sama dengan semester exchange\n\n\n\nMahasiswa yang mengikuti exchange satu atau dua semester tidak otomatis menjadi peserta jalur 3+2, tidak otomatis diterima di jenjang magister CGU, dan tidak otomatis memperoleh dua gelar. Status pembukaan program, syarat masuk, biaya, beasiswa, dan ekuivalensi kredit untuk angkatan tujuan harus diumumkan secara resmi oleh UGM dan CGU.\n\n\nReferensi: Berita Fakultas Teknik UGM tentang penjajakan program 3+2.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html#pemetaan-mata-kuliah-cgupspstif",
+    "href": "chang-gung-university.html#pemetaan-mata-kuliah-cgupspstif",
+    "title": "Chang Gung University (CGU)",
+    "section": "3. Pemetaan mata kuliah CGU–PSPSTIF",
+    "text": "3. Pemetaan mata kuliah CGU–PSPSTIF\nPemetaan mengacu pada Kurikulum PSPSTIF UGM 2026, termasuk kesetaraan substansi/silabus dan capaian pembelajaran. Daftar berikut menampilkan contoh padanan yang telah diterima dalam verifikasi akademik, bukan seluruh 94 kandidat atau daftar mata kuliah yang pasti dibuka CGU.\n\n\n\n\n\n\n\n\nMata kuliah PSPSTIF UGM\nCalon padanan CGU\nCatatan\n\n\n\n\nArsitektur Komputer\nComputer Architecture\nAccept\n\n\nJaringan Komputer\nComputer Networks\nAccept\n\n\nSistem Operasi\nOperating Systems\nAccept; batas gabungan dengan Exchange Experience-Ax maks. 3 SKS sesuai catatan pemetaan\n\n\nKecerdasan Artifisial\nArtificial Intelligence\nAccept\n\n\nPemrograman Berorientasi Objek\nObject-Oriented Software Design\nAccept\n\n\nRekayasa Perangkat Lunak\nSoftware Engineering\nAccept\n\n\nSistem Terdistribusi\nParallel Programming Design\nAccept\n\n\nTeknik Visualisasi Grafis\nComputer Graphics\nAccept\n\n\nBig Data dan Analitik\nApplications of Big Data\nAccept\n\n\nTransformasi Digital dan Studium Generale\nAI Applications in Industry 4.0\nAccept; batas konversi gabungan sesuai matriks verifikasi\n\n\nKerja Praktik/Magang Industri dan Kewirausahaan Teknologi\nInternship\nAccept dengan pembatasan SKS gabungan; tidak boleh dihitung dua kali\n\n\nProyek Perancangan Teknologi Informasi\nSoftware and Hardware Project (seri mata kuliah)\nPerlu mengikuti pembagian proyek dan pengakuan MK pada matriks final\n\n\n\n\n\n\n\n\n\nCatatanMengenai Proyek Individual dan Internship\n\n\n\nTerdapat revisi lanjutan terhadap alternatif Individual Project dalam diskusi pemetaan: 3 CGU credits, pilihan semester 5/6, dan sifat elective, dengan beberapa alternatif mata kuliah. Karena keputusan dan pasangan finalnya perlu dilihat pada file pemetaan revisi terbaru, jangan gunakan contoh proyek di atas sebagai persetujuan otomatis. Konversi internship, proyek, dan mata kuliah yang saling berbagi kegiatan harus memperhatikan batas maksimum serta larangan double counting.\n\n\n\nMengapa tidak ada konversi otomatis 1:1?\nSatuan CGU credit dan UGM SKS tidak boleh dianggap identik tanpa kesepakatan ekuivalensi beban studi, penilaian CPMK, serta keputusan Program Studi. Mata kuliah yang pernah lulus di UGM juga tidak boleh diakui sekali lagi hanya karena dipelajari di CGU. Status Pending bukan persetujuan, sedangkan Reject tidak dapat digunakan sebagai dasar konversi tanpa peninjauan ulang resmi.\nUntuk keputusan lengkap dan batas maksimum SKS, gunakan file kerja PSPSTIF_CGU_Course_Mapping_2026_Filterable_VerifARP_3.xlsx (revisi terakhir yang disebut dalam pembahasan pemetaan), setelah tersedia pada repositori/portal resmi. Ringkasan status 22/9/63 di atas merujuk pada baseline verifikasi VerifARP_2 tanggal 24 November 2026; angka status harus dihitung ulang bila versi 3 dipakai sebagai sumber definitif.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html#menyusun-rencana-krs-dan-konversi",
+    "href": "chang-gung-university.html#menyusun-rencana-krs-dan-konversi",
+    "title": "Chang Gung University (CGU)",
+    "section": "4. Menyusun rencana KRS dan konversi",
+    "text": "4. Menyusun rencana KRS dan konversi\nMahasiswa disarankan mengikuti tahapan berikut:\n\nAudit transkrip dan kurikulum PSPSTIF 2026. Pisahkan mata kuliah yang sudah lulus, wajib yang belum diambil, pilihan, prasyarat, dan beban studi untuk memenuhi minimal 144 SKS kelulusan.\nPeriksa penawaran CGU semester tujuan. Perhatikan apakah mata kuliah dibuka pada Fall atau Spring, bahasa pengantar, semester/jenjang kuliah, dan benturan jadwal.\nSiapkan usulan pemetaan per mata kuliah. Cantumkan silabus, CPMK, beban belajar, dan kandidat ekuivalensi UGM; cek matriks verifikasi terbaru.\nDiskusikan dengan DPA dan koordinator/Program Studi. Ajukan konversi pada proses Pra-KRS sebelum keberangkatan, termasuk proses akademik melalui SIMASTER sesuai ketentuan yang berlaku.\nDapatkan persetujuan akademik sebelum berangkat. Jika daftar mata kuliah CGU berubah setelah tiba, revisi rencana dan mintakan persetujuan ulang; jangan mengganti padanan sendiri.\nSelesaikan studi dengan status lulus/PASS, lalu ajukan pengakuan berdasarkan transkrip/luaran CGU dan keputusan Program Studi.\n\nPada panduan international exposure PSPSTIF, kegiatan internasional direncanakan memenuhi ketentuan minimal 4 SKS/180 jam, dengan batas beban studi maksimum 20 SKS per semester dan penilaian kesetaraan CPMK lebih dari 67% sesuai panduan internal yang dibahas. Verifikasi kembali keberlakuan setiap ketentuan tersebut pada kebijakan akademik yang sedang berlaku.\n\n\n\n\n\n\nPeringatanKhusus mahasiswa yang menargetkan lulus tepat waktu\n\n\n\nJika mengikuti exchange pada semester 6 dan 7, buat simulasi KRS semester 1–8 terlebih dahulu. Pastikan semua mata kuliah wajib, proyek, magang/KP, KKN, skripsi, dan total SKS dapat dipenuhi tanpa bergantung pada mata kuliah CGU yang berstatus Pending.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html#informasi-yang-masih-perlu-dikonfirmasi",
+    "href": "chang-gung-university.html#informasi-yang-masih-perlu-dikonfirmasi",
+    "title": "Chang Gung University (CGU)",
+    "section": "5. Informasi yang masih perlu dikonfirmasi",
+    "text": "5. Informasi yang masih perlu dikonfirmasi\n\n\n\n\n\n\n\nInformasi\nStatus\n\n\n\n\nKuota exchange UGM–CGU untuk periode tujuan\nMenunggu pengumuman resmi\n\n\nJadwal seleksi dan nominasi internal PSPSTIF/FT UGM\nMenunggu pengumuman resmi\n\n\nMata kuliah yang benar-benar dibuka di CGU\nCek katalog semester tujuan\n\n\nStatus implementasi dan detail final perjanjian 3+2\nKonfirmasi ke pengelola program\n\n\nPembebasan tuition fee/beasiswa spesifik mahasiswa UGM\nKonfirmasi perjanjian dan panggilan aplikasi\n\n\nMatriks konversi lengkap dan persetujuan SKS individual\nPersetujuan Program Studi diperlukan",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "chang-gung-university.html#tautan-penting",
+    "href": "chang-gung-university.html#tautan-penting",
+    "title": "Chang Gung University (CGU)",
+    "section": "6. Tautan penting",
+    "text": "6. Tautan penting\n\nChang Gung University — Office of International Affairs\nCGU — Semester Exchange, dokumen, kalender, dan persyaratan\nCGU — Course Catalog\nCGU — Academic Programs\nFT UGM — Penjajakan program 3+2 dengan CGU\n\nKontak resmi inbound CGU: inbound@mail.cgu.edu.tw.\nUntuk pertanyaan pemetaan KRS, nominasi UGM, dan konversi SKS, hubungi pengelola akademik/international exposure PSPSTIF melalui kanal resmi departemen.\n\nCatatan pengelola: Dokumen ini merangkum rancangan MoA 3+2, pembahasan internal pemetaan PSPSTIF–CGU per 24 November 2026, serta informasi publik pada laman CGU. Sebelum publikasi final, tautkan berkas pemetaan yang telah disahkan dan periksa jadwal serta ketentuan terbaru CGU.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Chang Gung University (CGU)"
+    ]
+  },
+  {
+    "objectID": "exchange.html",
+    "href": "exchange.html",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "",
+    "text": "Exchange memberi kesempatan mengikuti kegiatan akademik di institusi lain. Bentuk, persyaratan, jadwal, biaya, dan peluang pengakuan SKS berbeda menurut program. Periksa ketentuan program studi dan pengumuman periode yang dituju.",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "exchange.html#perbandingan-course-based-dan-research-based-exchange",
+    "href": "exchange.html#perbandingan-course-based-dan-research-based-exchange",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "Perbandingan course-based dan research-based exchange",
+    "text": "Perbandingan course-based dan research-based exchange\n\n\n\n\n\n\n\n\nAspek\nCourse-based exchange\nResearch-based exchange\n\n\n\n\nKegiatan utama\nMengikuti dan menyelesaikan mata kuliah di universitas mitra.\nMengerjakan proyek riset di laboratorium mitra dengan bimbingan supervisor.\n\n\nPersiapan akademik\nPilih mata kuliah mitra dan siapkan usulan padanan di DTETI.\nPilih topik dan lab, lalu sepakati rencana riset dengan calon supervisor.\n\n\nDokumen untuk pemetaan\nSilabus, LO, beban pembelajaran, dan transkrip hasil studi.\nRencana riset, catatan beban kegiatan, dan bukti hasil atau penyelesaian riset.\n\n\n\nLihat ketentuan pengakuan kredit untuk aturan konversi SKS dan proses persetujuan dan daftar calon supervisor untuk pilihan riset.",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "exchange.html#rencanakan-sebelum-mendaftar",
+    "href": "exchange.html#rencanakan-sebelum-mendaftar",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "Rencanakan sebelum mendaftar",
+    "text": "Rencanakan sebelum mendaftar\n\nPilih skema yang sesuai dengan tujuan belajar. Periksa syarat untuk prodi dan angkatanmu, jadwal, bahasa pengantar, biaya, dan pembiayaan pada pengumuman terbaru.\nBahas rencana dengan DPA dan program studi, termasuk mata kuliah wajib, prasyarat, dan dampak pada jadwal kelulusan.\nJika mengajukan pengakuan kredit, tanyakan dokumen, persetujuan, dan kebutuhan learning agreement sebelum berangkat.\nIkuti prosedur pendaftaran dan nominasi. Simpan dokumen akademik dan bukti penyelesaian untuk pengajuan setelah kembali.",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "exchange.html#pengakuan-kredit",
+    "href": "exchange.html#pengakuan-kredit",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "Pengakuan kredit",
+    "text": "Pengakuan kredit\n\nResearch-based exchange. Kegiatan riset hanya dapat dikonversi ke mata kuliah pilihan DTETI pada program studi asal mahasiswa.\nCourse-based exchange. Mata kuliah di universitas mitra dapat dikonversi ke mata kuliah wajib DTETI pada program studi asal jika memenuhi dua kriteria. Kesesuaian learning outcomes (LO) mata kuliah mitra dengan capaian pembelajaran mata kuliah (CPMK) DTETI harus mencapai ambang yang berlaku. Total jam pembelajaran juga harus memenuhi beban belajar yang setara dengan jumlah SKS mata kuliah DTETI yang diusulkan.\n\nKonfirmasikan ambang kesesuaian LO/CPMK dan ekuivalensi jam pembelajaran dengan program studi sebelum mengajukan konversi.\nRapat akademik menilai usulan pengakuan berdasarkan dokumen pendukung dan kurikulum yang berlaku. Panduan pertukaran dan transfer kredit DTETI\nKurikulum PSPSTB 2026 menyebut pertukaran sebagai salah satu opsi Spesialisasi Mandiri, dengan ketentuan perencanaan dan pemetaan untuk skema tertentu. Lihat ringkasan PSPSTB dan dokumen sumber. Ketentuan PSPSTIF dapat dilihat pada ringkasan PSPSTIF.",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "exchange.html#temukan-peluang",
+    "href": "exchange.html#temukan-peluang",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "Temukan peluang",
+    "text": "Temukan peluang\n\nExchange & Double Degree DTETI memuat informasi peluang mahasiswa dan tautan pembaruan yang disediakan DTETI.\nDaftar exchange OIA UGM dan panduan outgoing OIA memuat penawaran serta prosedur mobilitas tingkat universitas.\nStatistik mahasiswa IUP dan universitas tujuan merangkum data monitoring mobilitas DTETI.\n\nSumber DTETI dan OIA diperiksa 6 Desember 2026.",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "exchange.html#panduan-universitas-mitra",
+    "href": "exchange.html#panduan-universitas-mitra",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "Panduan universitas mitra",
+    "text": "Panduan universitas mitra\n\nUniversiti Teknologi PETRONAS (UTP), Malaysia\nChang Gung University (CGU), Taiwan\nTokyo University of Agriculture and Technology (TUAT), Jepang\nMonash University, Australia — Double Degree Data Science",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "exchange.html#daftar-universitas-pada-opsi-exchange-course-based",
+    "href": "exchange.html#daftar-universitas-pada-opsi-exchange-course-based",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "Daftar universitas pada opsi exchange course-based",
+    "text": "Daftar universitas pada opsi exchange course-based\nDaftar berikut merangkum universitas yang tercantum pada lembar Course-based dalam 2026_University Options.xlsx (akun UGM 365 diperlukan). Nama yang berulang pada beberapa opsi dicantumkan satu kali.\nDaftar ini merupakan informasi peluang, bukan jaminan bahwa setiap universitas membuka program atau mata kuliah untuk setiap periode. Konfirmasikan ketersediaan, persyaratan, kesesuaian akademik, dan pengakuan kredit sebelum mendaftar.\n\nAsia Timur\n\nChina: Xiamen University; Tsinghua University.\nJepang: Saitama University; Aoyama Gakuin University; The University of Tokyo (UTokyo); Ritsumeikan Asia Pacific University; Meiji University; Yamaguchi University (山口大学); Kyushu University; Toyo University; Yokohama National University; Tokyo Institute of Technology; Nagoya University; Sophia University; Waseda University; Kanazawa University; Shibaura Institute of Technology; Tokyo University of Agriculture and Technology; Chiba University; The University of Electro-Communications (UEC); Tohoku University; Mie University; Chubu University; Nara Women’s University; Ibaraki University; Shizuoka University.\nKorea Selatan: Kyungpook National University; KOREATECH / Korea University of Technology and Education; Sejong University; Jeonbuk National University; Kangwon National University; Chonnam National University.\nTaiwan: National Formosa University (NFU); National Taiwan University; Chang Gung University.\n\n\n\nAsia Tenggara\n\nThailand: King Mongkut’s Institute of Technology Ladkrabang (KMITL); King Mongkut’s University of Technology Thonburi (KMUTT); Chiang Mai University (CMU).\nVietnam: Posts and Telecommunications Institute of Technology (PTIT).\nMalaysia: Universiti Malaya; Universiti Tunku Abdul Rahman (UTAR); INTI International University; Universiti Kuala Lumpur.\nSingapura: Singapore Management University.\nFilipina: Ateneo de Manila University.\n\n\n\nEropa\n\nDenmark: Aarhus University.\nBelanda: Leiden University; University of Twente; University of Groningen; Saxion University of Applied Sciences; Radboud University; Utrecht University; Vrije Universiteit Amsterdam.\nAustria: University of Innsbruck; TU Graz.\nItalia: Politecnico di Milano.\nIrlandia: University of Limerick.\nJerman: RWTH Aachen.\nTurki: Kirikkale University (KKU).\nSwedia: Lund University.\nSwiss: University of Zurich.\nBritania Raya: University of Leeds.\n\n\n\nOseania\n\nAustralia: University of Sydney; Western Sydney University (WSU); University of Melbourne; Australian National University — Future Research Talent.\nAustralia / Malaysia: Monash University.\n\n\n\nAmerika Utara\n\nKanada: University of British Columbia; University of Toronto — Mitacs Globalink Research Award.\nAmerika Serikat: University of Colorado Boulder; The University of Texas at Dallas.",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "exchange.html#research-based-exchange",
+    "href": "exchange.html#research-based-exchange",
+    "title": "Exchange dan Mobilitas Internasional",
+    "section": "Pertukaran berbasis riset",
+    "text": "Pertukaran berbasis riset\nSaran untuk TIF (Teknologi Informasi) dan TB (Teknik Biomedis) di bawah ini didasarkan pada kecocokan topik riset. Konfirmasikan ketersediaan supervisor, kelayakan prodi, dan jalur nominasi dengan DTETI untuk periode yang dituju.\n\nShibaura Institute of Technology (SIT)\nDisarankan untuk TIF dan TB. Research Exchange Program berlangsung 1 bulan–1 tahun dan menerima pengajuan dari mahasiswa S1 yang sudah berada di tahun ketiga saat program dimulai. Periksa persyaratan bahasa Inggris, jadwal nominasi, dan prosedur penempatan lab. Program resmi SIT\n\n\n\nCalon supervisor\nBidang riset dan profil\nSaran prodi\n\n\n\n\nDr. Phan Xuan Tan\nAI, visi komputer, pengolahan citra, dan rekonstruksi 3D. Mobile Multimedia Communications Laboratory\nTIF untuk visi komputer. TB jika tersedia proyek pencitraan biomedis.\n\n\nDr. Tipporn Laohakangvalvit\nKomputasi afektif, pengolahan sinyal biologis, AI, dan evaluasi pengalaman pengguna. Affective Technologies Laboratory\nKeduanya. TIF untuk AI dan interaksi manusia–komputer, TB untuk sinyal biologis.\n\n\nDr. Ahmet Cetinkaya\nTeori kendali, sistem stokastik, dan pembelajaran mesin statistik. Stochastic Systems and Control Laboratory\nTerutama TIF, khususnya untuk pemodelan komputasional dan pembelajaran mesin.\n\n\nDr. Aaryashree\nSensor, semikonduktor, dan elektronika fleksibel. Advanced Electronics and Sensor Devices Lab\nTerutama TB untuk sensor dan instrumentasi. TIF jika proyek berfokus pada komputasi perangkat sensor.\n\n\nDr. Azham Zulkharnain\nMikrobiologi molekuler, enzim, dan bioteknologi lingkungan. Molecular Microbiology Laboratory\nTB, jika topik dan metode proyek sesuai dengan rencana akademik.\n\n\n\n\n\nChiba University\nDisarankan untuk TIF dan TB, dengan pilihan supervisor sesuai topik. Laporan kunjungan mencatat penjajakan pertukaran berbasis riset dengan Prof. Takei serta peluang riset bersama dan pertukaran mahasiswa dengan Prof. Josaphat. Durasi dan mekanisme penerimaan perlu dikonfirmasi.\n\n\n\nCalon supervisor\nBidang riset dan profil\nSaran prodi\n\n\n\n\nProf. Masahiro Takei\nTomografi listrik, pencitraan biomedis, dan pembelajaran mesin untuk rekonstruksi citra. Profil riset Chiba University\nKeduanya. TB untuk instrumentasi dan pencitraan, TIF untuk rekonstruksi citra dan pembelajaran mesin.\n\n\nProf. Josaphat Tetuko Sri Sumantyo\nPenginderaan jauh dan radar apertur sintetis (SAR) untuk observasi lingkungan. Profil Chiba University\nTerutama TIF untuk pengolahan citra radar dan analisis data geospasial.\n\n\n\n\n\nTokai University\nDisarankan untuk TIF dan TB. Prof. Kazuhiko Hamamoto meneliti realitas virtual (VR) untuk teknik medis, termasuk citra medis, antarmuka haptik, dan respons fisiologis di lingkungan virtual. TIF sesuai untuk pengembangan VR dan interaksi manusia–komputer. TB sesuai untuk simulasi medis dan pengolahan citra atau sinyal biomedis. Laporan kunjungan mencatat peluang pertukaran berbasis riset. Konfirmasikan periode, topik, dan biaya akomodasi sebelum mengajukan nominasi. Profil resmi Tokai University\nSumber penjajakan mitra dan nama calon supervisor: laporan kunjungan UGM ke Jepang, April 2026, slide 33 dan 36–44.",
+    "crumbs": [
+      "Beranda",
+      "Exchange"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspste.html",
+    "href": "kurikulum-pspste.html",
+    "title": "Kurikulum PSPSTE 2026",
+    "section": "",
+    "text": "Kurikulum 2026 Teknik Elektro menekankan landasan matematika dan sains, keterampilan dasar teknik, topik rekayasa keelektroan, serta pengembangan keilmuan melalui mata kuliah pilihan dan proyek. Dokumen menetapkan beban studi 144 SKS (Bagian 5, hlm. 46).\nUnduh dokumen kurikulum PSPSTE 2026 lengkap (PDF)",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Elektro (PSPSTE)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspste.html#gambaran-umum",
+    "href": "kurikulum-pspste.html#gambaran-umum",
+    "title": "Kurikulum PSPSTE 2026",
+    "section": "",
+    "text": "Kurikulum 2026 Teknik Elektro menekankan landasan matematika dan sains, keterampilan dasar teknik, topik rekayasa keelektroan, serta pengembangan keilmuan melalui mata kuliah pilihan dan proyek. Dokumen menetapkan beban studi 144 SKS (Bagian 5, hlm. 46).\nUnduh dokumen kurikulum PSPSTE 2026 lengkap (PDF)",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Elektro (PSPSTE)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspste.html#struktur-pembelajaran",
+    "href": "kurikulum-pspste.html#struktur-pembelajaran",
+    "title": "Kurikulum PSPSTE 2026",
+    "section": "Struktur pembelajaran",
+    "text": "Struktur pembelajaran\n\n\n\nKelompok mata kuliah\nSKS\n\n\n\n\nSains dasar\n31\n\n\nTopik rekayasa\n67\n\n\nPilihan\n21\n\n\nPendidikan umum\n25\n\n\nTotal\n144\n\n\n\nSumber: Tabel 9, hlm. 46. Kurikulum menyusun landasan dan topik inti terutama pada semester awal, kemudian memberi ruang pendalaman melalui pilihan pada tahap berikutnya.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Elektro (PSPSTE)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspste.html#pilihan-dan-proyek",
+    "href": "kurikulum-pspste.html#pilihan-dan-proyek",
+    "title": "Kurikulum PSPSTE 2026",
+    "section": "Pilihan dan proyek",
+    "text": "Pilihan dan proyek\nMata kuliah pilihan dikembangkan dalam kelompok bidang keahlian energi dan keisyaratan. Dokumen juga menjelaskan kemungkinan menempuh mata kuliah di luar PSPSTE dengan koordinasi program studi. Rincian pilihan dan ketentuannya terdapat dalam Bagian 5 dokumen kurikulum.\nProyek Individual memberikan pengalaman penelitian dan penulisan ilmiah, sedangkan Proyek Perancangan Teknik Elektro (capstone design) merupakan proyek kelompok untuk menyelesaikan masalah rekayasa kompleks. Mahasiswa perlu merencanakan mata kuliah, prasyarat, dan kegiatan akademik bersama Dosen Pembimbing Akademik (DPA).",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Elektro (PSPSTE)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspste.html#persyaratan-kelulusan",
+    "href": "kurikulum-pspste.html#persyaratan-kelulusan",
+    "title": "Kurikulum PSPSTE 2026",
+    "section": "Persyaratan kelulusan",
+    "text": "Persyaratan kelulusan\nBagian 7 (hlm. 60) menyebutkan penyelesaian mata kuliah wajib dan pilihan sekurang-kurangnya 144 SKS, IPK minimal 2,00, nilai D maksimal 36 SKS, dan tanpa nilai E. Nilai Pancasila, Agama, dan Kewarganegaraan minimal C. Dokumen juga memuat persyaratan kemampuan bahasa Inggris dan aturan nilai mata kuliah universitas serta fakultas. Periksa dokumen lengkap dan ketentuan prodi yang berlaku.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Elektro (PSPSTE)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspste.html#sumber",
+    "href": "kurikulum-pspste.html#sumber",
+    "title": "Kurikulum PSPSTE 2026",
+    "section": "Sumber",
+    "text": "Sumber\nDokumen Kurikulum Program Sarjana Teknik Elektro 2026, khususnya Bagian 5 dan 7.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Elektro (PSPSTE)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-umum.html",
+    "href": "kurikulum-umum.html",
+    "title": "Mengenal Kurikulum",
+    "section": "",
+    "text": "Kurikulum membantu mahasiswa merencanakan mata kuliah wajib, pilihan, praktikum, proyek, dan kegiatan di luar kampus. Susunan dan aturan yang berlaku bergantung pada program studi dan angkatan.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Mengenal Kurikulum"
+    ]
+  },
+  {
+    "objectID": "kurikulum-umum.html#informasi-per-program-studi",
+    "href": "kurikulum-umum.html#informasi-per-program-studi",
+    "title": "Mengenal Kurikulum",
+    "section": "Informasi per program studi",
+    "text": "Informasi per program studi\n\nTeknik Elektro (PSPSTE): ringkasan dan dokumen Kurikulum 2026\nTeknologi Informasi (PSPSTIF): ringkasan Kurikulum 2026\nTeknik Biomedis (PSPSTB): ringkasan dan dokumen Kurikulum 2026\n\nKetiga ringkasan menyebutkan total 144 SKS untuk Kurikulum 2026. Periksa dokumen kurikulum dan ketentuan angkatan masing-masing sebelum menyusun rencana studi.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Mengenal Kurikulum"
+    ]
+  },
+  {
+    "objectID": "kurikulum-umum.html#merencanakan-kegiatan-di-luar-kampus",
+    "href": "kurikulum-umum.html#merencanakan-kegiatan-di-luar-kampus",
+    "title": "Mengenal Kurikulum",
+    "section": "Merencanakan kegiatan di luar kampus",
+    "text": "Merencanakan kegiatan di luar kampus\nPerhatikan mata kuliah wajib, prasyarat, jadwal, dan sisa masa studi. Bicarakan rencana exchange atau magang dengan DPA dan program studi sebelum mendaftar, terutama bila ingin mengajukan pengakuan SKS. Pengakuan kredit mengikuti penilaian dan persetujuan yang berlaku; tidak otomatis diberikan.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Mengenal Kurikulum"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Panduan Mahasiswa Sarjana DTETI",
+    "section": "",
+    "text": "Panduan ini membantu mahasiswa sarjana Teknik Elektro (PSPSTE), Teknologi Informasi (PSPSTIF), dan Teknik Biomedis (PSPSTB) UGM memahami kurikulum secara umum. Panduan exchange dan magang ditujukan bagi mahasiswa PSPSTIF dan PSPSTB.",
+    "crumbs": [
+      "Beranda",
+      "Panduan Mahasiswa Sarjana DTETI"
+    ]
+  },
+  {
+    "objectID": "index.html#mulai-dari-kebutuhanmu",
+    "href": "index.html#mulai-dari-kebutuhanmu",
+    "title": "Panduan Mahasiswa Sarjana DTETI",
+    "section": "Mulai dari kebutuhanmu",
+    "text": "Mulai dari kebutuhanmu\n\nKurikulum\nKenali struktur kurikulum, kegiatan akademik, dan rujukan masing-masing program studi.\n\n\nExchange\nCari peluang pertukaran dan double degree, kenali universitas mitra, dan pahami proses pengakuan kredit.\n\n\nMagang\nPelajari jalur mitra DTETI dan mitra usulan mahasiswa, serta perbedaan kerja praktik dan magang terintegrasi.\n\n\n\n\n\n\nCatatan\n\n\n\nKetersediaan program dan ketentuan akademik dapat berbeda menurut program studi, angkatan, dan periode. Periksa pengumuman resmi dan konsultasikan rencanamu dengan Dosen Pembimbing Akademik (DPA) atau program studi.",
+    "crumbs": [
+      "Beranda",
+      "Panduan Mahasiswa Sarjana DTETI"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html",
+    "href": "kurikulum.html",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "",
+    "text": "Unduh dokumen kurikulum PSPSTIF 2026 lengkap (PDF)",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html#gambaran-umum",
+    "href": "kurikulum.html#gambaran-umum",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "Gambaran umum",
+    "text": "Gambaran umum\nKurikulum 2026 menekankan penguasaan matematika dan sains dasar, kompetensi teknologi informasi, serta desain rekayasa melalui proyek junior, proyek senior, dan capstone design project. Proyek individual memberikan ruang untuk penelitian atau pengembangan rekayasa lanjutan.\n\n\n\nKomponen\nSKS\n\n\n\n\nMata kuliah wajib\n124\n\n\nMata kuliah pilihan\n20\n\n\nTotal\n144\n\n\n\n\nKomposisi bidang pembelajaran\n\n\n\nKategori\nSKS\n\n\n\n\nBasic Science\n23\n\n\nEngineering Topic\n98\n\n\nGeneral Education\n23\n\n\nTotal\n144",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html#struktur-mata-kuliah-per-semester",
+    "href": "kurikulum.html#struktur-mata-kuliah-per-semester",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "Struktur mata kuliah per semester",
+    "text": "Struktur mata kuliah per semester\nSusunan berikut mengacu pada Bagian 2.4.2 buku kurikulum (halaman 46–49). Kode yang belum definitif dipertahankan sebagaimana sumber; tanda — menunjukkan kode belum dicantumkan.\n\nSemester 1\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nFTKxxxxxx\nAljabar\n3\n\n\nFTKxxxxxx\nFisika Dasar\n3\n\n\nFTKxxxxxx\nKalkulus\n3\n\n\nTIF261101\nManajemen Informasi\n2\n\n\nTKU261101\nMatematika Diskrit\n3\n\n\nTKU261102\nPemrograman Dasar\n3\n\n\nTKU261103\nProbabilitas dan Variabel Acak\n2\n\n\n\nTotal\n19\n\n\n\n\n\nSemester 2\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nFIUxxxxxx\nAgama\n2\n\n\nTKU261201\nAlgoritme dan Struktur Data\n3\n\n\nTIF261201\nArsitektur Komputer\n3\n\n\nTKU261202\nKalkulus Variabel Jamak\n3\n\n\nTKU261102P\nPraktikum Pemrograman Dasar\n1\n\n\nTKU261203\nStatistika\n2\n\n\nFIUxxxxxx\nKonsep Keteknikan untuk Peradaban\n3\n\n\nTIF261202\nTeknologi Basis Data\n3\n\n\n\nTotal\n20\n\n\n\n\n\nSemester 3\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTKU262101\nIsyarat dan Sistem\n3\n\n\nTIF262101\nJaringan Komputer\n3\n\n\nTIF262102\nKecerdasan Artifisial\n3\n\n\nTKU262102\nMetode Numeris\n3\n\n\nTIF262103\nPemrograman Berorientasi Obyek\n3\n\n\nTKU262103\nPersamaan Diferensial\n3\n\n\nTKU262104P\nPraktikum Sains Dasar\n1\n\n\nTIF262104\nSistem Operasi\n2\n\n\n\nTotal\n21\n\n\n\n\n\nSemester 4\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTIF262201\nKomputasi Awan\n2\n\n\nFIUxxxxxx\nLiterasi Kesehatan\n2\n\n\nTIF262202\nPengembangan Aplikasi Web\n3\n\n\nTIF262203\nProyek Junior Teknologi Informasi\n2\n\n\nTIF262204\nRekayasa Data\n3\n\n\nTIF262205\nRekayasa Perangkat Lunak\n3\n\n\nTIF262206\nSistem Terdistribusi\n3\n\n\nTIF262207\nTeknik Pemodelan dan Simulasi\n2\n\n\n\nTotal\n20\n\n\n\n\n\nSemester 5\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nFIUxxxxxx\nBahasa Indonesia\n2\n\n\nTIF263101\nDesain Sistem\n3\n\n\nTIF263102\nKeamanan Siber\n3\n\n\nTKU263101\nKerja Praktik / Magang Industri\n2\n\n\nFIUxxxxxx\nKewarganegaraan\n2\n\n\nFIUxxxxxx\nPancasila\n2\n\n\nTIF263103\nProyek Senior Teknologi Informasi\n3\n\n\nTIF263104\nTeknik Visualisasi Grafis\n3\n\n\n\nTotal\n20\n\n\n\n\n\nSemester 6\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\n—\nMata Kuliah Pilihan (Pendalaman Prodi)\n20\n\n\n\nTotal\n20\n\n\n\n\n\nSemester 7\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nFIUxxxxxx\nHumaniora Digital\n2\n\n\nTIF264101\nInteraksi Manusia dan Komputer\n3\n\n\nUNUxxxx\nKewirausahaan Teknologi\n2\n\n\nFIUxxxxxx\nKomunikasi Masyarakat\n2\n\n\nFIUxxxxxx\nKuliah Kerja Nyata\n4\n\n\nFIUxxxxxx\nPenerapan Teknologi Tepat Guna\n2\n\n\nTKUxxxx\nProyek Individual\n3\n\n\nTIF264102\nProyek Perancangan Teknologi Informasi 1\n2\n\n\n\nTotal\n20\n\n\n\n\n\nSemester 8\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTIF264201\nProyek Perancangan Teknologi Informasi 2\n2\n\n\nUNUxxxxx\nStudium Generale\n2\n\n\n\nTotal\n4\n\n\n\n\n\nRekapitulasi SKS\n\n\n\nSemester\nSKS\nKumulatif\n\n\n\n\n1\n19\n19\n\n\n2\n20\n39\n\n\n3\n21\n60\n\n\n4\n20\n80\n\n\n5\n20\n100\n\n\n6\n20\n120\n\n\n7\n20\n140\n\n\n8\n4\n144\n\n\nTotal\n144",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html#mata-kuliah-pilihan-dan-jalur-karier",
+    "href": "kurikulum.html#mata-kuliah-pilihan-dan-jalur-karier",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "Mata kuliah pilihan dan jalur karier",
+    "text": "Mata kuliah pilihan dan jalur karier\nTerdapat tiga jalur pendalaman prodi, serta alternatif Industrial Experience dan Exchange Experience (Bagian 2.4.1, halaman 44–46).\n\nSoftware Engineer\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTIF265111\nIntegrasi Aplikasi dan Informasi\n3\n\n\nTIF265112\nKualitas Perangkat Lunak\n3\n\n\nTIF265113\nPengembangan Aplikasi Permainan\n3\n\n\nTIF265114\nPengembangan Aplikasi Piranti Bergerak\n3\n\n\nTIF265115\nPengujian Perangkat Lunak\n3\n\n\n—\nTIK dan Masyarakat\n3\n\n\n—\nTransformasi Digital\n2\n\n\n\nTotal\n20\n\n\n\n\n\nNetwork and Security Engineer\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTIF265121\nForensik Digital\n3\n\n\nTIF265122\nKeamanan dan Integritas Data\n3\n\n\nTIF265123\nPeretasan Beretika\n3\n\n\nTIF265124\nSistem Berbasis Internet of Things\n3\n\n\nTIF265125\nTeknologi Blockchain\n3\n\n\n—\nTIK dan Masyarakat\n3\n\n\n—\nTransformasi Digital\n2\n\n\n\nTotal\n20\n\n\n\n\n\nData Engineer\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTIF265131\nBig Data dan Analitik\n3\n\n\nTIF265132\nPembelajaran Dalam\n3\n\n\nTIF265133\nPemrosesan Bahasa Alami\n3\n\n\nTIF265134\nPengolahan Citra dan Visi Komputer\n3\n\n\nTIF265135\nSistem Pendukung Keputusan\n3\n\n\n—\nTIK dan Masyarakat\n3\n\n\n—\nTransformasi Digital\n2\n\n\n\nTotal\n20\n\n\n\n\n\nIndustrial Experience\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\n—\nIndustrial Critical Thinking: Observation\n3\n\n\n—\nIndustrial Critical Thinking: Analysis\n3\n\n\n—\nIndustrial Critical Thinking: Inference\n3\n\n\n—\nIndustrial Critical Thinking: Communication\n3\n\n\n—\nIndustrial Critical Thinking: Problem Solving\n3\n\n\n—\nIndustrial Creative Thinking\n3\n\n\n—\nTransformasi Digital\n2\n\n\n\nTotal\n20\n\n\n\n\n\nExchange Experience\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\n—\nExchange Experience-Ax\n1\n\n\n—\nExchange Experience-Bx\n2\n\n\n—\nExchange Experience-Cx\n3\n\n\n\nKurikulum membuka kesempatan magang industri dan pertukaran luar negeri dengan pengakuan hingga 20 SKS masing-masing. Pengakuan kredit tidak otomatis; ketentuan operasional dan pemetaan mata kuliah perlu mengikuti persetujuan program studi.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html#proyek-perancangan-dan-proyek-individual",
+    "href": "kurikulum.html#proyek-perancangan-dan-proyek-individual",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "Proyek perancangan dan proyek individual",
+    "text": "Proyek perancangan dan proyek individual\nCapstone Design Project dilaksanakan pada semester 7 dan 8 secara berurutan, dalam kelompok 3–5 mahasiswa. Proyek berfokus pada permasalahan rekayasa kompleks di industri atau masyarakat, dengan mempertimbangkan berbagai kendala dan standar profesional.\nProyek Individual berbobot 3 SKS dan dijadwalkan pada semester 7.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html#prasyarat-mata-kuliah",
+    "href": "kurikulum.html#prasyarat-mata-kuliah",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "Prasyarat mata kuliah",
+    "text": "Prasyarat mata kuliah\n[Placeholder: diagram alur prasyarat sesuai Gambar 2-5, halaman 50, menunggu verifikasi.]",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html#persyaratan-yudisium",
+    "href": "kurikulum.html#persyaratan-yudisium",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "Persyaratan yudisium",
+    "text": "Persyaratan yudisium\nMengacu pada Bagian 2.4.4, halaman 51, mahasiswa harus memenuhi ketentuan berikut untuk memperoleh gelar Sarjana Teknik (S.T.):\n\nMenyelesaikan tugas akhir.\nMemperoleh nilai minimum C untuk Pancasila, Agama, dan Kewarganegaraan.\nMenyelesaikan mata kuliah wajib dan pilihan minimal 144 SKS, IPK minimum 2,00, nilai D maksimum 36 SKS (25%), dan tanpa nilai E. Ketentuan nilai minimum mata kuliah universitas dan fakultas mengikuti pedoman masing-masing.\nMemenuhi seluruh Capaian Pembelajaran Lulusan (CPL).\nLulus ujian komprehensif.\nMemenuhi skor TOEFL atau TOEFL-like berbasis kertas minimal 450. TOEFL-like harus diselenggarakan di lingkungan UGM.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum.html#referensi",
+    "href": "kurikulum.html#referensi",
+    "title": "Kurikulum PSPSTIF 2026",
+    "section": "Referensi",
+    "text": "Referensi\nBuku Kurikulum 2026 Program Sarjana Program Studi Teknologi Informasi, DTETI, Fakultas Teknik, Universitas Gadjah Mada, Bab 2, khususnya Bagian 2.4 (halaman 40–51).\n\n\n\n\n\n\nCatatanCatatan verifikasi\n\n\n\nKode sementara mengikuti dokumen sumber. Tabel semester mengikuti Bagian 2.4.2 sebagai acuan karena terdapat perbedaan dengan narasi Bagian 2.4 (antara lain letak Sistem Terdistribusi dan bobot Konsep Keteknikan untuk Peradaban). Ketentuan khusus IUP dan aturan konversi kredit perlu dikonfirmasi sebelum publikasi resmi.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknologi Informasi (PSPSTIF)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspstb.html",
+    "href": "kurikulum-pspstb.html",
+    "title": "Kurikulum PSPSTB 2026",
+    "section": "",
+    "text": "Kurikulum Teknik Biomedis menggabungkan sains dan matematika, ilmu kesehatan, serta rekayasa melalui praktikum, proyek, dan pengalaman industri. Dokumen menetapkan total 144 SKS, terdiri atas 129 SKS teori dan 15 SKS praktikum dan proyek (Bagian 2.4.1, hlm. 53).\nUnduh dokumen kurikulum PSPSTB 2026 lengkap (PDF)\n\n\n\n\n\n\nPentingPerbedaan dalam dokumen sumber\n\n\n\nTabel 2.20 mencantumkan total semester 5 sebesar 19 SKS dan semester 8 sebesar 9 SKS. Penjumlahan mata kuliah pada tabel tersebut menghasilkan 20 SKS dan 8 SKS. Tabel di bawah mempertahankan mata kuliah dan bobot pada setiap baris, serta menampilkan hasil penjumlahannya. Konfirmasi rencana studi kepada program studi atau Dosen Pembimbing Akademik (DPA). Narasi dan tabel komposisi bidang pada hlm. 53 juga berbeda; gunakan dokumen lengkap dan konfirmasi prodi untuk rincian resmi.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Biomedis (PSPSTB)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspstb.html#gambaran-umum",
+    "href": "kurikulum-pspstb.html#gambaran-umum",
+    "title": "Kurikulum PSPSTB 2026",
+    "section": "",
+    "text": "Kurikulum Teknik Biomedis menggabungkan sains dan matematika, ilmu kesehatan, serta rekayasa melalui praktikum, proyek, dan pengalaman industri. Dokumen menetapkan total 144 SKS, terdiri atas 129 SKS teori dan 15 SKS praktikum dan proyek (Bagian 2.4.1, hlm. 53).\nUnduh dokumen kurikulum PSPSTB 2026 lengkap (PDF)\n\n\n\n\n\n\nPentingPerbedaan dalam dokumen sumber\n\n\n\nTabel 2.20 mencantumkan total semester 5 sebesar 19 SKS dan semester 8 sebesar 9 SKS. Penjumlahan mata kuliah pada tabel tersebut menghasilkan 20 SKS dan 8 SKS. Tabel di bawah mempertahankan mata kuliah dan bobot pada setiap baris, serta menampilkan hasil penjumlahannya. Konfirmasi rencana studi kepada program studi atau Dosen Pembimbing Akademik (DPA). Narasi dan tabel komposisi bidang pada hlm. 53 juga berbeda; gunakan dokumen lengkap dan konfirmasi prodi untuk rincian resmi.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Biomedis (PSPSTB)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspstb.html#mata-kuliah-per-semester",
+    "href": "kurikulum-pspstb.html#mata-kuliah-per-semester",
+    "title": "Kurikulum PSPSTB 2026",
+    "section": "Mata kuliah per semester",
+    "text": "Mata kuliah per semester\nMengacu pada Tabel 2.20, hlm. 65–68. Kode dengan huruf X dipertahankan sesuai dokumen.\n\nSemester 1\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM261101\nProbabilitas dan Variabel Acak\n2\n\n\nTKF261102\nKalkulus\n3\n\n\nTKF261103\nAljabar\n3\n\n\nTKF261104\nKimia Dasar\n3\n\n\nTKF261105\nFisika Dasar\n3\n\n\nTBM261106\nAnatomi Manusia\n2\n\n\nTBM261107\nPemrograman Dasar\n2\n\n\nTBM261108\nPengantar Keilmuan Teknik Biomedis\n1\n\n\n\nJumlah baris\n19\n\n\n\n\n\nSemester 2\n\n\n\n\n\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM261201\nStatistika\n2\n\n\nTBM261202\nAnalisis Variabel Kompleks\n2\n\n\nTBM261203\nKalkulus Variabel Jamak\n3\n\n\nTBM261204\nFenomena Biotransport\n2\n\n\nTBM261205\nFisika Listrik Magnet Gelombang\n2\n\n\nTBM261206\nFisiologi Manusia\n2\n\n\nTBM261207\nBiologi Sel dan Genetika\n3\n\n\nTKF261208\nKonsep Keteknikan untuk Peradaban / Sustainable Future Skill\n3\n\n\nTBM261209\nPrakt. Pemrograman Dasar\n1\n\n\n\nJumlah baris\n20\n\n\n\n\n\nSemester 3\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM262101\nMatematika Diskrit\n3\n\n\nTBM262102\nPersamaan Diferensial\n3\n\n\nTBM262103\nTeknik Biomagnetika\n3\n\n\nTBM262104\nMetode Numeris\n3\n\n\nTBM262105\nElektronika Dasar\n3\n\n\nTBM262106\nAnalisis Untai Elektrik DC\n2\n\n\nUNU262107\nBahasa Indonesia dan Komunikasi Profesional\n2\n\n\nTBM262108\nPrakt. Sains Dasar\n1\n\n\n\nJumlah baris\n20\n\n\n\n\n\nSemester 4\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM262201\nTeknik Digital dan Mikroprosesor\n3\n\n\nTBM262202\nIsyarat dan Sistem\n3\n\n\nTBM262203\nAlgoritma Struktur Data\n2\n\n\nTBM262204\nPengukuran dan Instrumentasi Biomedis\n2\n\n\nTBM262205\nElektronika Biomedis\n2\n\n\nTBM262206\nSensor, Aktuator, dan Antarmuka\n2\n\n\nTBM262207\nTeknik Biomaterial\n2\n\n\nFIU262208\nPancasila\n2\n\n\nTBM262209\nProyek Junior Teknik Biomedis\n2\n\n\n\nJumlah baris\n20\n\n\n\n\n\nSemester 5\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM263101\nTeknik Kendali Biomedis\n2\n\n\nTBM263102\nPengolahan Isyarat dan Citra Biomedis\n2\n\n\nTBM263103\nKecerdasan Artifisial\n3\n\n\nTBM263104\nTeknik Pencitraan Biomedis\n2\n\n\nTBM263105\nTeknik Biomekanika\n2\n\n\nTBM263106\nRegulasi dan Standar Alat Kesehatan\n2\n\n\nUNU263107\nKewarganegaraan\n2\n\n\nUNU263108\nHumaniora Digital\n2\n\n\nTBM263109\nProyek Senior Teknik Biomedis\n3\n\n\n\nJumlah baris\n20\n\n\n\n\n\nSemester 6\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM26321X\nSpesialisasi 1\n5\n\n\nTBM26322X\nSpesialisasi 2\n5\n\n\nTBM26323X\nSpesialisasi 3\n5\n\n\nTBM263204\nEtika Teknik Biomedis\n1\n\n\nTBM263205\nProyek Individu\n3\n\n\n\nJumlah baris\n19\n\n\n\n\n\nSemester 7\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM26411X\nSpesialisasi Industri\n4\n\n\nTBM264102\nMagang Industri\n2\n\n\nFIU264103\nAgama\n2\n\n\nUNU264104\nKuliah Kerja Nyata\n8\n\n\nTBM264105\nProyek Perancangan Teknik Biomedis 1\n2\n\n\n\nJumlah baris\n18\n\n\n\n\n\nSemester 8\n\n\n\nKode\nMata kuliah\nSKS\n\n\n\n\nTBM264201\nKewirausahaan Biomedis\n2\n\n\nTKF264202\nLiterasi Kesehatan / K5L\n2\n\n\nTBM264203\nKuliah Umum (Studium Generale)\n2\n\n\nTBM264204\nProyek Perancangan Teknik Biomedis 2\n2\n\n\n\nJumlah baris\n8",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Biomedis (PSPSTB)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspstb.html#spesialisasi-dan-pilihan-studi",
+    "href": "kurikulum-pspstb.html#spesialisasi-dan-pilihan-studi",
+    "title": "Kurikulum PSPSTB 2026",
+    "section": "Spesialisasi dan pilihan studi",
+    "text": "Spesialisasi dan pilihan studi\nDokumen mengalokasikan 19 SKS Spesialisasi Mandiri melalui mata kuliah prodi, mata kuliah lintas prodi, proyek industri, pertukaran mahasiswa, atau kombinasi jalur tersebut. Tabel 2.18 (hlm. 63–64) memuat empat kelompok mata kuliah pilihan:\n\nDiagnostik Pencitraan Biomedis Cerdas\nTelemedisin\nSistem Biomedis Terintegrasi Manusia\nManufaktur Biomedis Tingkat Lanjut\n\nTabel yang sama juga mencantumkan Proyek Industri dan Pembelajaran Multidisiplin. Kode mata kuliah pilihan pada sumber berulang antar kelompok, sehingga perlu dikonfirmasi kepada program studi sebelum digunakan untuk pendaftaran. Daftar lengkap mata kuliah pilihan tersedia dalam dokumen sumber.\nDokumen juga membahas skema reguler, IUP, multidisiplin, double degree / double major, dan fast track. Mahasiswa IUP diminta mendiskusikan pilihan skema paling lambat semester 4; ketentuan learning agreement dan konversi dijelaskan pada Bagian 2.4.1.5. Pengakuan kredit perlu persetujuan program studi.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Biomedis (PSPSTB)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspstb.html#proyek-dan-pengalaman-industri",
+    "href": "kurikulum-pspstb.html#proyek-dan-pengalaman-industri",
+    "title": "Kurikulum PSPSTB 2026",
+    "section": "Proyek dan pengalaman industri",
+    "text": "Proyek dan pengalaman industri\nProyek Junior dan Senior dijadwalkan pada semester 4 dan 5, Proyek Individu pada semester 6, serta Proyek Perancangan Teknik Biomedis 1 dan 2 pada semester 7 dan 8. Magang Industri tercantum pada semester 7. Lihat diagram alir dalam dokumen sumber untuk hubungan dan prasyarat mata kuliah.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Biomedis (PSPSTB)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspstb.html#persyaratan-yudisium",
+    "href": "kurikulum-pspstb.html#persyaratan-yudisium",
+    "title": "Kurikulum PSPSTB 2026",
+    "section": "Persyaratan yudisium",
+    "text": "Persyaratan yudisium\nMenurut Bagian 2.4.5 (hlm. 68–69), mahasiswa harus memenuhi seluruh CPL; lulus praktikum, Proyek Individu dan kedua Proyek Perancangan; memperoleh nilai minimum C untuk Pancasila, Agama, dan Kewarganegaraan; serta menyelesaikan minimal 144 SKS dengan IPK minimal 2,00, nilai D maksimal 36 SKS, dan tanpa nilai E. Persyaratan nilai mata kuliah universitas dan fakultas mengikuti pedoman yang berlaku.\nDokumen juga menetapkan salah satu bukti kemampuan bahasa Inggris: AcEPT UGM minimal 175, TOEFL ITP 450, TOEFL iBT 54, IELTS 5.0, TOEIC 450, Duolingo 70, atau TOEFL-like berbasis kertas 450. Untuk TOEFL-like, ujian harus diselenggarakan di lingkungan UGM. Pastikan ketentuan terbaru kepada program studi.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Biomedis (PSPSTB)"
+    ]
+  },
+  {
+    "objectID": "kurikulum-pspstb.html#sumber",
+    "href": "kurikulum-pspstb.html#sumber",
+    "title": "Kurikulum PSPSTB 2026",
+    "section": "Sumber",
+    "text": "Sumber\nBuku Kurikulum 2026 Program Sarjana Program Studi Teknik Biomedis, DTETI, Fakultas Teknik UGM, khususnya Bab 2. Baca dokumen lengkap.",
+    "crumbs": [
+      "Beranda",
+      "Kurikulum",
+      "Teknik Biomedis (PSPSTB)"
+    ]
+  },
+  {
+    "objectID": "utp-malaysia.html",
+    "href": "utp-malaysia.html",
+    "title": "UTP Malaysia",
+    "section": "",
+    "text": "Universiti Teknologi PETRONAS (UTP) tercatat sebagai universitas mitra DTETI untuk course-based exchange pada pengalaman exchange 2025/2026. MoU UGM–UTP berlaku 2023–2028.\nStatus pada halaman ini bersifat historis dan bukan pengumuman bahwa pendaftaran sedang dibuka. Periksa informasi terbaru melalui DTETI atau Office of International Affairs (OIA) UGM sebelum mendaftar.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "UTP Malaysia"
+    ]
+  },
+  {
+    "objectID": "utp-malaysia.html#ringkasan",
+    "href": "utp-malaysia.html#ringkasan",
+    "title": "UTP Malaysia",
+    "section": "",
+    "text": "Universiti Teknologi PETRONAS (UTP) tercatat sebagai universitas mitra DTETI untuk course-based exchange pada pengalaman exchange 2025/2026. MoU UGM–UTP berlaku 2023–2028.\nStatus pada halaman ini bersifat historis dan bukan pengumuman bahwa pendaftaran sedang dibuka. Periksa informasi terbaru melalui DTETI atau Office of International Affairs (OIA) UGM sebelum mendaftar.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "UTP Malaysia"
+    ]
+  },
+  {
+    "objectID": "utp-malaysia.html#bidang-yang-relevan",
+    "href": "utp-malaysia.html#bidang-yang-relevan",
+    "title": "UTP Malaysia",
+    "section": "Bidang yang relevan",
+    "text": "Bidang yang relevan\nBidang berikut relevan bagi mahasiswa Teknologi Informasi berdasarkan spesialisasi dalam logbook:\n\nInformation Technology\n\nBig Data Analytics\nDigital Technology\nFinTech\nSoftware Quality\n\n\n\nComputer Science\n\nData Analytics\nCyber Security\nEnterprise Systems\nSoftware Quality\n\n\n\nComputer Engineering\n\nIntelligent Vision Systems\nNext-Generation Communication Systems\nIntelligent Robotics\nRenewable Energy",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "UTP Malaysia"
+    ]
+  },
+  {
+    "objectID": "utp-malaysia.html#kuota-dan-penerimaan",
+    "href": "utp-malaysia.html#kuota-dan-penerimaan",
+    "title": "UTP Malaysia",
+    "section": "Kuota dan penerimaan",
+    "text": "Kuota dan penerimaan\nMoU UGM–UTP 2023–2028 tercatat tidak menetapkan batas kuota mahasiswa. Catatan ini tidak berarti penerimaan tanpa seleksi atau tanpa batas kapasitas.\n\n\n\n\n\n\nPenting\n\n\n\nPenawaran mata kuliah, periode studi, biaya, seleksi dan persyaratan penerimaan perlu dikonfirmasi untuk setiap intake.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "UTP Malaysia"
+    ]
+  },
+  {
+    "objectID": "utp-malaysia.html#persiapan-akademik",
+    "href": "utp-malaysia.html#persiapan-akademik",
+    "title": "UTP Malaysia",
+    "section": "Persiapan akademik",
+    "text": "Persiapan akademik\n\nKonsultasikan rencana exchange dengan Dosen Pembimbing Akademik (DPA).\nPilih mata kuliah yang mendukung rencana kelulusan dan susun draft konversi.\nPeriksa pengumuman aplikasi DTETI dan tenggat nominasi internal.\nSiapkan silabus, daftar mata kuliah, bukti kesetaraan CPMK, dan dokumen lain yang diminta.\nAjukan persetujuan Pra-KRS dan tunggu keputusan final dari Program Studi.\n\nUntuk aturan umum, lihat panduan persiapan exchange.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "UTP Malaysia"
+    ]
+  },
+  {
+    "objectID": "tuat-jepang.html",
+    "href": "tuat-jepang.html",
+    "title": "TUAT Jepang",
+    "section": "",
+    "text": "Tokyo University of Agriculture and Technology (TUAT), Jepang, tercatat dalam program yang sedang dipersiapkan untuk tahun 2027. Rencana mencakup semester exchange dengan komponen kuliah dan penelitian di laboratorium.\nPendaftaran belum dapat dipastikan terbuka. Letter of Intent perlu disiapkan menurut catatan kerja sama September 2026.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "TUAT Jepang"
+    ]
+  },
+  {
+    "objectID": "tuat-jepang.html#ringkasan",
+    "href": "tuat-jepang.html#ringkasan",
+    "title": "TUAT Jepang",
+    "section": "",
+    "text": "Tokyo University of Agriculture and Technology (TUAT), Jepang, tercatat dalam program yang sedang dipersiapkan untuk tahun 2027. Rencana mencakup semester exchange dengan komponen kuliah dan penelitian di laboratorium.\nPendaftaran belum dapat dipastikan terbuka. Letter of Intent perlu disiapkan menurut catatan kerja sama September 2026.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "TUAT Jepang"
+    ]
+  },
+  {
+    "objectID": "tuat-jepang.html#rencana-periode-2027",
+    "href": "tuat-jepang.html#rencana-periode-2027",
+    "title": "TUAT Jepang",
+    "section": "Rencana periode 2027",
+    "text": "Rencana periode 2027\n\n\n\n\n\n\n\nInformasi\nCatatan fact sheet 26 Oktober 2026\n\n\n\n\nPeriode\nSeptember 2027–Februari 2028\n\n\nTenggat aplikasi\n30 April 2027 (konfirmasi tenggat internal DTETI)\n\n\nSeptember\nKuliah intensif\n\n\nOktober–Desember\nMata kuliah reguler\n\n\nOktober–Februari\nProyek penelitian di laboratorium; topik ditentukan bersama supervisor\n\n\nAkhir Februari\nPresentasi hasil penelitian dan penilaian\n\n\n\n\n\n\n\n\n\nCatatan\n\n\n\nKuota outbound UGM belum dapat dipastikan dari logbook. Angka dua mahasiswa pada fact sheet merujuk pada mahasiswa TUAT, sedangkan catatan perjanjian September menyebut empat mahasiswa untuk satu semester tanpa penjelasan arah yang memadai. Tunggu konfirmasi resmi sebelum menggunakan angka tersebut.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "TUAT Jepang"
+    ]
+  },
+  {
+    "objectID": "tuat-jepang.html#bentuk-kegiatan",
+    "href": "tuat-jepang.html#bentuk-kegiatan",
+    "title": "TUAT Jepang",
+    "section": "Bentuk kegiatan",
+    "text": "Bentuk kegiatan\nRencana semester exchange terdiri atas:\n\nKuliah intensif pada bulan September.\nMata kuliah reguler pada Oktober–Desember.\nProyek penelitian di laboratorium pada Oktober–Februari.\nPresentasi hasil penelitian dan penilaian pada akhir Februari.\n\nTopik penelitian akan ditentukan bersama supervisor TUAT. Mahasiswa perlu menyiapkan proposal dan surat kesediaan supervisor sebelum penelitian dapat disetujui.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "TUAT Jepang"
+    ]
+  },
+  {
+    "objectID": "tuat-jepang.html#persiapan",
+    "href": "tuat-jepang.html#persiapan",
+    "title": "TUAT Jepang",
+    "section": "Persiapan",
+    "text": "Persiapan\n\nKonsultasikan rencana dengan DPA dan Program Studi.\nPeriksa pengumuman resmi DTETI mengenai nominasi dan tenggat aplikasi.\nSiapkan rencana mata kuliah dan/atau proposal penelitian.\nDiskusikan kemungkinan konversi sebelum penerimaan dan keberangkatan.\nSiapkan dokumen administratif, termasuk visa atau Certificate of Eligibility jika dipersyaratkan.\n\nUntuk aturan konversi course-based dan research-based, lihat panduan International Exchange & Exposure.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "TUAT Jepang"
+    ]
+  },
+  {
+    "objectID": "simulasi-double-degree-monash.html",
+    "href": "simulasi-double-degree-monash.html",
+    "title": "Simulasi Rencana Studi Double Degree Monash",
+    "section": "",
+    "text": "Kembali ke panduan Double Degree Monash\nSimulasi ini memakai pola semester 1–3 di UGM, 4–7 di Monash Clayton, dan 8 di UGM, dengan asumsi masuk Clayton pada Semester 1 dan mengikuti peta C2001 Data Science untuk mahasiswa yang mulai pada 2026, termasuk pembaruan unit untuk 2027. Cocokkan kembali jadwal, prasyarat, dan kode unit dengan Handbook tahun masuk Monash.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash",
+      "Simulasi rencana studi"
+    ]
+  },
+  {
+    "objectID": "simulasi-double-degree-monash.html#perspektif-dteti",
+    "href": "simulasi-double-degree-monash.html#perspektif-dteti",
+    "title": "Simulasi Rencana Studi Double Degree Monash",
+    "section": "Perspektif DTETI",
+    "text": "Perspektif DTETI\n\nMata kuliah yang ditempuh di UGM dan potensi kredit Monash\nUnit Monash pada kolom Keterangan adalah usulan padanan berdasarkan paket transfer di Schedule 2, hlm. 2. Padanan kode Kurikulum PSPSTIF 2026 perlu dikonfirmasi.\n\n\n\n\n\n\n\n\n\nSemester\nMata kuliah PSPSTIF\nSKS\nKeterangan\n\n\n\n\n1\nAljabar\n3\n—\n\n\n1\nFisika Dasar\n3\n—\n\n\n1\nKalkulus\n3\n—\n\n\n1\nManajemen Informasi\n2\nFIT1006* — Business Information Analysis\n\n\n1\nMatematika Diskrit\n3\nFIT1058* — Foundations of Computing / MAT1830 — Discrete Mathematics for Computer Science\n\n\n1\nPemrograman Dasar\n3\nFIT1045* — Introduction to Programming\n\n\n1\nProbabilitas dan Variabel Acak\n2\n—\n\n\n\nSubtotal semester 1\n19\n\n\n\n2\nAgama\n2\n—\n\n\n2\nAlgoritme dan Struktur Data\n3\nFIT1008* — Fundamentals of Algorithms / FIT2115 — Data Structures and Algorithms 1\n\n\n2\nArsitektur Komputer\n3\nFIT1047* — Introduction to Computer Systems, Networks and Security\n\n\n2\nKalkulus Variabel Jamak\n3\n—\n\n\n2\nPraktikum Pemrograman Dasar\n1\nFIT1045* — Introduction to Programming\n\n\n2\nStatistika\n2\n—\n\n\n2\nKonsep Keteknikan untuk Peradaban\n3\n—\n\n\n2\nTeknologi Basis Data\n3\n—\n\n\n\nSubtotal semester 2\n20\n\n\n\n3\nIsyarat dan Sistem\n3\n—\n\n\n3\nJaringan Komputer\n3\nFIT1047* — Introduction to Computer Systems, Networks and Security\n\n\n3\nKecerdasan Artifisial\n3\n—\n\n\n3\nMetode Numeris\n3\n—\n\n\n3\nPemrograman Berorientasi Obyek\n3\nFIT2099* — Object Oriented Design and Implementation\n\n\n3\nPersamaan Diferensial\n3\n—\n\n\n3\nPraktikum Sains Dasar\n1\n—\n\n\n3\nSistem Operasi\n2\n—\n\n\n3\nPancasila\n2\nDipindah dari semester 5 dengan persetujuan PSPSTIF.\n\n\n\nSubtotal semester 3\n23\n\n\n\n\n* Monash units recognized, based on Schedule-2_Credit transfer arrangements 26-Nov-2026\nTanda — berarti tidak ada padanan Monash yang diajukan dalam simulasi. Paket Schedule 2 mencakup enam unit berkode (FIT1045, FIT1047, FIT1058, FIT1008, FIT2099, FIT1006) serta masing-masing satu slot pilihan level 1 dan level 2. Dalam simulasi ini, Monash perlu menempatkan FIT2099 dan FIT1006 pada slot pilihan. Konfirmasikan penempatan keempat slot pilihan serta kode unit yang dicatat dalam keputusan kredit.\nSemester 8 di UGM (17 SKS). Bahasa Indonesia (2), Kewarganegaraan (2), Kewirausahaan Teknologi (2), Komunikasi Masyarakat (2), KKN (4), Penerapan Teknologi Tepat Guna (2), dan Interaksi Manusia dan Komputer (3). Interaksi Manusia dan Komputer dipindah dari semester 7 dengan persetujuan PSPSTIF. Jika Teknik Visualisasi Grafis ditawarkan dan disetujui untuk semester 8, beban naik menjadi 20 SKS. Buku Kurikulum PSPSTIF 2026",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash",
+      "Simulasi rencana studi"
+    ]
+  },
+  {
+    "objectID": "simulasi-double-degree-monash.html#perspektif-monash",
+    "href": "simulasi-double-degree-monash.html#perspektif-monash",
+    "title": "Simulasi Rencana Studi Double Degree Monash",
+    "section": "Perspektif Monash",
+    "text": "Perspektif Monash\n\nPeta studi di Clayton\nEmpat unit per semester, 6 CP per unit. Kode utama mengikuti peta C2001 Data Science 2026. Unit pengganti ditampilkan di kotak yang sama. Padanan PSPSTIF di setiap kotak adalah usulan untuk Learning Agreement.\n\nY2S1 · Semester 4 UGM\n\n\nFIT2179\nData Visualisation\nWajib\nUsulan Rekayasa Data (3 SKS). Perlu bukti transformasi dan aliran data. Teknik Visualisasi Grafis masih memerlukan padanan tersendiri.\n\n\nFIT2004\nAlgorithms and Data Structures\nWajib\nPengganti: FIT3234. Calon pilihan untuk capaian algoritme lanjut. Algoritme dan Struktur Data sudah ditempuh di UGM.\n\n\nFIT2094\nDatabases\nWajib\nPengganti mulai 2028: FIT1062. Bukti pendukung Rekayasa Data. Teknologi Basis Data sudah ditempuh di UGM.\n\n\nPilihan level 1/2/3\nDisarankan FIT1057 · Introduction to Cybersecurity\nPilihan\nUsulan konversi ke Keamanan Siber (3 SKS), dengan telaah cakupan dan asesmen.\n\n\n\n\nY2S2 · Semester 5 UGM\n\n\nFIT2086\nModelling for Data Science\nWajib\nUsulan Teknik Pemodelan dan Simulasi (2 SKS). Perlu bukti eksperimen simulasi dan validasi model.\n\n\nFIT2014\nTheory of Computation\nWajib\nPengganti mulai 2028: FIT3235. Calon pilihan PSPSTIF untuk teori komputasi.\n\n\nPilihan level 2\nFIT2002 · IT Project Management\nPilihan\nUsulan Pengembangan Aplikasi Web (3 SKS) dan Komputasi Awan (2 SKS). Perlu bukti implementasi web dan penerapan layanan cloud.\n\n\nFIT1049\nIT Professional Practice\nWajib\nUsulan Humaniora Digital (2 SKS), Studium Generale (2 SKS), dan Literasi Kesehatan (2 SKS). Literasi Kesehatan dapat dipenuhi melalui MOOC yang disetujui PSPSTIF sebagai alternatif. Monash mencantumkan FIT1055 sebagai alternatif dan FIT2119 sebagai pengganti mulai 2028. Telaah ulang padanan jika unitnya berubah.\n\n\n\n\nY3S1 · Semester 6 UGM\n\n\nFIT3230\nComputer Science in Practice: Project 1\nWajib\nPengganti FIT3163. Usulan Proyek Junior TI (2 SKS), Proyek Perancangan TI 1 (2 SKS), serta Proyek Individual/tugas akhir (3 SKS), dengan asesmen individual untuk tugas akhir.\n\n\nFIT3152\nData Analytics\nWajib\nUsulan Sistem Terdistribusi (3 SKS). Perlu bukti pemrosesan lintas simpul. Pengganti mulai 2028 adalah FIT3229, yang perlu ditelaah kembali untuk konversi.\n\n\nPilihan level 3 Data Science\nPilih satu unit dari daftar Monash\nPilihan spesialisasi\nContoh: FIT3181 untuk usulan Pembelajaran Dalam, jika unit tersedia dan disetujui.\n\n\nPilihan level 3\nFIT3077 · Software Engineering: Architecture and Design\nPilihan\nUsulan Desain Sistem (3 SKS) dan Rekayasa Perangkat Lunak (3 SKS). Perlu bukti desain, pengembangan, dan pengujian.\n\n\n\n\nY3S2 · Semester 7 UGM\n\n\nFIT3231\nComputer Science in Practice: Project 2\nWajib\nPengganti FIT3164 mulai S2 2027. Usulan Proyek Senior TI (3 SKS), Proyek Perancangan TI 2 (2 SKS), serta Kerja Praktik/Magang Industri (2 SKS), dengan bukti kegiatan industri.\n\n\nPilihan level 3 Data Science\nUnit tambahan dari daftar Monash jika tersedia\nPilihan\nDapat diajukan sebagai pilihan umum untuk menambah kredit level 3. Padanan PSPSTIF mengikuti unit yang dipilih.\n\n\nPilihan\nPilih sesuai sisa syarat kredit\nPilihan\nSlot ini tersedia untuk pilihan yang memenuhi ketentuan Monash dan dapat diajukan untuk pengakuan pilihan PSPSTIF.\n\n\nFIT1043\nIntroduction to Data Science\nWajib\nAmbil penggantinya, FIT2132 Reasoning with Data, jika mengikuti jadwal 2027. Calon pilihan PSPSTIF.\n\n\nPenempatan unit. Simulasi menempatkan FIT1049 di Y2S2 sesuai daftar dan memakai satu slot pilihan Y3S2 untuk FIT1043 atau penggantinya, FIT2132, sesuai gambar. Pastikan urutan ini memenuhi prasyarat proyek. Jika FIT2132 harus lulus sebelum Project 1, minta Monash menata ulang slot sebelum enrolmen.\nPilihan Data Science level 3. Peta resmi menyebut pilih satu dari FIT3003, FIT3154, FIT3181, FIT3182, atau FIT3183. Dalam simulasi, tempatkan satu unit yang disetujui pada Y3S1 dan gunakan slot Y3S2 sebagai pilihan umum level 3, yang dapat diisi unit Data Science kedua jika diperbolehkan. Dengan dua proyek, FIT3152, dua pilihan level 3 Data Science, dan satu pilihan umum level 3, rancangan mencapai 36 CP level 3. Periksa kembali ketersediaan unit di Clayton dan level unit pengganti. Peta Data Science 2026 untuk enrolmen ulang 2027 · Daftar penggantian unit Monash\nPengakuan PSPSTIF mengikuti hasil telaah capaian pembelajaran dan asesmen. Ajukan setiap MK PSPSTIF satu kali. Unit yang berasal dari advanced standing Monash dikeluarkan dari usulan pengakuan kembali.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash",
+      "Simulasi rencana studi"
+    ]
+  },
+  {
+    "objectID": "simulasi-double-degree-monash.html#pemeriksaan-target-kelulusan-ugm",
+    "href": "simulasi-double-degree-monash.html#pemeriksaan-target-kelulusan-ugm",
+    "title": "Simulasi Rencana Studi Double Degree Monash",
+    "section": "Pemeriksaan target kelulusan UGM",
+    "text": "Pemeriksaan target kelulusan UGM\n\n\n\n\n\n\n\n\nKelompok MK wajib\nSKS\nUsulan pemenuhan\n\n\n\n\nPengembangan Aplikasi Web, Komputasi Awan, Desain Sistem, Rekayasa Perangkat Lunak\n11\nY2S2 FIT2002 → Pengembangan Aplikasi Web (3) dan Komputasi Awan (2). Y3S1 FIT3077 → Desain Sistem (3) dan Rekayasa Perangkat Lunak (3).\n\n\nRekayasa Data, Sistem Terdistribusi, Teknik Pemodelan dan Simulasi\n8\nY2S1 FIT2179 → Rekayasa Data (3). Y3S1 FIT3152 → Sistem Terdistribusi (3). Y2S2 FIT2086 → Teknik Pemodelan dan Simulasi (2).\n\n\nProyek Junior TI, Proyek Perancangan TI 1, Proyek Individual/tugas akhir\n7\nY3S1 FIT3230 → Proyek Junior TI (2), Proyek Perancangan TI 1 (2), dan Proyek Individual/tugas akhir (3).\n\n\nProyek Senior TI, Proyek Perancangan TI 2, Kerja Praktik/Magang Industri\n7\nY3S2 FIT3231 → Proyek Senior TI (3), Proyek Perancangan TI 2 (2), dan Kerja Praktik/Magang Industri (2).\n\n\nHumaniora Digital, Studium Generale, Literasi Kesehatan\n6\nY2S2 FIT1049 → Humaniora Digital (2), Studium Generale (2), dan Literasi Kesehatan (2). MOOC yang disetujui PSPSTIF menjadi alternatif untuk Literasi Kesehatan.\n\n\nKeamanan Siber\n3\nY2S1 FIT1057 → Keamanan Siber (3).\n\n\nTotal dengan usulan pemenuhan\n42\nPersetujuan PSPSTIF diperlukan untuk setiap MK.\n\n\nTeknik Visualisasi Grafis\n3\nMasih terbuka. Dapat dijadwalkan di UGM pada semester 8 jika ditawarkan dan disetujui.\n\n\n\nSistem Operasi (2 SKS) ditempuh di semester 3 dan Interaksi Manusia dan Komputer (3 SKS) di semester 8. Keduanya sudah dihitung dalam 79 SKS yang dijadwalkan di UGM.\nJika Teknik Visualisasi Grafis diambil pada semester 8, totalnya menjadi 82 SKS di UGM + 42 SKS wajib melalui usulan pemenuhan + 20 SKS pilihan = 144 SKS. Untuk Literasi Kesehatan, gunakan satu jalur pengakuan yang disetujui, melalui FIT1049 atau MOOC.\nCantumkan bukti dan kriteria asesmen per MK dalam Learning Agreement, khususnya untuk unit Monash yang diusulkan memenuhi beberapa MK PSPSTIF. Untuk tugas akhir, tetapkan asesmen dan bukti kontribusi individual. Untuk Kerja Praktik/Magang Industri, tetapkan bukti kegiatan industri. Syarat yudisium PSPSTIF, termasuk tugas akhir dan ujian komprehensif, tetap berlaku. Buku Kurikulum PSPSTIF 2026 · Mekanisme konversi DTETI",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash",
+      "Simulasi rencana studi"
+    ]
+  },
+  {
+    "objectID": "simulasi-double-degree-monash.html#sumber",
+    "href": "simulasi-double-degree-monash.html#sumber",
+    "title": "Simulasi Rencana Studi Double Degree Monash",
+    "section": "Sumber",
+    "text": "Sumber\n\nMonash University dan Universitas Gadjah Mada, Credit Transfer Arrangement Schedule: Monash University and Universitas Gadjah Mada, 1.5+2+0.5 model, Schedule 2, hlm. 1–3.\nBuku Kurikulum PSPSTIF 2026, bagian 2.4.\nMonash — peta studi C2001 Data Science 2026 untuk enrolmen ulang 2027 dan daftar penggantian unit.\nDTETI FT UGM — Program Double Degree PSPSTIF UGM–Monash University.",
+    "crumbs": [
+      "Beranda",
+      "Exchange",
+      "Double Degree Monash",
+      "Simulasi rencana studi"
+    ]
+  },
+  {
+    "objectID": "magang.html",
+    "href": "magang.html",
+    "title": "Magang dan Kerja Praktik",
+    "section": "",
+    "text": "DTETI menjelaskan kerja praktik dan Magang Industri Terintegrasi sebagai kegiatan dengan durasi dan pengakuan akademik yang berbeda. Ketentuan bergantung pada program studi, kurikulum, dan persetujuan. Baca panduan resmi DTETI.",
+    "crumbs": [
+      "Beranda",
+      "Magang dan Kerja Praktik"
+    ]
+  },
+  {
+    "objectID": "magang.html#pilih-jalur-mitra",
+    "href": "magang.html#pilih-jalur-mitra",
+    "title": "Magang dan Kerja Praktik",
+    "section": "Pilih jalur mitra",
+    "text": "Pilih jalur mitra\n\nMitra DTETI\nLihat daftar mitra magang DTETI 2027 untuk topik dan rekomendasi mata kuliah yang dipublikasikan departemen. Daftar itu khusus periode 2027; ketersediaan, kuota, insentif, dan kecocokan prodi perlu diperiksa pada pengumuman terbaru. Untuk magang terintegrasi, panduan DTETI menyebut proses bidding mitra.\n\n\nMitra usulan mahasiswa\nMahasiswa dapat mengusulkan mitra. Untuk magang terintegrasi, panduan DTETI menyebut bahwa mitra usulan mahasiswa melalui proses verifikasi. Tanyakan kepada Tim Magang DTETI mengenai formulir, persyaratan, jadwal, serta dokumen yang diperlukan. Usulan atau penerimaan oleh perusahaan belum dengan sendirinya menjamin persetujuan akademik atau konversi SKS.",
+    "crumbs": [
+      "Beranda",
+      "Magang dan Kerja Praktik"
+    ]
+  },
+  {
+    "objectID": "magang.html#kenali-skemanya",
+    "href": "magang.html#kenali-skemanya",
+    "title": "Magang dan Kerja Praktik",
+    "section": "Kenali skemanya",
+    "text": "Kenali skemanya\n\n\n\n\n\n\n\n\nAspek\nKerja Praktik\nMagang Industri Terintegrasi\n\n\n\n\nGambaran pada laman DTETI\nKegiatan akademik wajib; 2 SKS; sekitar satu bulan\nProgram pilihan untuk TI dan TB, satu semester atau sekitar 4–6 bulan\n\n\nMitra\nDapat dipilih mandiri sesuai ketentuan prodi\nMitra diverifikasi departemen; melalui bidding mitra DTETI atau verifikasi mitra usulan mahasiswa\n\n\nPengakuan\nSesuai ketentuan kerja praktik dan kurikulum\nTerintegrasi dengan kerja praktik dan mata kuliah tertentu; paket bergantung pada prodi dan verifikasi\n\n\n\nNama mata kuliah dan penempatannya bisa berbeda menurut kurikulum. Misalnya, dokumen PSPSTB 2026 mencantumkan Magang Industri 2 SKS pada semester 7. Konfirmasikan penerapannya untuk angkatanmu.",
+    "crumbs": [
+      "Beranda",
+      "Magang dan Kerja Praktik"
+    ]
+  },
+  {
+    "objectID": "magang.html#mengajukan-kegiatan",
+    "href": "magang.html#mengajukan-kegiatan",
+    "title": "Magang dan Kerja Praktik",
+    "section": "Mengajukan kegiatan",
+    "text": "Mengajukan kegiatan\nUntuk Kerja Praktik, laman DTETI menjelaskan pengajuan mitra melalui DTETI Apps, penerbitan surat permohonan, unggah persetujuan mitra, surat perintah, pelaksanaan, dan seminar. Untuk magang terintegrasi, ajukan melalui formulir Tim Magang DTETI; setelah bidding atau verifikasi, proses dilanjutkan melalui DTETI Apps. Periksa detail dan perubahan prosedur pada panduan resmi.\nSebelum memilih tempat, konsultasikan topik, durasi, jadwal, pembimbing, dan kemungkinan pengakuan SKS dengan prodi atau DPA. Siapkan informasi mengenai organisasi, rencana kegiatan, serta kontak mitra untuk memudahkan diskusi; tanyakan dokumen resmi yang diminta Tim Magang.",
+    "crumbs": [
+      "Beranda",
+      "Magang dan Kerja Praktik"
+    ]
+  },
+  {
+    "objectID": "magang.html#konversi-dan-pertanyaan-lanjutan",
+    "href": "magang.html#konversi-dan-pertanyaan-lanjutan",
+    "title": "Magang dan Kerja Praktik",
+    "section": "Konversi dan pertanyaan lanjutan",
+    "text": "Konversi dan pertanyaan lanjutan\nPanduan DTETI mencantumkan paket berbeda untuk TI dan TB, termasuk alternatif yang mengikuti ketentuan prodi. Rekomendasi mata kuliah di daftar mitra bukan persetujuan konversi otomatis. Pastikan paket, penilaian, dan bukti kegiatan sebelum memulai.\nUntuk informasi lebih lanjut, laman DTETI mencantumkan teti@ugm.ac.id. Jadwal pendaftaran, formulir aktif, dan hasil verifikasi mitra usulan perlu dikonfirmasi langsung kepada Tim Magang DTETI.\nSumber diperiksa 6 Desember 2026: laman panduan dan daftar mitra DTETI yang ditautkan di atas; dokumen Kurikulum PSPSTB 2026.",
+    "crumbs": [
+      "Beranda",
+      "Magang dan Kerja Praktik"
+    ]
+  }
+]
