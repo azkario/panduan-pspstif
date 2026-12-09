@@ -7,6 +7,7 @@ project:
     - kurikulum-pspste.qmd
     - kurikulum-pspstb.qmd
     - exchange.qmd
+    - equity-student-exchange.qmd
     - utp-malaysia.qmd
     - chang-gung-university.qmd
     - tuat-jepang.qmd
@@ -51,6 +52,8 @@ website:
       - section: Exchange
         href: exchange.qmd
         contents:
+          - text: EQUITY Exchange Grant 2026/2027
+            href: equity-student-exchange.qmd
           - utp-malaysia.qmd
           - chang-gung-university.qmd
           - tuat-jepang.qmd
