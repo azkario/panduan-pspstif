@@ -44,12 +44,16 @@ The degree program, department, faculty, or school must have an active agreement
 
 ## How to apply
 
+UGM students should follow the official [UGM OIA call for applications](https://oia.ugm.ac.id/2026/11/30/call-for-applications-ugm-equity-international-student-exchange-inbound-and-outbound-2026-2027/) for current eligibility, required documents, selection procedures, and submission deadlines.
+
 ### Outbound from UGM
 
 1. Obtain an LoA or proof of application from the overseas host university. Prepare your transcript, language evidence, CV, and study plan.
 2. Take part in your UGM unit's internal selection and provide your documents for the grant nomination. Please contact head/secretary of your study program for details.
 3. The UGM unit (the Faculty of Engineering) submits the nomination through SIMASTER Hibah and emails it to [head-oia@ugm.ac.id](mailto:head-oia@ugm.ac.id). The nomination packet includes the Dean's or Head of School's nomination letter, a copy of the active partner agreement, and the student documents.
 4. After nomination, complete the [EQUITY student application form](http://ugm.id/EQUITYStudentApplicationForm).
+
+For the detailed chronological procedure for preparing the Reference Letter, Confirmation Letter, Nomination Letter, and supporting documents, see [Letter Processing for UGM Outbound Exchange](exchange.html#pengurusan-surat-untuk-exchange-outbound-ugm).
 
 ### Inbound to UGM
 

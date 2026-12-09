@@ -22,6 +22,45 @@ Lihat [ketentuan pengakuan kredit](#pengakuan-kredit) untuk aturan konversi SKS 
 3. Jika mengajukan [pengakuan kredit](#pengakuan-kredit), tanyakan dokumen, persetujuan, dan kebutuhan *learning agreement* sebelum berangkat.
 4. Ikuti prosedur pendaftaran dan nominasi. Simpan dokumen akademik dan bukti penyelesaian untuk pengajuan setelah kembali.
 
+## Pengurusan surat untuk exchange outbound UGM
+
+Urutan berikut berlaku untuk mahasiswa UGM yang akan mengikuti exchange ke universitas mitra, termasuk peserta [EQUITY International Student Exchange Grant](equity-student-exchange.qmd). Jadwal dan dokumen tetap harus disesuaikan dengan universitas tujuan serta ketentuan DTETI.
+
+### 1. Pilih program dan dapatkan LoA atau bukti aplikasi
+
+Siapkan bukti penerimaan dari universitas tujuan (*Letter of Acceptance/LoA*) atau bukti bahwa aplikasi sudah diajukan. Persiapkan juga transkrip, bukti kemampuan bahasa, CV, dan rencana studi atau mata kuliah.
+
+### 2. Ajukan Reference Letter
+
+Reference Letter adalah surat rekomendasi dari departemen. Konsultasikan isi draft dengan dosen pembimbing, dapatkan persetujuan tertulis, dan lampirkan transkrip serta CV jika diperlukan.
+
+- Cek draft dan template pada laman [Dokumen Akademik dan Kemahasiswaan DTETI](https://sarjana.jteti.ugm.ac.id/kemahasiswaan/dokumen-akademik-dan-kemahasiswaan/#3).
+- Untuk pengajuan pengesahan departemen, kirim dokumen yang sudah disetujui melalui email [teti@ugm.ac.id](mailto:teti@ugm.ac.id).
+- Jika dapat mengakses SSO UGM, pengesahan dapat diajukan melalui [aplikasi persuratan Fakultas Teknik](https://simpan.ugm.ac.id/s/FTBHbVMJBNfSaR#pdfviewer).
+
+Dokumen draft dan persetujuan dosen sebaiknya digabung menjadi satu berkas pengajuan. Waktu moderat pengesahan adalah tiga hari kerja dan dapat lebih cepat atau lebih lama.
+
+### 3. Isi Confirmation Letter
+
+Unduh template Confirmation Letter dari bagian “Pengurusan Pembuatan Reference Letter dan Form Out Going Mobility Program” pada laman DTETI atau folder [Dokumen Outgoing Mobility Program](https://drive.google.com/drive/folders/1yEabyX0Be1om0BlnRnIKmxeEnpfjtlZn?usp=sharing).
+
+Lengkapi identitas mahasiswa, program, universitas tujuan, dan periode exchange. Kolom tanda tangan Wakil Dekan dibiarkan kosong pada tahap ini.
+
+### 4. Ajukan pengesahan dan penerbitan Nomination Letter
+
+Setelah Reference Letter dan Confirmation Letter siap, ajukan keduanya untuk:
+
+- pengesahan tanda tangan Wakil Dekan pada Confirmation Letter; dan
+- penerbitan Nomination Letter oleh unit/fakultas sesuai alur persuratan UGM.
+
+Gunakan alur pengesahan yang berlaku pada aplikasi persuratan FT atau kirim dokumen melalui email sesuai arahan DTETI. Jangan mengubah format atau format tanda tangan yang ditentukan.
+
+### 5. Gunakan surat yang sudah sah untuk pendaftaran
+
+Untuk proses pendaftaran exchange ke universitas mitra, dokumen final yang umumnya digunakan adalah **Nomination Letter** dan **Confirmation Letter** yang sudah ditandatangani serta disahkan. Reference Letter tetap disimpan sebagai surat rekomendasi departemen dan dilampirkan bila diminta universitas tujuan.
+
+Pengesahan surat dikirim secara digital melalui email. Periksa juga folder spam. Setelah surat diterima, unggah atau lampirkan dokumen sesuai instruksi host university.
+
 ## Pengakuan kredit {#pengakuan-kredit}
 
 - **Research-based exchange.** Kegiatan riset hanya dapat dikonversi ke **mata kuliah pilihan DTETI** pada program studi asal mahasiswa.
