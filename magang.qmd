@@ -53,9 +53,26 @@ Paket magang usulan mahasiswa dapat dikonversi ke 6 mata kuliah *Critical* dan *
 
 Dengan demikian, *Creative Thinking* menjadi komponen pertama yang dikurangi jika durasi atau bobot kegiatan tidak mencapai paket 18 SKS, diikuti Inference, Analysis, Problem Solving, Communication, dan terakhir Observation sesuai kebutuhan penyesuaian.
 
+### Penilaian Kerja Praktik dan mata kuliah spesialisasi
+
+Hasil magang dinilai dalam dua jalur yang berbeda:
+
+| Komponen | Isi laporan | Penilai |
+|---|---|---|
+| **Kerja Praktik** | Menjelaskan secara rinci pekerjaan dan substansi yang telah dilaksanakan selama magang. | Dosen pembimbing |
+| **Mata kuliah spesialisasi** | Menjelaskan kesesuaian CPMK setiap mata kuliah dengan realisasi substansi pekerjaan selama magang. | Tim Magang |
+
+Laporan 6 mata kuliah spesialisasi tetap merujuk pada laporan Kerja Praktik, karena laporan Kerja Praktik menjadi bukti utama uraian pekerjaan yang benar-benar dilakukan mahasiswa.
+
 ### Klaim konversi
 
 Pengajuan klaim konversi harus menggunakan formulir yang sesuai dengan kegiatan magang di industri. Isi formulir dan unggah bukti yang relevan melalui [folder formulir klaim konversi](https://drive.google.com/drive/folders/1lxzYxTWxr74Gtlwx00Fg53qb1S6wwvIA). Konversi tetap memerlukan verifikasi dan persetujuan Program Studi.
+
+Untuk klaim konversi:
+
+- Serahkan luaran per mata kuliah melalui pengumpulan Google Doc paling lambat **24 Mei 2026**.
+- Setelah mendapatkan umpan balik reviewer, serahkan laporan final luaran per mata kuliah paling lambat **2 Juli 2026**.
+- Peserta magang terintegrasi tetap wajib melaksanakan seminar atau presentasi hasil Kerja Praktik secara luring/offline paling lambat **2 Juli 2026**. Segera lakukan pendaftaran melalui DTETI Apps.
 
 Untuk informasi lebih lanjut, laman DTETI mencantumkan **teti@ugm.ac.id**. Jadwal pendaftaran, formulir aktif, dan hasil verifikasi mitra usulan perlu dikonfirmasi langsung kepada Tim Magang DTETI.
 
