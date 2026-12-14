@@ -35,6 +35,28 @@ Sebelum memilih tempat, konsultasikan topik, durasi, jadwal, pembimbing, dan kem
 
 Panduan DTETI mencantumkan paket berbeda untuk TI dan TB, termasuk alternatif yang mengikuti ketentuan prodi. Rekomendasi mata kuliah di daftar mitra bukan persetujuan konversi otomatis. Pastikan paket, penilaian, dan bukti kegiatan sebelum memulai.
 
+### Syarat konversi berdasarkan jenis magang terintegrasi
+
+#### Magang Mitra
+
+Untuk magang mitra, pilih mata kuliah pilihan yang relevan dengan topik mitra pada [Daftar Mitra Magang DTETI 2027](https://sarjana.jteti.ugm.ac.id/akademik/penjelasan-aktivitas-akademik/daftar-mitra-magang-dteti-2027/). Paket akademik bergantung pada program studi:
+
+- **Teknik Biomedis:** 2 SKS Kerja Praktik, 4 SKS spesialisasi industri, dan minimal 6 SKS mata kuliah pilihan yang relevan. Total pengakuan mencapai **12–18 SKS**, disesuaikan dengan kedalaman dan luas kegiatan industri.
+- **Teknologi Informasi (TIF):** konversi utama adalah mata kuliah spesialisasi yang tercantum pada daftar mitra. Paket tersebut kemudian dapat ditambah mata kuliah *Critical* dan *Creative Thinking* bila memenuhi syarat durasi dan bobot kegiatan, dengan total pengakuan hingga **18 SKS** termasuk mata kuliah spesialisasi.
+
+#### Magang usulan mahasiswa
+
+Paket magang usulan mahasiswa dapat dikonversi ke 6 mata kuliah *Critical* dan *Creative Thinking*, dengan ketentuan sebagai berikut:
+
+- Total konversi maksimal **18 SKS** untuk mata kuliah *Critical* dan *Creative Thinking*, ditambah **2 SKS Kerja Praktik**;
+- Berdasarkan taksonomi Bloom yang direvisi, urutan dari tingkat paling rendah ke paling tinggi adalah: Observation/Remember, Communication/Understand, Problem Solving/Apply, Analysis/Analyze, Inference/Evaluate, dan *Creative Thinking*/Create.
+
+Dengan demikian, *Creative Thinking* menjadi komponen pertama yang dikurangi jika durasi atau bobot kegiatan tidak mencapai paket 18 SKS, diikuti Inference, Analysis, Problem Solving, Communication, dan terakhir Observation sesuai kebutuhan penyesuaian.
+
+### Klaim konversi
+
+Pengajuan klaim konversi harus menggunakan formulir yang sesuai dengan kegiatan magang di industri. Isi formulir dan unggah bukti yang relevan melalui [folder formulir klaim konversi](https://drive.google.com/drive/folders/1lxzYxTWxr74Gtlwx00Fg53qb1S6wwvIA). Konversi tetap memerlukan verifikasi dan persetujuan Program Studi.
+
 Untuk informasi lebih lanjut, laman DTETI mencantumkan **teti@ugm.ac.id**. Jadwal pendaftaran, formulir aktif, dan hasil verifikasi mitra usulan perlu dikonfirmasi langsung kepada Tim Magang DTETI.
 
 *Sumber diperiksa 6 Desember 2026: laman panduan dan daftar mitra DTETI yang ditautkan di atas; dokumen Kurikulum PSPSTB 2026.*
